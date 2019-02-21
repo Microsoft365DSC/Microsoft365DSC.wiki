@@ -8,6 +8,12 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [EXOMailTips](EXOMailTips)
 - [EXOSharedMailbox](EXOSharedMailbox)
 
+![Office365](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Office365.jpg)
+
+- [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
+- [O365Group](O365Group)
+- [O365User](O365User)
+
 ![OneDrive for Business](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/OneDrive.jpg)
 
 - [ODSettings](ODSettings)
