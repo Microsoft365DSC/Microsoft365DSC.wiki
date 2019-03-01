@@ -20,7 +20,8 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 ![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/SharePoint.jpg)
 
-- [SPOManagedProperty](SPOManagedProperty)
+- [SPOSearchManagedProperty](SPOSearchManagedProperty)
+- [SPOSearchResultSource](SPOSearchResultSource)
 - [SPOSharingSettings](SPOSharingSettings)
 - [SPOSite](SPOSite)
 
@@ -28,5 +29,8 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 - [TeamsChannel](TeamsChannel)
 - [TeamsFunSettings](TeamsFunSettings)
+- [TeamsGuestSettings](TeamsGuestSettings)
+- [TeamsMemberSettings](TeamsMemberSettings)
+- [TeamsMessageSettings](TeamsMessageSettings)
 - [TeamsTeam](TeamsTeam)
 - [TeamsUser](TeamsUser)
