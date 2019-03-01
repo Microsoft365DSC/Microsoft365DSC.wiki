@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **GroupID** | Key | string | The group id of the team ||
+| **TeamName** | Key | string | The Name of the team ||
 | **AllowGiphy** | Write | string | Allow giphy in team  ||
 | **GiphyContentRating** | Write | string | Giphy content rating |Strict, Moderate|
 | **AllowStickersAndMemes** | Write | string | Allow stickers and mimes ||

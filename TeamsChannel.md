@@ -4,8 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **GroupID** | Key | string | Team GroupID for channel ||
 | **DisplayName** | Key | string | Current channel name ||
+| **TeamName** | Key | string | Name of the team the Channel belongs to ||
 | **NewDisplayName** | Write | string | Used to update current channel name ||
 | **Description** | Write | string | Channel description ||
 | **Ensure** | Write | String | Present ensures the Team channel exists, absent ensures it is removed |Present, Absent|
