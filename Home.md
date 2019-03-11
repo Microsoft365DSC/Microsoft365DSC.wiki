@@ -4,6 +4,9 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 ![Exchange Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Exchange.jpg)
 
+- [EXOAcceptedDomain](EXOAcceptedDomain)
+- [EXOAntiPhishPolicy](EXOAntiPhishPolicy)
+- [EXOAntiPhishRule](EXOAntiPhishRule)
 - [EXOMailboxSettings](EXOMailboxSettings)
 - [EXOMailTips](EXOMailTips)
 - [EXOSharedMailbox](EXOSharedMailbox)
