@@ -28,6 +28,7 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [SPOSearchResultSource](SPOSearchResultSource)
 - [SPOSharingSettings](SPOSharingSettings)
 - [SPOSite](SPOSite)
+- [SPOSiteDesignRights](SPOSiteDesignRights)
 
 ![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Teams.jpg)
 
