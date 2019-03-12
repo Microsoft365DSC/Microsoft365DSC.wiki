@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | string | The Name of the Result Source. ||
-| **Description** | Write | string | Description of the Managed Property. ||
+| **Description** | Write | string | Description of the Result Source. ||
 | **Protocol** | Required | string | The protocol of the Result Source. |Local, Remote, OpenSearch, Exchange|
 | **SourceURL** | Write | string | Address of the root site collection of the remote SharePoint farm or Exchange server. ||
 | **Type** | Write | string | Select SharePoint Search Results to search over the entire index. Select People Search Results to enable query processing specific to People Search, such as phonetic name matching or nickname matching. Only people profiles will be returned from a People Search source. |SharePoint, People|
