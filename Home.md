@@ -27,6 +27,7 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
 - [SPOSearchResultSource](SPOSearchResultSource)
 - [SPOSharingSettings](SPOSharingSettings)
+- [SPOTenantSettings](SPOTenantSettings)
 - [SPOSite](SPOSite)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 
