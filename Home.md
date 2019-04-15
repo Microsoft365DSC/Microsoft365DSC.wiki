@@ -2,7 +2,7 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 # Supported Workloads
 
-![Exchange Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Exchange.jpg)
+![Exchange Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Exchange.jpg)
 
 - [EXOAcceptedDomain](EXOAcceptedDomain)
 - [EXOAntiPhishPolicy](EXOAntiPhishPolicy)
@@ -23,17 +23,17 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [EXOSafeLinksRule](EXOSafeLinksRule)
 - [EXOSharedMailbox](EXOSharedMailbox)
 
-![Office365](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Office365.jpg)
+![Office365](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Office365.jpg)
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
 - [O365Group](O365Group)
 - [O365User](O365User)
 
-![OneDrive for Business](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/OneDrive.jpg)
+![OneDrive for Business](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/OneDrive.jpg)
 
 - [ODSettings](ODSettings)
 
-![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/SharePoint.jpg)
+![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SharePoint.jpg)
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
@@ -43,7 +43,7 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 
-![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Images/Teams.jpg)
+![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
 
 - [TeamsChannel](TeamsChannel)
 - [TeamsFunSettings](TeamsFunSettings)
