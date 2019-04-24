@@ -26,6 +26,7 @@
 | **DefaultLinkPermission** | Write | string | Specifies the link permission on the tenant level. |View, Edit|
 | **RequireAcceptingAccountMatchInvitedAccount** | Write | boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
+| **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 
@@ -34,4 +35,53 @@
 This resource allows users to configure and monitor the sharing settings for
 your SPO tenant sharing settings
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        SPOSharingSettings MyTenant
+        {
+            IsSingleInstance                              = "Yes"
+            CentralAdminUrl                               = "https://o365dsc1-admin.sharepoint.com"
+            GlobalAdminAccount                            = $credsGlobalAdmin
+            SharingCapability                             = 'ExternalUserSharingOnly'
+            ShowEveryoneClaim                             = $false
+            ShowAllUsersClaim                             = $false
+            ShowEveryoneExceptExternalUsersClaim          = $true
+            ProvisionSharedWithEveryoneFolder             = $false
+            EnableGuestSignInAcceleration                 = $false
+            BccExternalSharingInvitations                 = $false
+            BccExternalSharingInvitationsList             = ""
+            RequireAnonymousLinksExpireInDays             = 730
+            SharingAllowedDomainList                      = "contoso.com"
+            SharingBlockedDomainList                      = "contoso.com"
+            SharingDomainRestrictionMode                  = "None"
+            DefaultSharingLinkType                        = "AnonymousAccess"
+            PreventExternalUsersFromResharing             = $false
+            ShowPeoplePickerSuggestionsForGuestUsers      = $false
+            FileAnonymousLinkType                         = "Edit"
+            FolderAnonymousLinkType                       = "Edit"
+            NotifyOwnersWhenItemsReshared                 = $true
+            DefaultLinkPermission                         ="View"
+            RequireAcceptingAccountMatchInvitedAccount    = $false
+            Ensure                                        = "Present"
+        }
+    }
+}
+```
 

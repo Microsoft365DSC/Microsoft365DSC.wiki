@@ -17,6 +17,7 @@
 | **EmailAttestationRequired** | Write | boolean | Sets email attestation to required ||
 | **EmailAttestationReAuthDays** | Write | uint32 | Sets email attestation re-auth days ||
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
+| **Ensure** | Write | String | Only value accepted is 'Present' |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 
@@ -25,4 +26,43 @@
 This resource allows users to configure and monitor the access control settings for
 your SPO tenant sharing settings.
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        SPOAccessControlSettings MyTenantAccessControlSettings
+        {
+            IsSingleInstance             = "Yes"
+            CentralAdminUrl              = "https://o365dsc1-admin.sharepoint.com"
+            GlobalAdminAccount           = $credsGlobalAdmin
+            DisplayStartASiteOption      = $false
+            StartASiteFormUrl            = "https://o365dsc1.sharepoint.com"
+            IPAddressEnforcement         = $false
+            IPAddressWACTokenLifetime    = 15
+            CommentsOnSitePagesDisabled  = $false
+            SocialBarOnSitePagesDisabled = $false
+            DisallowInfectedFileDownload = $false
+            ExternalServicesEnabled      = $true
+            EmailAttestationRequired     = $false
+            EmailAttestationReAuthDays   = 30
+            Ensure                       = "Present"
+        }
+    }
+}
+```
 

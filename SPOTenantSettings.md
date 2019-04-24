@@ -23,6 +23,7 @@
 | **FilePickerExternalImageSearchEnabled** | Write | boolean |  ||
 | **HideDefaultThemes** | Write | boolean | Defines if the default themes are visible or hidden ||
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
+| **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 
@@ -31,4 +32,50 @@
 This resource allows users to configure and monitor the tenant settings for
 their SPO tenant settings.
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        SPOTenantSettings MyTenantSettings
+        {
+            IsSingleInstance                                = "Yes"
+            CentralAdminUrl                                 = "https://o365dsc1-admin.sharepoint.com"
+            GlobalAdminAccount                              = $credsGlobalAdmin
+            MinCompatibilityLevel                           = 16
+            MaxCompatibilityLevel                           = 16
+            SearchResolveExactEmailOrUPN                    = $false
+            OfficeClientADALDisabled                        = $false
+            LegacyAuthProtocolsEnabled                      = $true
+            RequireAcceptingAccountMatchInvitedAccount      = $true
+            SignInAccelerationDomain                        = ""
+            UsePersistentCookiesForExplorerView             = $false
+            UserVoiceForFeedbackEnabled                     = $true
+            PublicCdnEnabled                                = $false
+            PublicCdnAllowedFileTypes                       = "CSS,EOT,GIF,ICO,JPEG,JPG,JS,MAP,PNG,SVG,TTF,WOFF"
+            UseFindPeopleInPeoplePicker                     = $false
+            NotificationsInSharePointEnabled                = $true
+            OwnerAnonymousNotification                      = $true
+            ApplyAppEnforcedRestrictionsToAdHocRecipients   = $true
+            FilePickerExternalImageSearchEnabled            = $true
+            HideDefaultThemes                               = $false
+            Ensure                                          = "Present"
+        }
+    }
+}
+```
 

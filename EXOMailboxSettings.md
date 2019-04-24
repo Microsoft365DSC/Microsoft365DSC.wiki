@@ -15,4 +15,41 @@
 This resource configures settings on Mailboxes
 such as the Regional settings and its timezone.
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+$ConfigurationData = @{
+    AllNodes = @(
+        @{
+            NodeName = "localhost"
+        }
+    )
+}
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        EXOMailboxSettings OttawaTeam
+        {
+            DisplayName        = "Ottawa Employees"
+            TimeZone           = "Eastern Standard Time"
+            Locale             = "fr-CA"
+            Ensure             = "Present"
+            GlobalAdminAccount = $credsGlobalAdmin
+        }
+    }
+}
+```
 

@@ -14,4 +14,34 @@
 
 This resource allows users to create Office 365 Shared Mailboxes.
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        EXOSharedMailbox Mailbox
+        {
+            DisplayName        = "Test"
+            PrimarySMTPAddress = "Test@O365DSC1.onmicrosoft.com"
+            Aliases            = @("Joufflu@o365dsc1.onmicrosoft.com", "Gilles@O365dsc1.onmicrosoft.com")
+            Ensure             = "Present"
+            GlobalAdminAccount = $credsGlobalAdmin
+        }
+    }
+}
+```
 

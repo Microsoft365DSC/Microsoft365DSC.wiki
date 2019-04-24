@@ -15,4 +15,35 @@
 
 This resource is used to add and update channels in existing Teams.
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        TeamsChannel MyChannel
+        {
+            TeamName           = "SuperSecretTeam"
+            DisplayName        = "SP2013 Review teams group"
+            NewDisplayName     = "SP2016 Review teams group"
+            Description        = "SP2016 Code reviews for SPFX"
+            Ensure             = "Present"
+            GlobalAdminAccount = $credsGlobalAdmin
+        }
+    }
+}
+```
 

@@ -45,4 +45,33 @@ This resource configures Security and Compliance Center Admin Audit Log.
         }
 ```
 
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Office365DSC
+
+    node localhost
+    {
+        O365AdminAuditLogConfig Settings
+        {
+            IsSingleInstance                = "Yes"
+            UnifiedAuditLogIngestionEnabled = "Enabled"
+            Ensure                          = "Present"
+            GlobalAdminAccount              = $credsGlobalAdmin
+        }
+    }
+}
+```
 
