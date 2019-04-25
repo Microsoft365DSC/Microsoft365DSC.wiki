@@ -37,6 +37,7 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
+- [SPOHubSite](SPOHubSite)
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
 - [SPOSearchResultSource](SPOSearchResultSource)
 - [SPOSharingSettings](SPOSharingSettings)
