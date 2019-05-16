@@ -44,6 +44,8 @@ The following wiki acts as the official support document for the Office365DSC mo
 - [SPOSite](SPOSite)
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
+- [SPOStorageEntity](SPOStorageEntity)
+- [SPOTheme](SPOTheme)
 
 ![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
 
