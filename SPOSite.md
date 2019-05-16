@@ -31,6 +31,7 @@
 | **ShowPeoplePickerSuggestionsForGuestUsers** | Write | boolean | To enable the option to search for existing guest users at Site Collection Level, set this parameter to $true. ||
 | **DefaultSharingLinkType** | Write | string | None - Respect the organization default sharing link type AnonymousAccess - Sets the default sharing link for this site to an Anonymous Access or Anyone link Internal - Sets the default sharing link for this site to the organization link or company shareable link Direct - Sets the default sharing link for this site to the Specific people link |None, AnonymousAccess,  Internal, Direct|
 | **DefaultLinkPermission** | Write | string | The default link permission for the site collection |None, View,  Edit|
+| **HubUrl** | Write | string | The URL of the Hub site the site collection needs to get connected to ||
 | **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||

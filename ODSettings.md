@@ -20,7 +20,9 @@
 | **Ensure** | Write | String | Present ensures the user exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
-## Description
+# ODSettings
+
+### Description
 
 This resource allows admins to manage blocked file types,
 blocked domains and MAC Sync.
