@@ -48,9 +48,5 @@ The following wiki acts as the official support document for the Office365DSC mo
 ![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
 
 - [TeamsChannel](TeamsChannel)
-- [TeamsFunSettings](TeamsFunSettings)
-- [TeamsGuestSettings](TeamsGuestSettings)
-- [TeamsMemberSettings](TeamsMemberSettings)
-- [TeamsMessageSettings](TeamsMessageSettings)
 - [TeamsTeam](TeamsTeam)
 - [TeamsUser](TeamsUser)
