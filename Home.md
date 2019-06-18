@@ -33,6 +33,10 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 - [ODSettings](ODSettings)
 
+![Security & COmpliance](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SecurityAndCOmpliance.png)
+
+- [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
+
 ![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SharePoint.jpg)
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
