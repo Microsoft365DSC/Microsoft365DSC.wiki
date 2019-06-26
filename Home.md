@@ -37,6 +37,8 @@ The following wiki acts as the official support document for the Office365DSC mo
 
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
+- [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
+- [SCSupervisoryReviewRule](SCSupervisoryReviewRule)
 
 ![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SharePoint.jpg)
 
