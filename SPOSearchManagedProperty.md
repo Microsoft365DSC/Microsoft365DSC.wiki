@@ -23,7 +23,7 @@
 | **FinerQueryTokenization** | Write | boolean | By default, search tokenizes queries coarser than content. If a managed property 'ID' contains the string '1-23-456#7', and you query ID:'1-23', you might not get a partial match because search didn't break the query into small enough parts. Consider selecting finer query tokenization if the content of this managed property contains separators such as dots and dashes. Finer query tokenization makes queries against this managed property slower. ||
 | **MappedCrawledProperties** | Write | string[] | Names of the crawled properties that are mapped to this managed property ||
 | **CompanyNameExtraction** | Write | boolean | Enables the system to extract company name entities from the managed property when crawling new or updated items. Afterwards, the extracted entities can be used to set up refiners in the web part. ||
-| **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
+| **Ensure** | Write | string | Present ensures the Search Managed Property exists. |Present|
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

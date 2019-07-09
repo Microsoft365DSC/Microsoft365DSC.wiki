@@ -12,7 +12,7 @@
 | **QueryTransform** | Write | string | Change incoming queries to use this new query text instead. Include the incoming query in the new text by using the query variable '{searchTerms}'. ||
 | **ShowPartialSearch** | Write | boolean | Show partial search or not ||
 | **UseAutoDiscover** | Write | boolean | Specifies if AutoDiscover should be used for the Exchange Source URL ||
-| **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
+| **Ensure** | Write | string | Present ensures the Search Result Source exists. |Present|
 | **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

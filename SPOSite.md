@@ -24,7 +24,7 @@
 | **DisableAppViews** | Write | string | Disables or enables AppViews. |Unknown, Disabled,  NotDisabled|
 | **DisableCompanyWideSharingLinks** | Write | string | Disables or enables company wide sharing links. |Unknown, Disabled,  NotDisabled|
 | **DisableFlows** | Write | string | Disables or enables Flows. |Unknown, Disabled,  NotDisabled|
-| **RestrictedToGeo** | Write | string | Defines geo-restriction settings for this site |BlockMoveOnly,  BlockFull|
+| **RestrictedToGeo** | Write | string | Defines geo-restriction settings for this site |NoRestriction,  BlockMoveOnly,  BlockFull,  Unknown|
 | **SharingAllowedDomainList** | Write | string | Specifies a list of email domains that is allowed for sharing with the external collaborators. Use the space character as the delimiter. ||
 | **SharingBlockedDomainList** | Write | string | Specifies a list of email domains that is blocked for sharing with the external collaborators. ||
 | **SharingDomainRestrictionMode** | Write | string | Specifies the external sharing mode for domains. |None, AllowList,  BlockList|

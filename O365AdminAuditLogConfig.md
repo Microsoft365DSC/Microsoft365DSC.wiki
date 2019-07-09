@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
-| **Ensure** | write | string | 'Present' is the only value accepted, configurations using 'Ensure = 'Absent'' will throw an Error! |Present, Absent|
+| **Ensure** | Write | string | 'Present' is the only value accepted. |Present|
 | **UnifiedAuditLogIngestionEnabled** | Required | string | Determins if Unified Audit Log Ingestion is enabled |Enabled, Disabled|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
