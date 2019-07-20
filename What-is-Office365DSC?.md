@@ -70,3 +70,8 @@ Azure DevOPS requires you to login to your project's portal on a regular basis i
 
 ![ReverseDSC for Office365DSC](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/extract.jpg)
 ## Extract Configuration from Existing Tenants
+Office365DSC is the very first PowerShell project that natively supports ReverseDSC. This means that by simply installing the module, you are able to leverage ReverseDSC to extract the entire configuration of any existing tenants. The module exposes a cmdlet called **Export-O365Configuration** which launches a Graphical User Interface (GUI) that allows you to pick and choose what configuration components you wish to extract in a granular fashion.
+![Office365DSC Export GUI](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/GUI.jpg)
+Upon providing credentials for a Global Tenant Admin account, the tool will begin the extraction of the configuration. Once it completes the extraction, it will prompt you to specify a destination directory to store the extracted artefacts. 
+
+The tool will extract several artifacts, including all SharePoint Add-ins and Frameworks packages, the configuration itself, and a metadata file that contains all variables that are specific to your environment. That metadata file (.psd1) abstracts components of you configuration, such as the tenant name, in order to make it as easy as possible for you to replicate those configurations across tenants. As an example, you can extract the configuration from any given tenant using the ReverseDSC functionality, open the extracted .psd1 metadata file, change the tenant's name to a new destination, and apply that new configuration. This allows organizations to keep the configuration of multiple tenants in synchronization with one another.
