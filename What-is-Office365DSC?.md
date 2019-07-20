@@ -66,4 +66,7 @@ This option involves creating one or multiple Azure DevOPS Release pipelines tha
 This approach is very low-cost compare to some of the other options discussed above, and integrated best if you are already leveraging Azure DevOPS to mange your entire configuraton-as-code- life cycle. You can control the frequency at which the Release pipeline is scheduled for execution, and can manage notifications in the case where a configuration drift is detected. It also makes it very easy to scale performance or monitor multiple tenants for compliance.
 
 **Cons**:
-Azure DevOPS requires you to login to your project's portal on a regular basis in order to keep these schedules pipelines active. This could prove to be an issue for organizations that wish to write their configuration once and ensure continuous monitoring over time without making any changes to their environment. 
+Azure DevOPS requires you to login to your project's portal on a regular basis in order to keep these schedules pipelines active. This could prove to be an issue for organizations that wish to write their configuration once and ensure continuous monitoring over time without making any changes to their environment.
+
+![ReverseDSC for Office365DSC](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/extract.jpg)
+## Extract Configuration from Existing Tenants
