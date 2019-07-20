@@ -34,7 +34,14 @@ SPOSearchManagedProperty SearchMP
 
 Just like any other normal PowerShell DSC configuration, your Office365DSC file will need to be compiled into a .MOF file for the Local Configuration Manager to be able to apply it. Once your configuration file has been compiled, you can execute the configuration process by calling into the **Start-DSCConfiguration** PowerShell cmdlet. All configuration resources defined by Office365DSC will make remote calls back to the Office 365 tenant using various underlying frameworks and components (Microsoft Teams PowerShell Module, SharePoint PnP, Azure Active Directory, etc.). It is therefore important that the machine that executes the configuration has internet connectivity back to the Office 365 tenant you are trying to configure. For additional information on how to get started with PowerShell Desired State Configuration, you can refer to the [Introduction to PowerShell Desired State Configuraton](https://channel9.msdn.com/Series/SharePoint-Automation-with-DSC/Video-Introduction-to-PowerShell-DSC) training video.
 
+
 ![Ensuring Compliance](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/Monitoring.png)
 ## Ensuring Compliance
 
-By default, the PowerShell Desired State Configuration engine, known as the **Local Configuration Manager** executes what we call consistency checks every 15 minutes. A consistency check is effectively the process of making sure that the Office 365 Tenant is still configured the way we told him to within our Office365DSC configuration file, and to make sure that no configuration drifts occurred.
+By default, the PowerShell Desired State Configuration engine, known as the **Local Configuration Manager** executes what we call consistency checks every 15 minutes. A consistency check is effectively the process of making sure that the Office 365 Tenant is still configured the way we told him to within our Office365DSC configuration file, and to make sure that no configuration drifts occurred. Several options are available to monitor your Office 365 tenant for configuration drifts. O
+
+### Dedicated Agent
+In this scenario, you organization will dedicate a server (Virtual Machine) to deploying the configuration and runing the consistency checks. Consistency checks by default are performed every 15 minutes with DSC. However, this value known as the Configuration Mode Refresh rate, can be increased to up to every 31 days. It is crucial that this dedicated agent has internet connectivity in order to be able to communicate back to your Office 365 tenant.
+
+**Pros**
+The advantages of using a dedicated agent is that you can leverage Azure Automation DSC to act as a Pull Server to centrally store the configuration of your tenants. In addition to providing you with a central location to store the configuration for what can be multiple tenants, Azure Automation DSC also provides you with some rich reporting on the compliance of your Office 365 tenants.
