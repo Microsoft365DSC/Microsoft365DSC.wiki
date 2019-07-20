@@ -45,3 +45,4 @@ In this scenario, you organization will dedicate a server (Virtual Machine) to d
 
 **Pros**
 The advantages of using a dedicated agent is that you can leverage Azure Automation DSC to act as a Pull Server to centrally store the configuration of your tenants. In addition to providing you with a central location to store the configuration for what can be multiple tenants, Azure Automation DSC also provides you with some rich reporting on the compliance of your Office 365 tenants.
+![Azure Automation DSC Monitoring Office 365 Tenants' Compliance](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/AzureAutomationTenantCompliance.jpg)
