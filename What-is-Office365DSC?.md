@@ -52,3 +52,18 @@ This approach requires you to have an active machine that needs to stayed powere
 
 ## Dedicated Container Agent
 Another very common approach to executing Office365DSC script and ensure continuous monitoring is to use a container as a dedicated agent. This approach requires you to use a container image that offers a version of PowerShell which comes with the Local Configuration Manager. This means that we are not able to use any Core or Nano images to run our agent from. The recommended Container image at this point is to run the agent as a [mcr.microsoft.com/windows:1903](https://hub.docker.com/_/microsoft-windows) docker image.
+
+**Pros**: 
+This approach will reduce the overall cost of having a dedicated agent, compared to the dedicated Virtual Machine approach described above. It also allows you to run several agents, either to scale performance or to manage multiple tenants, on the same container host.
+
+**Cons**:
+Although you can run multiple agents at a lower cost using this approach, you still need a container host to exists somewhere which can add complexity to the solution, especially if you are not looking at scaling up performance or monitoring more than 1 tenant. It is also important to account for the fact that Azure Container Instances does not yet support versions of containers that offer a full Local Configuration Manager, which therefore prevents us from using this as a potential option.
+
+## Azure DevOPS Monitoring Pipelines
+This option involves creating one or multiple Azure DevOPS Release pipelines that will remotely validate the compliance of your Office 365 tenant and schedule them on a regular interval. This approach is explained in more details at [Monitor the Compliance of your Office 365 Configuration with Azure DevOPS and DSC](http://nikcharlebois.com/monitor-the-compliance-of-your-office-365-configuration-with-azure-devops-and-dsc/).
+
+**Pros**:
+This approach is very low-cost compare to some of the other options discussed above, and integrated best if you are already leveraging Azure DevOPS to mange your entire configuraton-as-code- life cycle. You can control the frequency at which the Release pipeline is scheduled for execution, and can manage notifications in the case where a configuration drift is detected. It also makes it very easy to scale performance or monitor multiple tenants for compliance.
+
+**Cons**:
+Azure DevOPS requires you to login to your project's portal on a regular basis in order to keep these schedules pipelines active. This could prove to be an issue for organizations that wish to write their configuration once and ensure continuous monitoring over time without making any changes to their environment. 
