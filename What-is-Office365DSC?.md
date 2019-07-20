@@ -3,7 +3,7 @@ Office365DSC is a PowerShell Desired State Configuration module that is distribu
 ![Configuration as Code](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/Configascode.png)
 ## Automate Configuration Settings
 
-The Office365DSC module allows Office 365 administrators to define how the configuration of the various workloads (SharePoint, Exchange, Security & Compliance, Teams, etc.), and apply the configuration in an automated way. For example, administrator that which to deploy a new Search Managed Property to their SharePoint Online workload, can do so with similar lines of code (all code examples ca be found on the [https://github.com/microsoft/Office365DSC/wiki](Resources List) wiki page):
+The Office365DSC module allows Office 365 administrators to define how the configuration of the various workloads (SharePoint, Exchange, Security & Compliance, Teams, etc.), and apply the configuration in an automated way. For example, administrator that which to deploy a new Search Managed Property to their SharePoint Online workload, can do so with similar lines of code (all code examples ca be found on the [Resources List](https://github.com/microsoft/Office365DSC/wiki) wiki page):
 
 ```powershell
 SPOSearchManagedProperty SearchMP
