@@ -44,5 +44,8 @@ By default, the PowerShell Desired State Configuration engine, known as the **Lo
 In this scenario, you organization will dedicate a server (Virtual Machine) to deploying the configuration and runing the consistency checks. Consistency checks by default are performed every 15 minutes with DSC. However, this value known as the Configuration Mode Refresh rate, can be increased to up to every 31 days. It is crucial that this dedicated agent has internet connectivity in order to be able to communicate back to your Office 365 tenant.
 
 **Pros**
-The advantages of using a dedicated agent is that you can leverage Azure Automation DSC to act as a Pull Server to centrally store the configuration of your tenants. In addition to providing you with a central location to store the configuration for what can be multiple tenants, Azure Automation DSC also provides you with some rich reporting on the compliance of your Office 365 tenants.
+The advantages of using a dedicated agent is that you can leverage Azure Automation DSC to act as a Pull Server to centrally store the configuration of your tenants. In addition to providing you with a central location to store the configuration for what can be multiple tenants, Azure Automation DSC also provides you with some rich reporting on the compliance of your Office 365 tenants. This provides rich reporting dashboards for your user and makes it easy to identify and report on any configuration drifts across any of your environments.
 ![Azure Automation DSC Monitoring Office 365 Tenants' Compliance](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/AzureAutomationTenantCompliance.jpg)
+
+**Cons**
+This approach requires you to have an active machine that needs to stayed powered-up, just so that it can act as a middle-man and communicate back to your Office 365 tenants remotely and ensure its compliance.
