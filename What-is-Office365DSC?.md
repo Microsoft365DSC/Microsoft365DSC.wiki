@@ -48,4 +48,4 @@ The advantages of using a dedicated agent is that you can leverage Azure Automat
 ![Azure Automation DSC Monitoring Office 365 Tenants' Compliance](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/AzureAutomationTenantCompliance.jpg)
 
 **Cons**
-This approach requires you to have an active machine that needs to stayed powered-up, just so that it can act as a middle-man and communicate back to your Office 365 tenants remotely and ensure its compliance.
+This approach requires you to have an active machine that needs to stayed powered-up, just so that it can act as a middle-man and communicate back to your Office 365 tenants remotely and ensure its compliance. This can add unnecessary complexity to your solution and incur additional costs that may be avoided by using one of the approaches discussed below. It is important to note however that it is still, to this day, the only approach that will let you use Azure Automation DSC. 
