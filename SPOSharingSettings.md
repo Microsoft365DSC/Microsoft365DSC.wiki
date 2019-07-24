@@ -25,7 +25,6 @@
 | **NotifyOwnersWhenItemsReshared** | Write | boolean | When this parameter is set to $true and another user re-shares a document from a userâ€™s OneDrive for Business, the OneDrive for Business owner is notified by e-mail. ||
 | **DefaultLinkPermission** | Write | string | Specifies the link permission on the tenant level. |View, Edit|
 | **RequireAcceptingAccountMatchInvitedAccount** | Write | boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
@@ -57,7 +56,6 @@ Configuration Example
         SPOSharingSettings MyTenant
         {
             IsSingleInstance                              = "Yes"
-            CentralAdminUrl                               = "https://o365dsc1-admin.sharepoint.com"
             GlobalAdminAccount                            = $credsGlobalAdmin
             SharingCapability                             = 'ExternalUserSharingOnly'
             ShowEveryoneClaim                             = $false

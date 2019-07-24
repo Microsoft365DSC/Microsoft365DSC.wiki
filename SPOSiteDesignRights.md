@@ -8,7 +8,6 @@
 | **UserPrincipals** | Write | string[] | List of user principals with seperated by commas to site design rights. ||
 | **Rights** | Write | string | Rights to grant user principals on site design rights. |View, None|
 | **Ensure** | Write | String | Used to add or remove list of users from site design rights. |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||
 
 # SPOSiteDesignRights
@@ -89,7 +88,6 @@ Configuration Example
             UserPrincipals     = "jdoe@O365DSC1.onmicrosoft.com"
             Rights             = "View"
             Ensure             = "Present"
-            CentralAdminUrl    = "https://o365dsc1-admin.sharepoint.com"
             GlobalAdminAccount = $credsGlobalAdmin
         }
     }

@@ -16,7 +16,6 @@
 | **ExternalServicesEnabled** | Write | boolean | Enables external services for a tenant. External services are defined as services that are not in the Office 365 datacenters. ||
 | **EmailAttestationRequired** | Write | boolean | Sets email attestation to required ||
 | **EmailAttestationReAuthDays** | Write | uint32 | Sets email attestation re-auth days ||
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **Ensure** | Write | String | Only value accepted is 'Present' |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
@@ -48,7 +47,6 @@ Configuration Example
         SPOAccessControlSettings MyTenantAccessControlSettings
         {
             IsSingleInstance             = "Yes"
-            CentralAdminUrl              = "https://o365dsc1-admin.sharepoint.com"
             GlobalAdminAccount           = $credsGlobalAdmin
             DisplayStartASiteOption      = $false
             StartASiteFormUrl            = "https://o365dsc1.sharepoint.com"

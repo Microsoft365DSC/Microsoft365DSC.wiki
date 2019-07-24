@@ -13,7 +13,6 @@
 | **PreviewImageUrl** | Write | string | Site design preview image url. ||
 | **Version** | Write | uint32 | Site design version number. ||
 | **Ensure** | Write | String | Used to add or remove site design. |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration. ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||
 
 # SPOSiteDesign
@@ -127,7 +126,6 @@ Configuration Example
             Description         = "Created by DSC"
             PreviewImageAltText = "Office 365"
             Ensure             = "Present"
-            CentralAdminUrl    = "https://o365dsc1-admin.sharepoint.com"
             GlobalAdminAccount = $credsGlobalAdmin
         }
     }

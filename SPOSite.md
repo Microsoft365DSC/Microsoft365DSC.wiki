@@ -5,8 +5,8 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Url** | Key | string | The URL of the site collection ||
-| **Owner** | Write | string | The username of the site collection administrator ||
-| **StorageQuota** | Write | uint32 | The resource quota to apply to the site collection ||
+| **Owner** | Key | string | The username of the site collection administrator ||
+| **StorageQuota** | Write | uint32 | The resource quota to apply to the site collection. Default value is 26214400 ||
 | **Title** | Write | string | The title of the site ||
 | **CompatibilityLevel** | Write | uint32 | The compatibility level of the site ||
 | **LocaleId** | Write | uint32 | The locale code of the site ||
@@ -33,7 +33,6 @@
 | **DefaultLinkPermission** | Write | string | The default link permission for the site collection |None, View,  Edit|
 | **HubUrl** | Write | string | The URL of the Hub site the site collection needs to get connected to ||
 | **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description
@@ -62,7 +61,6 @@ Configuration Example
         SPOSite ee4a977d-4d7d-4968-9238-2a1702aa699c
         {
             Url                                         = "https://office365dsc.sharepoint.com/sites/testsite1"
-            CentralAdminUrl                             = "https://Office365DSC-admin.sharepoint.com"
             StorageQuota                                = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"
@@ -91,7 +89,6 @@ Configuration Example
         SPOSite ecd9c36d-d67b-46e6-801d-6faf145fd1d5
         {
             Url                                         = "https://office365dsc.sharepoint.com/sites/testsite2"
-            CentralAdminUrl                             = "https://Office365DSC-admin.sharepoint.com"
             StorageQuota                                = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"
@@ -120,7 +117,6 @@ Configuration Example
         SPOSite 6603245d-2cf0-45fa-b2ce-46060b2ffaca
         {
             Url                                         = "https://office365dsc.sharepoint.com/sites/testsite3"
-            CentralAdminUrl                             = "https://Office365DSC-admin.sharepoint.com"
             StorageQuota                                = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"
@@ -149,7 +145,6 @@ Configuration Example
         SPOSite ff3f784a-5611-4f61-81a4-4e17b1ee382b
         {
             Url                                         = "https://office365dsc.sharepoint.com/sites/testsite4"
-            CentralAdminUrl                             = "https://Office365DSC-admin.sharepoint.com"
             StorageQuota                                = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"
@@ -178,7 +173,6 @@ Configuration Example
         SPOSite dedbecc0-f869-4e8b-8518-f4d15e6257d7
         {
             Url                                         = "https://office365dsc.sharepoint.com/sites/testsite5"
-            CentralAdminUrl                             = "https://Office365DSC-admin.sharepoint.com"
             StorageQuota                                = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"

@@ -22,7 +22,6 @@
 | **ApplyAppEnforcedRestrictionsToAdHocRecipients** | Write | boolean |  ||
 | **FilePickerExternalImageSearchEnabled** | Write | boolean |  ||
 | **HideDefaultThemes** | Write | boolean | Defines if the default themes are visible or hidden ||
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
@@ -54,7 +53,6 @@ Configuration Example
         SPOTenantSettings MyTenantSettings
         {
             IsSingleInstance                                = "Yes"
-            CentralAdminUrl                                 = "https://o365dsc1-admin.sharepoint.com"
             GlobalAdminAccount                              = $credsGlobalAdmin
             MinCompatibilityLevel                           = 16
             MaxCompatibilityLevel                           = 16

@@ -8,7 +8,6 @@
 | **** | Write | IsInverted | This value should be false for light themes and true for dark themes; it controls whether SharePoint uses dark or light theme colors to render text on colored backgrounds. ||
 | **Palette** | Write | String | Specifies the color scheme which composes your theme. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 
@@ -54,7 +53,6 @@ Configuration Example
         SPOTheme MySPOTheme
         {
             GlobalAdminAccount = $credsGlobalAdmin
-            CentralAdminUrl    = "https://o365spoapp-admin.sharepoint.com"
             Name               = "PSTheme1"
             IsInverted         = $false
             Palette            = '{

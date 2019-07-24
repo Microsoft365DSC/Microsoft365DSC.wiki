@@ -13,7 +13,6 @@
 | **ShowPartialSearch** | Write | boolean | Show partial search or not ||
 | **UseAutoDiscover** | Write | boolean | Specifies if AutoDiscover should be used for the Exchange Source URL ||
 | **Ensure** | Write | string | Present ensures the Search Result Source exists. |Present|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description
@@ -48,7 +47,6 @@ Configuration Example
             Type               = "SharePoint"
             GlobalAdminAccount = $credsGlobalAdmin
             Ensure             = "Present"
-            CentralAdminUrl    = "https://Office365DSC-admin.sharepoint.com"
         }
     }
 }

@@ -12,7 +12,6 @@
 | **AllowedToJoin** | Write | string[] | The users or mail-enabled security groups which are allowed to associate their site with a hub site ||
 | **SiteDesignId** | Write | string | The guid of the site design to link to the hub site ||
 | **Ensure** | Write | string | Present ensures the site collection is registered as hub site, absent ensures it is unregistered |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description
@@ -56,7 +55,6 @@ Configuration Example
             AllowedToJoin        = @("admin@office365dsc.onmicrosoft.com","superuser@office365dsc.onmicrosoft.com")
             SiteDesignId         = "f7eba920-9cca-4de8-b5aa-1da75a2a893c"
             Ensure               = "Present"
-            CentralAdminUrl      = "https://office365dsc-admin.sharepoint.com"
             GlobalAdminAccount   = $credsGlobalAdmin
         }
     }

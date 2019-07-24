@@ -9,7 +9,6 @@
 | **Publish** | Write | boolean | This will deploy/trust an app into the app catalog. ||
 | **Overwrite** | Write | boolean | Overwrites the existing app package if it already exists. ||
 | **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description
@@ -41,7 +40,6 @@ Configuration Example
             Identity           = "DemoApp"
             Path               = "C:\Demo\DemoApp.sppkg"
             Publish            = $true
-            CentralAdminUrl    = "https://Office365DSC-admin.sharepoint.com"
             GlobalAdminAccount = $credsGlobalAdmin
             Ensure             = "Present"
         }
@@ -51,7 +49,6 @@ Configuration Example
             Identity           = "DemoApp2"
             Path               = "C:\Demo\DemoApp2.app"
             Publish            = $true
-            CentralAdminUrl    = "https://Office365DSC-admin.sharepoint.com"
             GlobalAdminAccount = $credsGlobalAdmin
             Ensure             = "Present"
         }

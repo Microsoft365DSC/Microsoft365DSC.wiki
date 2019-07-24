@@ -24,7 +24,6 @@
 | **MappedCrawledProperties** | Write | string[] | Names of the crawled properties that are mapped to this managed property ||
 | **CompanyNameExtraction** | Write | boolean | Enables the system to extract company name entities from the managed property when crawling new or updated items. Afterwards, the extracted entities can be used to set up refiners in the web part. ||
 | **Ensure** | Write | string | Present ensures the Search Managed Property exists. |Present|
-| **CentralAdminUrl** | Required | string | The Url of the SharePoint Online Central Administration ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description
@@ -61,7 +60,6 @@ Configuration Example
             CompanyNameExtraction       = $False
             AllowMultipleValues         = $True
             Aliases                     = $True
-            CentralAdminUrl             = "https://Office365DSC-admin.sharepoint.com"
             Queryable                   = $True
             Name                        = "TestManagedProperty"
             Safe                        = $True
