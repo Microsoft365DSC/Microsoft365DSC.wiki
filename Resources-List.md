@@ -31,6 +31,7 @@
 
 ![Security & Compliance](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SecurityAndCompliance.png)
 
+- [SCComplianceCase](SCComplianceCase)
 - [SCComplianceTag](SCComplianceTag)
 - [SCDLPCompliancePolicy](SCDLPCompliancePolicy)
 - [SCDLPComplianceRule](SCDLPComplianceRule)
