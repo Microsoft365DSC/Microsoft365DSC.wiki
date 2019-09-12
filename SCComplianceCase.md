@@ -4,11 +4,11 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | The Name parameter specifies the unique name of the complaiance tag. ||
+| **Name** | Key | String | The Name parameter specifies the unique name of the compliance case. ||
 | **Description** | Write | String | The description of the case. ||
 | **Ensure** | Write | String | Specify if this case should exist or not. |Present, Absent|
 | **Status** | Write | String | Status for the case. Can either be 'Active' or 'Closed' |Active, Closed|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin Account ||
 
 # SCComplianceCase
 
