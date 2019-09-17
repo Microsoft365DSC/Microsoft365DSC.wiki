@@ -31,6 +31,8 @@
 
 ![Security & Compliance](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SecurityAndCompliance.png)
 
+- [SCCaseHoldPolicy](SCCaseHoldPolicy)
+- [SCCaseHoldRule](SCCaseHoldRule)
 - [SCComplianceCase](SCComplianceCase)
 - [SCComplianceSearch](SCComplianceSearch)
 - [SCComplianceSearchAction](SCComplianceSearchAction)
