@@ -32,6 +32,8 @@
 | **DefaultSharingLinkType** | Write | string | None - Respect the organization default sharing link type AnonymousAccess - Sets the default sharing link for this site to an Anonymous Access or Anyone link Internal - Sets the default sharing link for this site to the organization link or company shareable link Direct - Sets the default sharing link for this site to the Specific people link |None, AnonymousAccess,  Internal, Direct|
 | **DefaultLinkPermission** | Write | string | The default link permission for the site collection |None, View,  Edit|
 | **HubUrl** | Write | string | The URL of the Hub site the site collection needs to get connected to ||
+| **AnonymousLinkExpirationInDays** | Write | uint32 | Specifies that all anonymous/anyone links that have been created (or will be created) will expire after the set number of days. Only applies if OverrideTenantAnonymousLinkExpirationPolicy is set to true. To remove the expiration requirement, set the value to zero (0) ||
+| **OverrideTenantAnonymousLinkExpirationPolicy** | Write | boolean | False - Respect the organization-level policy for anonymous or anyone link expiration. True - Override the organization-level policy for anonymous or anyone link expiration (can be more or less restrictive) ||
 | **Ensure** | Write | string | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
@@ -85,6 +87,8 @@ Configuration Example
             ShowPeoplePickerSuggestionsForGuestUsers    = $false
             DefaultSharingLinkType                      = "None"
             DefaultLinkPermission                       = "None"
+            AnonymousLinkExpirationInDays               = "12"
+            OverrideTenantAnonymousLinkExpirationPolicy = $true
         }
         SPOSite ecd9c36d-d67b-46e6-801d-6faf145fd1d5
         {
@@ -113,6 +117,8 @@ Configuration Example
             ShowPeoplePickerSuggestionsForGuestUsers    = $false
             DefaultSharingLinkType                      = "None"
             DefaultLinkPermission                       = "None"
+            AnonymousLinkExpirationInDays               = "0"
+            OverrideTenantAnonymousLinkExpirationPolicy = $true
         }
         SPOSite 6603245d-2cf0-45fa-b2ce-46060b2ffaca
         {
@@ -141,6 +147,8 @@ Configuration Example
             ShowPeoplePickerSuggestionsForGuestUsers    = $false
             DefaultSharingLinkType                      = "None"
             DefaultLinkPermission                       = "None"
+            AnonymousLinkExpirationInDays               = "30"
+            OverrideTenantAnonymousLinkExpirationPolicy = $true
         }
         SPOSite ff3f784a-5611-4f61-81a4-4e17b1ee382b
         {
@@ -169,6 +177,8 @@ Configuration Example
             ShowPeoplePickerSuggestionsForGuestUsers    = $false
             DefaultSharingLinkType                      = "None"
             DefaultLinkPermission                       = "None"
+            AnonymousLinkExpirationInDays               = "12"
+            OverrideTenantAnonymousLinkExpirationPolicy = $true
         }
         SPOSite dedbecc0-f869-4e8b-8518-f4d15e6257d7
         {
@@ -197,6 +207,8 @@ Configuration Example
             ShowPeoplePickerSuggestionsForGuestUsers    = $false
             DefaultSharingLinkType                      = "None"
             DefaultLinkPermission                       = "None"
+            AnonymousLinkExpirationInDays               = "12"
+            OverrideTenantAnonymousLinkExpirationPolicy = $false
         }
     }
 }
