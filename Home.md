@@ -6,6 +6,6 @@ The following wiki acts as the official support document for the Office365DSC mo
 **Contribute to the project**
 
 * [Setup your Environment](https://github.com/microsoft/Office365DSC/wiki/Setting-up-your-Environment-to-Contribute-to-the-Project)
-* [Develop a new Resource]
+* [Develop a new Resource](DevelopNewResource)
 
 
