@@ -49,14 +49,17 @@
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
 - [SPOHubSite](SPOHubSite)
+- [SPOPropertyBag](SPOPropertyBag)
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
 - [SPOSearchResultSource](SPOSearchResultSource)
 - [SPOSharingSettings](SPOSharingSettings)
 - [SPOSite](SPOSite)
+- [SPOSiteAuditSettings](SPOSiteAuditSettings)
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 - [SPOStorageEntity](SPOStorageEntity)
 - [SPOTheme](SPOTheme)
+- [SPOUserProfileProperty](SPOUserProfileProperty)
 
 ![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
 
