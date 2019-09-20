@@ -2,7 +2,7 @@ All ReverseDSC Orchestrator Scripts are open source projects and are open to con
 
 ***
 1. **Fork the base repository**
-* Navigate to the main repository page of the Orchestrator Script you wish to contribute to (e.g. https://GitHub.com/Microsoft/SQLServerDSC.Reverse);
+* Navigate to the main repository page of the Office365DSC project (e.g. https://GitHub.com/Microsoft/Office365DSC);
 
 * In the top right corner of the page, click on the **Fork** button; ![Fork button in GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Fork.png)
 
@@ -10,7 +10,7 @@ All ReverseDSC Orchestrator Scripts are open source projects and are open to con
 
 * The forking process should only take a few seconds. While the forking is in progress you will see the following screen. ![Forking progress](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Forking.png)
 
-* Once completed, you have now a completely forked repository, meaning you have an exact replica of the main repository, under you own GitHub account. The changes you will be working on, will be done in this new forked repository. Once you are satisfied with your changes, they can be submitted back to the owners of the main Orchestrator Script repository via what we call a **Pull Request** (covered later in this post).
+* Once completed, you have now a completely forked repository, meaning you have an exact replica of the main repository, under you own GitHub account. The changes you will be working on, will be done in this new forked repository. Once you are satisfied with your changes, they can be submitted back to the owners of the main Module repository via what we call a **Pull Request** (covered later in this post).
 
 2. **Create a Feature Branch**
 
