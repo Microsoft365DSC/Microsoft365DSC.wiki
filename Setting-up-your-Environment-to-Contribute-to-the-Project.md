@@ -87,6 +87,6 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 * Provide a Summary and a Description for your Pull Request, and click on the green **Create pull request** button yet again.![Initiate last pull request](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/fini.png)
 
-* At that point, you are done! The Orchestrator Script's team will review your changes, provide feedback if required, and will merge the changes back into the official Main Repository.
+* At that point, you are done! The Core team will review your changes, provide feedback if required, and will merge the changes back into the official Main Repository.
 
-Thanks for contributing to ReverseDSC!
+Thanks for contributing to Office365DSC!
