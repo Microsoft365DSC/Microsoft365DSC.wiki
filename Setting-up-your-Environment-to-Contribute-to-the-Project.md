@@ -1,4 +1,4 @@
-All ReverseDSC Orchestrator Scripts are open source projects and are open to contribution from the community. In order to contribute to the various projects, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to an Orchestrator script by providing you with a step-by-step process. 
+The Office365DSC project is open to contribution from the community. In order to contribute to it, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to the project by providing you with a step-by-step process. 
 
 ***
 1. **Fork the base repository**
