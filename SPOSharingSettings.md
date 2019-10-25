@@ -17,13 +17,13 @@
 | **SharingAllowedDomainList** | Write | string | Specifies a list of email domains that is allowed for sharing with the external collaborators. Use the space character as the delimiter for entering multiple values. For example, â€œcontoso.com fabrikam.comâ€.  ||
 | **SharingBlockedDomainList** | Write | string | Specifies a list of email domains that is blocked or prohibited for sharing with the external collaborators. Use space character as the delimiter for entering multiple values. For example, â€œcontoso.com fabrikam.comâ€.  ||
 | **SharingDomainRestrictionMode** | Write | string | Specifies the external sharing mode for domains. |None, AllowList, BlockList|
-| **DefaultSharingLinkType** | Write | string | Lets administrators choose what type of link appears is selected in the â€œGet a linkâ€ sharing dialog box in OneDrive for Business and SharePoint Online |None, Direct, Internal, AnonymousAccess|
+| **DefaultSharingLinkType** | Write | string | Lets administrators choose what type of link appears is selected in the 'Get a link' sharing dialog box in OneDrive for Business and SharePoint Online |None, Direct, Internal, AnonymousAccess|
 | **PreventExternalUsersFromResharing** | Write | boolean | Allow or deny external users re-sharing ||
 | **ShowPeoplePickerSuggestionsForGuestUsers** | Write | boolean | Enables the administrator to hide the guest users claim in the People Picker. ||
 | **FileAnonymousLinkType** | Write | string | Configures anonymous link types for files |View, Edit|
 | **FolderAnonymousLinkType** | Write | string | Configures anonymous link types for folders |View, Edit|
 | **NotifyOwnersWhenItemsReshared** | Write | boolean | When this parameter is set to $true and another user re-shares a document from a userâ€™s OneDrive for Business, the OneDrive for Business owner is notified by e-mail. ||
-| **DefaultLinkPermission** | Write | string | Specifies the link permission on the tenant level. |View, Edit|
+| **DefaultLinkPermission** | Write | string | Specifies the link permission on the tenant level. |None, View, Edit|
 | **RequireAcceptingAccountMatchInvitedAccount** | Write | boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
