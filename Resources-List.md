@@ -60,6 +60,7 @@
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 - [SPOStorageEntity](SPOStorageEntity)
 - [SPOTenantCDNPolicy](SPOTenantCDNPolicy)
+- [SPOTenantSettings](SPOTenantSettings)
 - [SPOTheme](SPOTheme)
 - [SPOUserProfileProperty](SPOUserProfileProperty)
 
