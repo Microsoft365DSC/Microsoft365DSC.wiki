@@ -13,6 +13,7 @@
 - [EXOHostedOutboundSpamFilterPolicy](EXOHostedOutboundSpamFilterPolicy)
 - [EXOMailboxSettings](EXOMailboxSettings)
 - [EXOMailTips](EXOMailTips)
+- [EXOOrganizationConfig](EXOOrganizationConfig)
 - [EXOSafeAttachmentPolicy](EXOSafeAttachmentPolicy)
 - [EXOSafeAttachmentRule](EXOSafeAttachmentRule)
 - [EXOSafeLinksPolicy](EXOSafeLinksPolicy)
