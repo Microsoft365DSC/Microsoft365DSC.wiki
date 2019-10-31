@@ -26,10 +26,10 @@
 | **DefaultGroupAccessType** | Write | String | The DefaultGroupAccessType parameter specifies the default access type for Office 365 groups. |Private, Public|
 | **DefaultPublicFolderAgeLimit** | Write | String | The DefaultPublicFolderAgeLimit parameter specifies the default age limit for the contents of public folders across the entire organization. Content in a public folder is automatically deleted when this age limit is exceeded. This attribute applies to all public folders in the organization that don't have their own AgeLimit setting. To specify a value, enter it as a time span: dd.hh:mm:ss where d = days, h = hours, m = minutes, and s = seconds. Or, enter the value $null. The default value is blank ($null). ||
 | **DefaultPublicFolderDeletedItemRetention** | Write | String | The DefaultPublicFolderDeletedItemRetention parameter specifies the default value of the length of time to retain deleted items for public folders across the entire organization. This attribute applies to all public folders in the organization that don't have their own RetainDeletedItemsFor attribute set. ||
-| **DefaultPublicFolderIssueWarningQuota** | Write | String | The DefaultPublicFolderIssueWarningQuota parameter specifies the default value across the entire organization for the public folder size at which a warning message is sent to this folder's owners, warning that the public folder is almost full. This attribute applies to all public folders within the organization that don't have their own warning quota attribute set. The default value of this attribute is unlimited. The valid input range for this parameter is from 0 through 2199023254529 bytes(2 TB). If you enter a value of unlimited, no size limit is imposed on the public folder. ||
-| **DefaultPublicFolderMaxItemSize** | Write | String | The DefaultPublicFolderMaxItemSize parameter specifies the default maximum size for posted items within public folders across the entire organization. Items larger than the value of the DefaultPublicFolderMaxItemSize parameter are rejected. This attribute applies to all public folders within the organization that don't have their own MaxItemSize attribute set. The default value of this attribute is unlimited. ||
+| **DefaultPublicFolderIssueWarningQuota** | Write | UInt64 | The DefaultPublicFolderIssueWarningQuota parameter specifies the default value across the entire organization for the public folder size at which a warning message is sent to this folder's owners, warning that the public folder is almost full. This attribute applies to all public folders within the organization that don't have their own warning quota attribute set. The default value of this attribute is unlimited. The valid input range for this parameter is from 0 through 2199023254529 bytes(2 TB). If you enter a value of unlimited, no size limit is imposed on the public folder. ||
+| **DefaultPublicFolderMaxItemSize** | Write | UInt64 | The DefaultPublicFolderMaxItemSize parameter specifies the default maximum size for posted items within public folders across the entire organization. Items larger than the value of the DefaultPublicFolderMaxItemSize parameter are rejected. This attribute applies to all public folders within the organization that don't have their own MaxItemSize attribute set. The default value of this attribute is unlimited. ||
 | **DefaultPublicFolderMovedItemRetention** | Write | String | The DefaultPublicFolderMovedItemRetention parameter specifies how long items that have been moved between mailboxes are kept in the source mailbox for recovery purposes before being removed by the Public Folder Assistant. ||
-| **DefaultPublicFolderProhibitPostQuota** | Write | String | The DefaultPublicFolderProhibitPostQuota parameter specifies the size of a public folder at which users are notified that the public folder is full. Users can't post to a folder whose size is larger than the DefaultPublicFolderProhibitPostQuota parameter value. The default value of this attribute is unlimited. ||
+| **DefaultPublicFolderProhibitPostQuota** | Write | UInt64 | The DefaultPublicFolderProhibitPostQuota parameter specifies the size of a public folder at which users are notified that the public folder is full. Users can't post to a folder whose size is larger than the DefaultPublicFolderProhibitPostQuota parameter value. The default value of this attribute is unlimited. ||
 | **DirectReportsGroupAutoCreationEnabled** | Write | Boolean | The DirectReportsGroupAutoCreationEnabled parameter specifies whether to enable or disable the automatic creation of direct report Office 365 groups. ||
 | **DistributionGroupDefaultOU** | Write | String | The DistributionGroupDefaultOU parameter specifies the container where distribution groups are created by default. ||
 | **DistributionGroupNameBlockedWordsList** | Write | String[] | The DistributionGroupNameBlockedWordsList parameter specifies words that can't be included in the names of distribution groups. Separate multiple values with commas. ||
@@ -100,7 +100,7 @@ Configuration Example
         {
             ElcProcessingDisabled                                     = $False;
             IsSingleInstance                                          = "Yes";
-            DefaultPublicFolderProhibitPostQuota                      = "2 GB (2,147,483,648 bytes)";
+            DefaultPublicFolderProhibitPostQuota                      = 12345;
             VisibleMeetingUpdateProperties                            = "Location,AllProperties:15";
             BookingsEnabled                                           = $True;
             ExchangeNotificationRecipients                            = @();
@@ -113,7 +113,7 @@ Configuration Example
             AuditDisabled                                             = $False;
             EwsAllowMacOutlook                                        = $null;
             ConnectorsEnabledForTeams                                 = $True;
-            DefaultPublicFolderIssueWarningQuota                      = "1.7 GB (1,825,361,920 bytes)";
+            DefaultPublicFolderIssueWarningQuota                      = 12345;
             MailTipsMailboxSourcedTipsEnabled                         = $True;
             EndUserDLUpgradeFlowsDisabled                             = $False;
             DistributionGroupDefaultOU                                = $null;
@@ -128,7 +128,7 @@ Configuration Example
             GlobalAdminAccount                                        = $credsGlobalAdmin;
             ConnectorsEnabledForYammer                                = $True;
             HierarchicalAddressBookRoot                               = $null;
-            DefaultPublicFolderMaxItemSize                            = "Unlimited";
+            DefaultPublicFolderMaxItemSize                            = 12345;
             MailTipsLargeAudienceThreshold                            = 25;
             ConnectorsActionableMessagesEnabled                       = $True;
             ExchangeNotificationEnabled                               = $True;
@@ -139,7 +139,7 @@ Configuration Example
             PublicFoldersEnabled                                      = "Local";
             WebPushNotificationsDisabled                              = $False;
             MailTipsGroupMetricsEnabled                               = $True;
-            DefaultPublicFolderMovedItemRetention                     = "7.00:00:00";
+            DefaultPublicFolderMovedItemRetention                     = "07.00:00:00";
             DistributionGroupNamingPolicy                             = "";
             DefaultPublicFolderDeletedItemRetention                   = "30.00:00:00";
             MailTipsAllTipsEnabled                                    = $True;
