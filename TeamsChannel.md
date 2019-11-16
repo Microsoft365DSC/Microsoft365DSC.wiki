@@ -4,10 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **DisplayName** | Key | string | Current channel name ||
-| **TeamName** | Key | string | Name of the team the Channel belongs to ||
-| **NewDisplayName** | Write | string | Used to update current channel name ||
-| **Description** | Write | string | Channel description ||
+| **DisplayName** | Key | String | Current channel name ||
+| **TeamName** | Key | String | Name of the team the Channel belongs to ||
+| **NewDisplayName** | Write | String | Used to update current channel name ||
+| **Description** | Write | String | Channel description ||
 | **Ensure** | Write | String | Present ensures the Team channel exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

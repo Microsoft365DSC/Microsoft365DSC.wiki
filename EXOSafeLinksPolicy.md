@@ -8,7 +8,7 @@
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
 | **AdminDisplayName** | Write | String | The AdminDisplayName parameter specifies a description for the policy.  ||
 | **DoNotAllowClickThrough** | Write | Boolean | The DoNotAllowClickThrough parameter specifies whether to allow users to click through to the original URL. Valid values are: $true: The user isn't allowed to click through to the original URL. This is the default value. $false: The user is allowed to click through to the original URL. ||
-| **DoNotRewriteUrls** | Write | String[] | The DoNotRewriteUrls parameter specifies a URL that's skipped by Safe Links scanning. You can specify multiple values separated by commas. ||
+| **DoNotRewriteUrls** | Write | StringArray | The DoNotRewriteUrls parameter specifies a URL that's skipped by Safe Links scanning. You can specify multiple values separated by commas. ||
 | **DoNotTrackUserClicks** | Write | Boolean | The DoNotTrackUserClicks parameter specifies whether to track user clicks related to links in email messages. Valid values are: $true: User clicks aren't tracked. This is the default value. $false: User clicks are tracked. ||
 | **EnableForInternalSenders** | Write | Boolean | EnableForInternalSenders $true or $false ||
 | **IsEnabled** | Write | Boolean | This parameter specifies whether the rule or policy is enabled.  ||

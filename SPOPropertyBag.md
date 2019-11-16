@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Url** | Key | String | Url of the site where to configure the PropertyBag property. ||
 | **Key** | Key | String | Key that should be configured. ||
-| **Value** | Write | String | Value of the assigned key. ||
+| **Value** | Key | String | Value of the assigned key. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin ||
 

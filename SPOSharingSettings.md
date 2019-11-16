@@ -5,26 +5,26 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
-| **SharingCapability** | Write | string | Configures anonymous link types for folders |ExternalUserAndGuestSharing, Disabled, ExternalUserSharingOnly|
-| **ShowEveryoneClaim** | Write | boolean | Enables the administrator to hide the Everyone claim in the People Picker. ||
-| **ShowAllUsersClaim** | Write | boolean | Enables the administrator to hide the All Users claim groups in People Picker. ||
-| **ShowEveryoneExceptExternalUsersClaim** | Write | boolean | Enables the administrator to hide the Everyone except external users claim in the People Picker. ||
-| **ProvisionSharedWithEveryoneFolder** | Write | boolean | Creates a Shared with Everyone folder in every user's new OneDrive for Business document library. ||
-| **EnableGuestSignInAcceleration** | Write | boolean | Accelerates guest-enabled site collections as well as member-only site collections when the SignInAccelerationDomain parameter is set. ||
-| **BccExternalSharingInvitations** | Write | boolean | When the feature is enabled, all external sharing invitations that are sent will blind copy the e-mail messages listed in the BccExternalSharingsInvitationList. ||
-| **BccExternalSharingInvitationsList** | Write | string | Specifies a list of e-mail addresses to be BCC'd when the BCC for External Sharing feature is enabled.Multiple addresses can be specified by creating a comma separated list with no spaces. ||
-| **RequireAnonymousLinksExpireInDays** | Write | uint32 | Specifies all anonymous links that have been created (or will be created) will expire after the set number of days . ||
-| **SharingAllowedDomainList** | Write | string | Specifies a list of email domains that is allowed for sharing with the external collaborators. Use the space character as the delimiter for entering multiple values. For example, â€œcontoso.com fabrikam.comâ€.  ||
-| **SharingBlockedDomainList** | Write | string | Specifies a list of email domains that is blocked or prohibited for sharing with the external collaborators. Use space character as the delimiter for entering multiple values. For example, â€œcontoso.com fabrikam.comâ€.  ||
-| **SharingDomainRestrictionMode** | Write | string | Specifies the external sharing mode for domains. |None, AllowList, BlockList|
-| **DefaultSharingLinkType** | Write | string | Lets administrators choose what type of link appears is selected in the 'Get a link' sharing dialog box in OneDrive for Business and SharePoint Online |None, Direct, Internal, AnonymousAccess|
-| **PreventExternalUsersFromResharing** | Write | boolean | Allow or deny external users re-sharing ||
-| **ShowPeoplePickerSuggestionsForGuestUsers** | Write | boolean | Enables the administrator to hide the guest users claim in the People Picker. ||
-| **FileAnonymousLinkType** | Write | string | Configures anonymous link types for files |View, Edit|
-| **FolderAnonymousLinkType** | Write | string | Configures anonymous link types for folders |View, Edit|
-| **NotifyOwnersWhenItemsReshared** | Write | boolean | When this parameter is set to $true and another user re-shares a document from a userâ€™s OneDrive for Business, the OneDrive for Business owner is notified by e-mail. ||
-| **DefaultLinkPermission** | Write | string | Specifies the link permission on the tenant level. |None, View, Edit|
-| **RequireAcceptingAccountMatchInvitedAccount** | Write | boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
+| **SharingCapability** | Write | String | Configures anonymous link types for folders |ExternalUserAndGuestSharing, Disabled, ExternalUserSharingOnly|
+| **ShowEveryoneClaim** | Write | Boolean | Enables the administrator to hide the Everyone claim in the People Picker. ||
+| **ShowAllUsersClaim** | Write | Boolean | Enables the administrator to hide the All Users claim groups in People Picker. ||
+| **ShowEveryoneExceptExternalUsersClaim** | Write | Boolean | Enables the administrator to hide the Everyone except external users claim in the People Picker. ||
+| **ProvisionSharedWithEveryoneFolder** | Write | Boolean | Creates a Shared with Everyone folder in every user's new OneDrive for Business document library. ||
+| **EnableGuestSignInAcceleration** | Write | Boolean | Accelerates guest-enabled site collections as well as member-only site collections when the SignInAccelerationDomain parameter is set. ||
+| **BccExternalSharingInvitations** | Write | Boolean | When the feature is enabled, all external sharing invitations that are sent will blind copy the e-mail messages listed in the BccExternalSharingsInvitationList. ||
+| **BccExternalSharingInvitationsList** | Write | String | Specifies a list of e-mail addresses to be BCC'd when the BCC for External Sharing feature is enabled.Multiple addresses can be specified by creating a comma separated list with no spaces. ||
+| **RequireAnonymousLinksExpireInDays** | Write | UInt32 | Specifies all anonymous links that have been created (or will be created) will expire after the set number of days . ||
+| **SharingAllowedDomainList** | Write | String | Specifies a list of email domains that is allowed for sharing with the external collaborators. Use the space character as the delimiter for entering multiple values. For example, âcontoso.com fabrikam.comâ.  ||
+| **SharingBlockedDomainList** | Write | String | Specifies a list of email domains that is blocked or prohibited for sharing with the external collaborators. Use space character as the delimiter for entering multiple values. For example, âcontoso.com fabrikam.comâ.  ||
+| **SharingDomainRestrictionMode** | Write | String | Specifies the external sharing mode for domains. |None, AllowList, BlockList|
+| **DefaultSharingLinkType** | Write | String | Lets administrators choose what type of link appears is selected in the 'Get a link' sharing dialog box in OneDrive for Business and SharePoint Online |None, Direct, Internal, AnonymousAccess|
+| **PreventExternalUsersFromResharing** | Write | Boolean | Allow or deny external users re-sharing ||
+| **ShowPeoplePickerSuggestionsForGuestUsers** | Write | Boolean | Enables the administrator to hide the guest users claim in the People Picker. ||
+| **FileAnonymousLinkType** | Write | String | Configures anonymous link types for files |View, Edit|
+| **FolderAnonymousLinkType** | Write | String | Configures anonymous link types for folders |View, Edit|
+| **NotifyOwnersWhenItemsReshared** | Write | Boolean | When this parameter is set to $true and another user re-shares a document from a userâs OneDrive for Business, the OneDrive for Business owner is notified by e-mail. ||
+| **DefaultLinkPermission** | Write | String | Specifies the link permission on the tenant level. |None, View, Edit|
+| **RequireAcceptingAccountMatchInvitedAccount** | Write | Boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

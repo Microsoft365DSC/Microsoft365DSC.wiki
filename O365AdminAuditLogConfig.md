@@ -5,8 +5,8 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
-| **Ensure** | Write | string | 'Present' is the only value accepted. |Present|
-| **UnifiedAuditLogIngestionEnabled** | Required | string | Determins if Unified Audit Log Ingestion is enabled |Enabled, Disabled|
+| **Ensure** | Write | String | 'Present' is the only value accepted. |Present|
+| **UnifiedAuditLogIngestionEnabled** | Required | String | Determins if Unified Audit Log Ingestion is enabled |Enabled, Disabled|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 # O365AdminAuditLogConfig

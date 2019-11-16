@@ -4,15 +4,15 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | string | The Name of the Result Source. ||
-| **Description** | Write | string | Description of the Result Source. ||
-| **Protocol** | Required | string | The protocol of the Result Source. |Local, Remote, OpenSearch, Exchange|
-| **SourceURL** | Write | string | Address of the root site collection of the remote SharePoint farm or Exchange server. ||
-| **Type** | Write | string | Select SharePoint Search Results to search over the entire index. Select People Search Results to enable query processing specific to People Search, such as phonetic name matching or nickname matching. Only people profiles will be returned from a People Search source. |SharePoint, People|
-| **QueryTransform** | Write | string | Change incoming queries to use this new query text instead. Include the incoming query in the new text by using the query variable '{searchTerms}'. ||
-| **ShowPartialSearch** | Write | boolean | Show partial search or not ||
-| **UseAutoDiscover** | Write | boolean | Specifies if AutoDiscover should be used for the Exchange Source URL ||
-| **Ensure** | Write | string | Present ensures the Search Result Source exists. |Present|
+| **Name** | Key | String | The Name of the Result Source. ||
+| **Description** | Write | String | Description of the Result Source. ||
+| **Protocol** | Required | String | The protocol of the Result Source. |Local, Remote, OpenSearch, Exchange|
+| **SourceURL** | Write | String | Address of the root site collection of the remote SharePoint farm or Exchange server. ||
+| **Type** | Write | String | Select SharePoint Search Results to search over the entire index. Select People Search Results to enable query processing specific to People Search, such as phonetic name matching or nickname matching. Only people profiles will be returned from a People Search source. |SharePoint, People|
+| **QueryTransform** | Write | String | Change incoming queries to use this new query text instead. Include the incoming query in the new text by using the query variable '{searchTerms}'. ||
+| **ShowPartialSearch** | Write | Boolean | Show partial search or not ||
+| **UseAutoDiscover** | Write | Boolean | Specifies if AutoDiscover should be used for the Exchange Source URL ||
+| **Ensure** | Write | String | Present ensures the Search Result Source exists. |Present|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description

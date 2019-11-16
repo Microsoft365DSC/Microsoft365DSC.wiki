@@ -4,14 +4,14 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Title** | Key | string | The title of the site design. ||
-| **SiteScriptNames** | Write | string[] | The names of the site design scripts. ||
-| **WebTemplate** | Write | string | Web template to which the site design is applied to when invoked. |CommunicationSite, TeamSite|
-| **Description** | Write | string | Description of site design. ||
+| **Title** | Key | String | The title of the site design. ||
+| **SiteScriptNames** | Write | StringArray | The names of the site design scripts. ||
+| **WebTemplate** | Write | String | Web template to which the site design is applied to when invoked. |CommunicationSite, TeamSite|
+| **Description** | Write | String | Description of site design. ||
 | **IsDefault** | Write | Boolean | Is site design applied by default to web templates. ||
-| **PreviewImageAltText** | Write | string | Site design alternate preview image text. ||
-| **PreviewImageUrl** | Write | string | Site design preview image url. ||
-| **Version** | Write | uint32 | Site design version number. ||
+| **PreviewImageAltText** | Write | String | Site design alternate preview image text. ||
+| **PreviewImageUrl** | Write | String | Site design preview image url. ||
+| **Version** | Write | UInt32 | Site design version number. ||
 | **Ensure** | Write | String | Used to add or remove site design. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||
 

@@ -4,9 +4,9 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **CDNType** | Key | string | Type of Content Delivery Network. Can be 'Private' or 'Public'. |Private, Public|
-| **ExcludeRestrictedSiteClassifications** | Write | string[] | List of site classifications to exclude. ||
-| **IncludeFileExtensions** | Write | string[] | List of file extensions to include in the Policy. ||
+| **CDNType** | Key | String | Type of Content Delivery Network. Can be 'Private' or 'Public'. |Private, Public|
+| **ExcludeRestrictedSiteClassifications** | Write | StringArray | List of site classifications to exclude. ||
+| **IncludeFileExtensions** | Write | StringArray | List of file extensions to include in the Policy. ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||
 
 # SPOTenantCdnPolicy

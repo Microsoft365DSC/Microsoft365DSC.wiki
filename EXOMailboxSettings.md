@@ -4,10 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **DisplayName** | Key | string | The display name of the Shared Mailbox ||
-| **TimeZone** | Write | string | The name of the Time Zone to assign to the mailbox ||
-| **Locale** | Write | string | The code of the Locale to assign to the mailbox ||
-| **Ensure** | Write | string | Present ensures the Mailbox Settings are applied |Present|
+| **DisplayName** | Key | String | The display name of the Shared Mailbox ||
+| **TimeZone** | Write | String | The name of the Time Zone to assign to the mailbox ||
+| **Locale** | Write | String | The code of the Locale to assign to the mailbox ||
+| **Ensure** | Write | String | Present ensures the Mailbox Settings are applied |Present|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 
 ## Description

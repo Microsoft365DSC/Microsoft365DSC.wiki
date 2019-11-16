@@ -4,12 +4,12 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **DisplayName** | Key | string | The display name for the group. ||
-| **MailNickName** | Key | string | The group's Internal Name. ||
-| **ManagedBy** | Write | string[] | The group's owner user principal. ||
-| **Description** | Write | string | The group's description. ||
-| **Members** | Write | string[] | Members of the group. ||
-| **Ensure** | Write | string | Present ensures the group exists, absent ensures it is removed. |Present, Absent|
+| **DisplayName** | Key | String | The display name for the group. ||
+| **MailNickName** | Key | String | The group's Internal Name. ||
+| **ManagedBy** | Write | StringArray | The group's owner user principal. ||
+| **Description** | Write | String | The group's description. ||
+| **Members** | Write | StringArray | Members of the group. ||
+| **Ensure** | Write | String | Present ensures the group exists, absent ensures it is removed. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin. ||
 
 ## Description

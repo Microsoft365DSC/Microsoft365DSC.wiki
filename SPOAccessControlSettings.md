@@ -5,17 +5,17 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
-| **DisplayStartASiteOption** | Write | boolean | Determines whether tenant users see the Start a Site menu option ||
-| **StartASiteFormUrl** | Write | string | Specifies URL of the form to load in the Start a Site dialog. The valid values are:<emptyString> (default) - Blank by default, this will also remove or clear any value that has been set.Full URL - Example: https://contoso.sharepoint.com/path/to/form ||
-| **IPAddressEnforcement** | Write | boolean | Allows access from network locations that are defined by an administrator. ||
-| **IPAddressAllowList** | Write | string | Configures multiple IP addresses or IP address ranges (IPv4 or IPv6). Use commas to separate multiple IP addresses or IP address ranges. ||
-| **IPAddressWACTokenLifetime** | Write | uint32 | Office webapps TokenLifeTime in minutes ||
-| **CommentsOnSitePagesDisabled** | Write | boolean | When this feature is set to true, comments on site pages will be disabled ||
-| **SocialBarOnSitePagesDisabled** | Write | boolean | Disables or enables the Social Bar. It will give users the ability to like a page, see the number of views, likes, and comments on a page, and see the people who have liked a page. ||
-| **DisallowInfectedFileDownload** | Write | boolean | Prevents the Download button from being displayed on the Virus Found warning page. ||
-| **ExternalServicesEnabled** | Write | boolean | Enables external services for a tenant. External services are defined as services that are not in the Office 365 datacenters. ||
-| **EmailAttestationRequired** | Write | boolean | Sets email attestation to required ||
-| **EmailAttestationReAuthDays** | Write | uint32 | Sets email attestation re-auth days ||
+| **DisplayStartASiteOption** | Write | Boolean | Determines whether tenant users see the Start a Site menu option ||
+| **StartASiteFormUrl** | Write | String | Specifies URL of the form to load in the Start a Site dialog. The valid values are:<emptyString> (default) - Blank by default, this will also remove or clear any value that has been set.Full URL - Example: https://contoso.sharepoint.com/path/to/form ||
+| **IPAddressEnforcement** | Write | Boolean | Allows access from network locations that are defined by an administrator. ||
+| **IPAddressAllowList** | Write | String | Configures multiple IP addresses or IP address ranges (IPv4 or IPv6). Use commas to separate multiple IP addresses or IP address ranges. ||
+| **IPAddressWACTokenLifetime** | Write | UInt32 | Office webapps TokenLifeTime in minutes ||
+| **CommentsOnSitePagesDisabled** | Write | Boolean | When this feature is set to true, comments on site pages will be disabled ||
+| **SocialBarOnSitePagesDisabled** | Write | Boolean | Disables or enables the Social Bar. It will give users the ability to like a page, see the number of views, likes, and comments on a page, and see the people who have liked a page. ||
+| **DisallowInfectedFileDownload** | Write | Boolean | Prevents the Download button from being displayed on the Virus Found warning page. ||
+| **ExternalServicesEnabled** | Write | Boolean | Enables external services for a tenant. External services are defined as services that are not in the Office 365 datacenters. ||
+| **EmailAttestationRequired** | Write | Boolean | Sets email attestation to required ||
+| **EmailAttestationReAuthDays** | Write | UInt32 | Sets email attestation re-auth days ||
 | **Ensure** | Write | String | Only value accepted is 'Present' |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

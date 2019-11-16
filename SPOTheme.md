@@ -4,9 +4,11 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Property** | Write | String | Name of the property. ||
+| **Value** | Write | String | Color value in Hexadecimal. ||
 | **Name** | Key | String | The name of the theme, which appears in the theme picker UI and is also used by administrators and developers to refer to the theme in PowerShell cmdlets or calls to the SharePoint REST API. ||
-| **** | Write | IsInverted | This value should be false for light themes and true for dark themes; it controls whether SharePoint uses dark or light theme colors to render text on colored backgrounds. ||
-| **Palette** | Write | String[] | Specifies the color scheme which composes your theme. ||
+| **IsInverted** | Write | Boolean | This value should be false for light themes and true for dark themes; it controls whether SharePoint uses dark or light theme colors to render text on colored backgrounds. ||
+| **Palette** | Write | InstanceArray | Specifies the color scheme which composes your theme. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

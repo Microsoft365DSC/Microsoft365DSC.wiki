@@ -9,7 +9,7 @@
 | **FirstName** | Write | String | The first name of the user ||
 | **LastName** | Write | String | The last name of the user ||
 | **UsageLocation** | Write | String | The country code the user will be assigned to ||
-| **LicenseAssignment** | Write | String[] | The account SKU Id for the license to be assigned to the user ||
+| **LicenseAssignment** | Write | StringArray | The account SKU Id for the license to be assigned to the user ||
 | **Password** | Write | PSCredential | The password for the account. The parameter is a PSCredential object, but only the Password component will be used ||
 | **City** | Write | String | The City name of the user ||
 | **Country** | Write | String | The Country name of the user ||
@@ -25,7 +25,7 @@
 | **State** | Write | String | Specifies the state or province where the user is located ||
 | **StreetAddress** | Write | String | Specifies the street address of the user ||
 | **Title** | Write | String | Specifies the title of the user ||
-| **UserType** | Write | String | Specifies the title of the user |Guest,  Member,  Other,  Viral|
+| **UserType** | Write | String | Specifies the title of the user |Guest, Member, Other, Viral|
 | **Ensure** | Write | String | Present ensures the user exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
 

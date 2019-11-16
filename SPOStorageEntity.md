@@ -4,13 +4,13 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Key** | Key | string | The key of the storage entity. ||
-| **EntityScope** | Write | string | Scope of the storage entity. |Tenant, Site|
-| **Value** | Write | string | Value of the storage entity. ||
-| **Description** | Write | string | Description of storage entity. ||
-| **Comment** | Write | string | Comment for the storage entity. ||
-| **Ensure** | Write | string | Used to add or remove storage entity. |Present, Absent|
-| **SiteUrl** | Required | string | The url of site collection or tenant. ||
+| **Key** | Key | String | The key of the storage entity. ||
+| **EntityScope** | Write | String | Scope of the storage entity. |Tenant, Site|
+| **Value** | Write | String | Value of the storage entity. ||
+| **Description** | Write | String | Description of storage entity. ||
+| **Comment** | Write | String | Comment for the storage entity. ||
+| **Ensure** | Write | String | Used to add or remove storage entity. |Present, Absent|
+| **SiteUrl** | Required | String | The url of site collection or tenant. ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||
 
 # SPOStorageEntity

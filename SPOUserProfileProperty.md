@@ -4,8 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Key** | Write | String | Name of the User Profile Property. ||
+| **Value** | Write | String | Value of the User Profile Property. ||
 | **UserName** | Key | String | Username of the user to configure the profile properties for. E.g. John.Smith@contoso.com ||
-| **Properties** | Write | String[] | Array of MSFT_SPOUserProfilePropertyInstance representing the profile properties to set. ||
+| **Properties** | Write | InstanceArray | Array of MSFT_SPOUserProfilePropertyInstance representing the profile properties to set. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin. ||
 

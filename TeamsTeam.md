@@ -4,15 +4,15 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **DisplayName** | Key | string | Display Name of the Team ||
-| **Description** | Write | string | Description of Team. ||
-| **GroupID** | Write | string | Team group ID, only used to target a Team when duplicated display names occurs. ||
-| **MailNickName** | Write | string | MailNickName of O365 Group associated with Team ||
-| **Owner** | Write | string | Owner of the Team ||
+| **DisplayName** | Key | String | Display Name of the Team ||
+| **Description** | Write | String | Description of Team. ||
+| **GroupID** | Write | String | Team group ID, only used to target a Team when duplicated display names occurs. ||
+| **MailNickName** | Write | String | MailNickName of O365 Group associated with Team ||
+| **Owner** | Write | String | Owner of the Team ||
 | **Visibility** | Write | String | Visibility of the Team |Public, Private|
 | **AllowAddRemoveApps** | Write | Boolean | Allow add or remove apps from the Team. ||
 | **AllowGiphy** | Write | Boolean | Allow giphy in Team. ||
-| **GiphyContentRating** | Write | string | Giphy content rating of the Team. |Strict, Moderate|
+| **GiphyContentRating** | Write | String | Giphy content rating of the Team. |Strict, Moderate|
 | **AllowStickersAndMemes** | Write | Boolean | Allow stickers and mimes in the Team. ||
 | **AllowCustomMemes** | Write | Boolean | Allow custom memes in Team. ||
 | **AllowUserEditMessages** | Write | Boolean | Allow members to edit messages within Team. ||
