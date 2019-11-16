@@ -41,6 +41,7 @@
 - [SCComplianceTag](SCComplianceTag)
 - [SCDLPCompliancePolicy](SCDLPCompliancePolicy)
 - [SCDLPComplianceRule](SCDLPComplianceRule)
+- [SCFilePlanPropertyCitation](SCFilePlanPropertyCitation)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
