@@ -10,7 +10,7 @@
 | **Ensure** | Write | String | Specify if this citation should exist or not. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
-# SCFilePlanCitation
+# SCFilePlanPropertyCitation
 
 ### Description
 
