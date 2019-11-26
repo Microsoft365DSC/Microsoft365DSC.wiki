@@ -45,6 +45,8 @@
 - [SCFilePlanPropertyCategory](SCFilePlanPropertyCategory)
 - [SCFilePlanPropertyCitation](SCFilePlanPropertyCitation)
 - [SCFilePlanPropertyDepartment](SCFilePlanPropertyDepartment)
+- [SCFilePlanPropertyReferenceId](SCFilePlanPropertyReferenceId)
+- [SCFilePlanPropertySubCategory](SCFilePlanPropertySubCategory)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
