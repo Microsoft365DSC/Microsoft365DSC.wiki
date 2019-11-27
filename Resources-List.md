@@ -74,5 +74,6 @@
 ![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
 
 - [TeamsChannel](TeamsChannel)
+- [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsTeam](TeamsTeam)
 - [TeamsUser](TeamsUser)
