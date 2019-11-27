@@ -76,4 +76,5 @@
 - [TeamsChannel](TeamsChannel)
 - [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsTeam](TeamsTeam)
+- [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
 - [TeamsUser](TeamsUser)
