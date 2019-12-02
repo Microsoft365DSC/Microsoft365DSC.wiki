@@ -15,7 +15,7 @@
 | **BlockMacSync** | Write | Boolean | Block sync client on Mac ||
 | **DisableReportProblemDialog** | Write | Boolean | Disable dialog box ||
 | **DomainGuids** | Write | String | Safe domain list ||
-| **ExcludedFileExtensions** | Write | StringArray | Exclude files from being synced to OneDrive ||
+| **ExcludedFileExtensions** | Write | StringArray[] | Exclude files from being synced to OneDrive ||
 | **GrooveBlockOption** | Write | String | Groove block options |OptOut, HardOptIn, SoftOptIn|
 | **Ensure** | Write | String | Present ensures the user exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||

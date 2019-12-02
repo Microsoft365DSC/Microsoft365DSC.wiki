@@ -5,15 +5,15 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Key** | Write | String | Advanced settings key. ||
-| **Value** | Write | StringArray | Advanced settings value. ||
+| **Value** | Write | StringArray[] | Advanced settings value. ||
 | **localeKey** | Write | String | Name of the Local key. ||
-| **Settings** | Write | InstanceArray | The locale settings display names. ||
+| **Settings** | Write | InstanceArray[] | The locale settings display names. ||
 | **Name** | Key | String | The Name parameter specifies the unique name for the sensitivity label. The maximum length is 64 characters. If the value contains spaces, enclose the value in quotation marks. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
 | **Comment** | Write | String | The Comment parameter specifies an optional comment. ||
-| **AdvancedSettings** | Write | InstanceArray | The AdvancedSettings parameter enables client-specific features and capabilities on the sensitivity label. The settings that you configure with this parameter only affect apps that are designed for the setting. ||
+| **AdvancedSettings** | Write | InstanceArray[] | The AdvancedSettings parameter enables client-specific features and capabilities on the sensitivity label. The settings that you configure with this parameter only affect apps that are designed for the setting. ||
 | **DisplayName** | Write | String | The DisplayName parameter specifies the display name for the sensitivity label. The display name appears in the Microsoft Office and is used by Outlook users to select the appropriate sensitivity label before they send a message. ||
-| **LocaleSettings** | Write | InstanceArray | The LocaleSettings parameter specifies one or more localized label name or label Tooltips in different languages. Regions include all region codes supported in Office Client applications. ||
+| **LocaleSettings** | Write | InstanceArray[] | The LocaleSettings parameter specifies one or more localized label name or label Tooltips in different languages. Regions include all region codes supported in Office Client applications. ||
 | **ParentId** | Write | String | The ParentId parameter specifies the parent label that you want this label to be under (a sublabel). You can use any value that uniquely identifies the parent sensitivity label for example name. ||
 | **Priority** | Write | UInt32 | The Priority parameter specifies a priority value for the sensitivity label that determines the order of label processing. A lower integer value indicates a highter priority. ||
 | **Tooltip** | Write | String | The ToolTip parameter specifies the default tooltip and sensitivity label description that's seen by users. It the value contains spaces, enclose the value in quotation marks. ||

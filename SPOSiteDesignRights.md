@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **SiteDesignTitle** | Key | String | The title of the site design ||
-| **UserPrincipals** | Write | StringArray | List of user principals with seperated by commas to site design rights. ||
+| **UserPrincipals** | Write | StringArray[] | List of user principals with seperated by commas to site design rights. ||
 | **Rights** | Write | String | Rights to grant user principals on site design rights. |View, None|
 | **Ensure** | Write | String | Used to add or remove list of users from site design rights. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Office365 Tenant Admin. ||

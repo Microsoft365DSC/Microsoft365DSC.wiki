@@ -6,9 +6,9 @@
 | --- | --- | --- | --- | --- |
 | **DisplayName** | Key | String | The display name for the group. ||
 | **MailNickName** | Key | String | The group's Internal Name. ||
-| **ManagedBy** | Write | StringArray | The group's owner user principal. ||
+| **ManagedBy** | Write | StringArray[] | The group's owner user principal. ||
 | **Description** | Write | String | The group's description. ||
-| **Members** | Write | StringArray | Members of the group. ||
+| **Members** | Write | StringArray[] | Members of the group. ||
 | **Ensure** | Write | String | Present ensures the group exists, absent ensures it is removed. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin. ||
 

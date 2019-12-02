@@ -9,7 +9,7 @@
 | **Description** | Write | String | The description of the hub site ||
 | **LogoUrl** | Write | String | The url to the logo of the hub site ||
 | **RequiresJoinApproval** | Write | Boolean | Does the hub site require approval to join ||
-| **AllowedToJoin** | Write | StringArray | The users or mail-enabled security groups which are allowed to associate their site with a hub site ||
+| **AllowedToJoin** | Write | StringArray[] | The users or mail-enabled security groups which are allowed to associate their site with a hub site ||
 | **SiteDesignId** | Write | String | The guid of the site design to link to the hub site ||
 | **Ensure** | Write | String | Present ensures the site collection is registered as hub site, absent ensures it is unregistered |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||

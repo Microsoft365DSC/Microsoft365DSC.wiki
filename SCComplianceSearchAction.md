@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Action** | Key | String | The Action parameter specifies what type of action to define. Accepted values are Export, Retention and Purge. |Export, Purge, Retention|
 | **SearchName** | Key | String | The SearchName parameter specifies the name of the existing content search to associate with the content search action. You can specify multiple content searches separated by commas. ||
-| **FileTypeExclusionsForUnindexedItems** | Write | StringArray | The FileTypeExclusionsForUnindexedItems specifies the file types to exclude because they can't be indexed. You can specify multiple values separated by commas. ||
+| **FileTypeExclusionsForUnindexedItems** | Write | StringArray[] | The FileTypeExclusionsForUnindexedItems specifies the file types to exclude because they can't be indexed. You can specify multiple values separated by commas. ||
 | **EnableDedupe** | Write | Boolean | The EnableDedupe parameter eliminates duplication of messages when you export content search results. ||
 | **IncludeCredential** | Write | Boolean | The IncludeCredential switch specifies whether to include the credential in the results. ||
 | **IncludeSharePointDocumentVersions** | Write | Boolean | The IncludeSharePointDocumentVersions parameter specifies whether to export previous versions of the document when you use the Export switch. ||
