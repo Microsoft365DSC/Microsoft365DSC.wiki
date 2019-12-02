@@ -24,6 +24,7 @@
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
 - [O365Group](O365Group)
+- [O365OrgCustomizationSetting](O365OrgCustomizationSetting)
 - [O365User](O365User)
 
 ![OneDrive for Business](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/OneDrive.jpg)
