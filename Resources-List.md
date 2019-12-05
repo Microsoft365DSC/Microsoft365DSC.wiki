@@ -81,6 +81,7 @@
 
 - [TeamsCallingPolicy](TeamsCallingPolicy)
 - [TeamsChannel](TeamsChannel)
+- [TeamsChannelPolicy](TeamsChannelPolicy)
 - [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsMessagingPolicy](TeamsMessagingPolicy)
 - [TeamsTeam](TeamsTeam)
