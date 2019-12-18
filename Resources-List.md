@@ -83,6 +83,7 @@
 - [TeamsChannel](TeamsChannel)
 - [TeamsChannelsPolicy](TeamsChannelsPolicy)
 - [TeamsClientConfiguration](TeamsClientConfiguration)
+- [TeamsGuestCallingConfiguration](TeamsGuestCallingConfiguration)
 - [TeamsMeetingBroadcastConfiguration](TeamsMeetingBroadcastConfiguration)
 - [TeamsMeetingConfiguration](TeamsMeetingConfiguration)
 - [TeamsMeetingPolicy](TeamsMeetingPolicy)
