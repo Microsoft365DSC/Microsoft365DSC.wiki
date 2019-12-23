@@ -85,6 +85,7 @@
 - [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsGuestCallingConfiguration](TeamsGuestCallingConfiguration)
 - [TeamsGuestMeetingConfiguration](TeamsGuestMeetingConfiguration)
+- [TeamsGuestMessagingConfiguration](TeamsGuestMessagingConfiguration)
 - [TeamsMeetingBroadcastConfiguration](TeamsMeetingBroadcastConfiguration)
 - [TeamsMeetingConfiguration](TeamsMeetingConfiguration)
 - [TeamsMeetingPolicy](TeamsMeetingPolicy)
