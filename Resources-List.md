@@ -84,6 +84,7 @@
 - [TeamsChannelsPolicy](TeamsChannelsPolicy)
 - [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsEmergencyCallingPolicy](TeamsEmergencyCallingPolicy)
+- [TeamsEmergencyCallRoutingPolicy](TeamsEmergencyCallRoutingPolicy)
 - [TeamsGuestCallingConfiguration](TeamsGuestCallingConfiguration)
 - [TeamsGuestMeetingConfiguration](TeamsGuestMeetingConfiguration)
 - [TeamsGuestMessagingConfiguration](TeamsGuestMessagingConfiguration)
