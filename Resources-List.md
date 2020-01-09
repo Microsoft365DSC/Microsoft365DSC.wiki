@@ -71,6 +71,7 @@
 - [SPOSiteAuditSettings](SPOSiteAuditSettings)
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
+- [SPOSiteGroup](SPOSiteGroup)
 - [SPOStorageEntity](SPOStorageEntity)
 - [SPOTenantCDNPolicy](SPOTenantCDNPolicy)
 - [SPOTenantSettings](SPOTenantSettings)
