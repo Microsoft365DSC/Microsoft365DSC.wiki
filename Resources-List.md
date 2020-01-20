@@ -58,6 +58,7 @@
 - [SCFilePlanPropertySubCategory](SCFilePlanPropertySubCategory)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
+- [SCSensitivityLabel](SCSensitivityLabel)
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
 - [SCSupervisoryReviewRule](SCSupervisoryReviewRule)
 
