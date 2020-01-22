@@ -66,6 +66,7 @@
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
+- [SPOHomeSite](SPOHomeSite)
 - [SPOHubSite](SPOHubSite)
 - [SPOPropertyBag](SPOPropertyBag)
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
