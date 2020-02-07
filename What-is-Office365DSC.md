@@ -1,4 +1,4 @@
-Office365DSC is a PowerShell Desired State Configuration module that is distributed on the [PowerShell Gallery](https://www.powershellgallery.com/packages/Office365DSC/). The module helps small to large organizations automate the configuration, the compliance, the extraction and the documentation of Office 365 tenants.
+Office365DSC is a PowerShell Desired State Configuration module that is made available on the [PowerShell Gallery](https://www.powershellgallery.com/packages/Office365DSC/). The module helps small to large organizations automate the configuration, the compliance, the extraction and the documentation of Office 365 tenants.
 
 ![Configuration as Code](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/Configascode.png)
 ## Automate Configuration Settings
