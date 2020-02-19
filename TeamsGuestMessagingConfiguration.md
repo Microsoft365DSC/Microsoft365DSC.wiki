@@ -8,7 +8,7 @@
 | **AllowUserEditMessage** | Write | Boolean | Determines if a user is allowed to edit their own messages. ||
 | **AllowUserDeleteMessage** | Write | Boolean | Determines if a user is allowed to delete their own messages. ||
 | **AllowUserChat** | Write | Boolean | Determines if a user is allowed to chat. ||
-| **GiphyRatingType** | Write | String | Determines Giphy content restrictions. Default value is Moderate, other option is Strict. |Moderate, Strict|
+| **GiphyRatingType** | Write | String | Determines Giphy content restrictions. Default value is Moderate, other options are Strict and NoRestriction. |Moderate, Strict, NoRestriction|
 | **AllowMemes** | Write | Boolean | Determines if memes are available for use. ||
 | **AllowStickers** | Write | Boolean | Determines if stickers are available for use. ||
 | **AllowGiphy** | Write | Boolean | Determines if Giphy are available for use. ||
