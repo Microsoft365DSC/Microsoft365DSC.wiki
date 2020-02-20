@@ -4,8 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
-| **Identity** | Write | String | The Identity parameter specifies the name of the policy that you want to modify. There is only one policy named 'Default' ||
+| **Identity** | Key | String | The Identity parameter specifies the name of the policy that you want to modify. There is only one policy named 'Default' ||
 | **AdminDisplayName** | Write | String | The AdminDisplayName parameter specifies a description for the policy. ||
 | **BccSuspiciousOutboundAdditionalRecipients** | Write | StringArray[] | The BccSuspiciousOutboundAdditionalRecipients parameter specifies the recipients to add to the Bcc field of outgoing spam messages. Valid input for this parameter is an email address. Separate multiple email addresses with commas. ||
 | **BccSuspiciousOutboundMail** | Write | Boolean | The BccSuspiciousOutboundMail parameter enables or disables adding recipients to the Bcc field of outgoing spam messages. Valid input for this parameter is $true or $false. The default value is $false. You specify the additional recipients using the BccSuspiciousOutboundAdditionalRecipients parameter. ||
