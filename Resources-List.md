@@ -22,6 +22,7 @@
 - [EXOMobileDeviceMailboxPolicy](EXOMobileDeviceMailboxPolicy)
 - [EXOMailboxSettings](EXOMailboxSettings)
 - [EXOMailTips](EXOMailTips)
+- [EXOMalwareFilterPolicy](EXOMalwareFilterPolicy)
 - [EXOMalwareFilterRule](EXOMalwareFilterRule)
 - [EXOOfflineAddressBook](EXOOfflineAddressBook)
 - [EXOOnPremisesOrganization](EXOOnPremisesOrganization)
