@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Identity** | Key | String | Specify the Fully Qualified Domain Name for the AcceptedDomain. ||
 | **Ensure** | Write | String | Specify if the AcceptedDomain should exist or not. |Present, Absent|
-| **DomainType** | Write | String | The type of AcceptedDomain.  Currently the EXOAcceptedDomain DSC Resource only accepts a value of 'Authoritative'. |Authoritative|
+| **DomainType** | Write | String | The type of AcceptedDomain.  Currently the EXOAcceptedDomain DSC Resource accepts a value of 'Authoritative' and 'InternalRelay'. |Authoritative, InternalRelay|
 | **MatchSubDomains** | Write | Boolean | The MatchSubDomains parameter must be false on Authoritative domains. The default value is false. ||
 | **OutboundOnly** | Write | Boolean | The OutboundOnly must be false on Authoritative domains. The default value is false. ||
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
@@ -29,7 +29,6 @@ DomainType
 
 - Required: No (Defaults to 'Authoritative')
 - Description: The DomainType parameter specifies the accepted domain type.
-  The EXOAcceptedDomain DSC Resource only accepts a value of 'Authoritative'
 
 GlobalAdminAccount
 

@@ -1,8 +1,10 @@
 ![Exchange Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Exchange.jpg)
 
 - [EXOAcceptedDomain](EXOAcceptedDomain)
+- [EXOActiveSyncDeviceAccessRule](EXOActiveSyncDeviceAccessRule)
 - [EXOAntiPhishPolicy](EXOAntiPhishPolicy)
 - [EXOAntiPhishRule](EXOAntiPhishRule)
+- [EXOApplicationAccessPolicy](EXOApplicationAccessPolicy)
 - [EXOAtpPolicyForO365](EXOAtpPolicyForO365)
 - [EXOAvailabilityConfig](EXOAvailabilityConfig)
 - [EXOCASMailboxPlan](EXOCASMailboxPlan)
@@ -21,6 +23,7 @@
 - [EXOOrganizationRelationship](EXOOrganizationRelationship)
 - [EXOOutboundConnector](EXOOutboundConnector)
 - [EXOOwaMailboxPolicy](EXOOwaMailboxPolicy)
+- [EXOPartnerApplication](EXOPartnerApplication)
 - [EXOPolicyTipConfig](EXOPolicyTipConfig)
 - [EXORemoteDomain](EXORemoteDomain)
 - [EXOSafeAttachmentPolicy](EXOSafeAttachmentPolicy)
