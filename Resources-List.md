@@ -16,6 +16,7 @@
 - [EXOIntraOrganizationConnector](EXOIntraOrganizationConnector)
 - [EXOMailboxSettings](EXOMailboxSettings)
 - [EXOMailTips](EXOMailTips)
+- [EXOMalwareFilterRule](EXOMalwareFilterRule)
 - [EXOOnPremisesOrganization](EXOOnPremisesOrganization)
 - [EXOOrganizationConfig](EXOOrganizationConfig)
 - [EXOOrganizationRelationship](EXOOrganizationRelationship)
