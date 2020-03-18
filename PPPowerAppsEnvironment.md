@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **DisplayName** | Key | String | Display name for the PowerApps environment ||
 | **Location** | Required | String | Location of the PowerApps environment. |canada, unitedstates, europe, asia, australia, india, japan, unitedkingdom, unitedstatesfirstrelease, southamerica, france, usgov|
-| **EnvironmentSKU** | Required | String | Environment type. |Production, Trial, Sandbox|
+| **EnvironmentSKU** | Required | String | Environment type. |Production, Standard, Trial, Sandbox|
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Azure Active Directory Global Admin ||
 
