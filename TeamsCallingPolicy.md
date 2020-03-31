@@ -5,7 +5,6 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Identity** | Key | String | Identity of the Teams Calling Policy. ||
-| **AllowCalling** | Write | Boolean | Controls interop calling capabilities. Turning this on will allow Skype for Business users to have one-on-one calls with Teams users and vice-versa. ||
 | **AllowPrivateCalling** | Write | Boolean | Controls all calling capabilities in Teams. Turning this off will turn off all calling functionality in Teams. If you use Skype for Business for calling, this policy will not affect calling functionality in Skype for Business. ||
 | **AllowVoicemail** | Write | String | Enables inbound calls to be routed to voice mail. Valid options are: AlwaysEnabled, AlwaysDisabled, UserOverride. |AlwaysEnabled, AlwaysDisabled, UserOverride|
 | **AllowCallGroups** | Write | Boolean | Enables inbound calls to be routed to call groups. ||
@@ -43,7 +42,6 @@ Configuration Example
         TeamsCallingPolicy CallingPolicy
         {
             Identity                   = 'New Calling Policy'
-            AllowCalling               = $true
             AllowPrivateCalling        = $false
             AllowVoicemail             = 'UserOverride'
             AllowCallGroups            = $true
