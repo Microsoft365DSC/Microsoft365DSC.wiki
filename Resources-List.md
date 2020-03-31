@@ -69,6 +69,7 @@
 - [SCComplianceSearch](SCComplianceSearch)
 - [SCComplianceSearchAction](SCComplianceSearchAction)
 - [SCComplianceTag](SCComplianceTag)
+- [SCDeviceConditionalAccessPolicy](SCDeviceConditionalAccessPolicy)
 - [SCDLPCompliancePolicy](SCDLPCompliancePolicy)
 - [SCDLPComplianceRule](SCDLPComplianceRule)
 - [SCFilePlanPropertyAuthority](SCFilePlanPropertyAuthority)
@@ -122,4 +123,5 @@
 - [TeamsMessagingPolicy](TeamsMessagingPolicy)
 - [TeamsTeam](TeamsTeam)
 - [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
+- [TeamsUpgradePolicy](TeamsUpgradePolicy)
 - [TeamsUser](TeamsUser)
