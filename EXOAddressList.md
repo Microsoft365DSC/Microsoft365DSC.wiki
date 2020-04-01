@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The Name parameter specifies a unique name for the address list. ||
-| **ConditionalCompany** | Write | String | The ConditionalCompany parameter specifies a precanned filter that's based on the value of the recipient's Company property. ||
+| **ConditionalCompany** | Write | StringArray[] | The ConditionalCompany parameter specifies a precanned filter that's based on the value of the recipient's Company property. ||
 | **ConditionalCustomAttribute1** | Write | StringArray[] | The ConditionalCustomAttribute1 parameter specifies a precanned filter that's based on the value of the recipient's CustomAttribute1 property. ||
 | **ConditionalCustomAttribute10** | Write | StringArray[] | The ConditionalCustomAttribute10 parameter specifies a precanned filter that's based on the value of the recipient's CustomAttribute10 property. ||
 | **ConditionalCustomAttribute11** | Write | StringArray[] | The ConditionalCustomAttribute11 parameter specifies a precanned filter that's based on the value of the recipient's CustomAttribute11 property. ||
