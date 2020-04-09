@@ -1,8 +1,8 @@
-The Office365DSC project is open to contribution from the community. In order to contribute to it, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to the project by providing you with a step-by-step process. 
+The Microsoft365DSC project is open to contribution from the community. In order to contribute to it, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to the project by providing you with a step-by-step process. 
 
 ***
 1. **Fork the base repository**
-* Navigate to the main repository page of the Office365DSC project (e.g. https://GitHub.com/Microsoft/Office365DSC);
+* Navigate to the main repository page of the Office365DSC project (e.g. https://GitHub.com/Microsoft/Microsoft365DSC);
 
 * In the top right corner of the page, click on the **Fork** button; ![Fork button in GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Fork.png)
 

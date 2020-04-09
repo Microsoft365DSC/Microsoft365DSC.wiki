@@ -1,4 +1,9 @@
-![Exchange Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Exchange.jpg)
+![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Office365DSC/Microsoft365DSC/Images/AzureAD.jpg)
+- [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
+- [AADGroupsSettings](AADGroupsSettings)
+- [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
+
+![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
 
 - [EXOAcceptedDomain](EXOAcceptedDomain)
 - [EXOActiveSyncDeviceAccessRule](EXOActiveSyncDeviceAccessRule)
@@ -44,23 +49,23 @@
 - [EXOSharedMailbox](EXOSharedMailbox)
 - [EXOSharingPolicy](EXOSharingPolicy)
 
-![Office365](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Office365.jpg)
+![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
 - [O365Group](O365Group)
 - [O365OrgCustomizationSetting](O365OrgCustomizationSetting)
 - [O365User](O365User)
 
-![OneDrive for Business](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/OneDrive.jpg)
+![OneDrive for Business](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/OneDrive.jpg)
 
 - [ODSettings](ODSettings)
 
-![PowerApps](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/PowerApps.png)
+![PowerApps](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/PowerApps.png)
 
 - [PPPowerAppsEnvironment](PPPowerAppsEnvironment)
 
 
-![Security & Compliance](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SecurityAndCompliance.png)
+![Security & Compliance](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/SecurityAndCompliance.png)
 
 - [SCAuditConfigurationPolicy](SCAuditConfigurationPolicy)
 - [SCCaseHoldPolicy](SCCaseHoldPolicy)
@@ -84,7 +89,7 @@
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
 - [SCSupervisoryReviewRule](SCSupervisoryReviewRule)
 
-![SharePoint Online](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/SharePoint.jpg)
+![SharePoint Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/SharePoint.jpg)
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
@@ -105,7 +110,7 @@
 - [SPOTheme](SPOTheme)
 - [SPOUserProfileProperty](SPOUserProfileProperty)
 
-![Teams](https://github.com/Microsoft/Office365DSC/raw/Dev/Modules/Office365DSC/Dependencies/Images/Teams.jpg)
+![Teams](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Office365DSC/Microsoft365DSC/Images/Teams.jpg)
 
 - [TeamsCallingPolicy](TeamsCallingPolicy)
 - [TeamsChannel](TeamsChannel)

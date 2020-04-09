@@ -1,7 +1,7 @@
 ## Videos
 - [How to Write your First Resource](https://www.youtube.com/watch?v=Bax6eVshfwY&t=11s)
 
-Before getting ready to contribute a resource to the project, make sure you’ve read and followed the steps described in [Setting up your Environment to Contribute to the Project](https://github.com/microsoft/Office365DSC/wiki/Setting-up-your-Environment-to-Contribute-to-the-Project). 
+Before getting ready to contribute a resource to the project, make sure you've read and followed the steps described in [Setting up your Environment to Contribute to the Project](https://github.com/microsoft/Microsoft/wiki/Setting-up-your-Environment-to-Contribute-to-the-Project). 
 
 ## Select the Resource to Add
 
@@ -16,7 +16,7 @@ A few rules also apply to your resource selection:
 
 ## Create the Resource Files
 
-The best way to get started here is to simply copy and existing resource, and then to rename and modify it. All resources are found under **/Modules/Office365DSC/DSCResources**. Each resource is represented by a folder, a .psm1 file which contains the logic of the resource, a .schema.mof file which is a class defining the properties of the resource as well as with a readme.md file which describes what the resource is for.
+The best way to get started here is to simply copy and existing resource, and then to rename and modify it. All resources are found under **/Modules/Microsoft365DSC/DSCResources**. Each resource is represented by a folder, a .psm1 file which contains the logic of the resource, a .schema.mof file which is a class defining the properties of the resource as well as with a readme.md file which describes what the resource is for.
 
 The Folder, module and schema files need to be named based on the following pattern:
 * Need to start with **MSFT_** to indicate that this is for a project under the Microsoft organization.
@@ -97,7 +97,7 @@ On top of these resources specific parameters, each resource should define the *
     `$GlobalAdminAccount`
 `)`
 
-Office365DSC also supports [ReverseDSC](https://github.com/Microsoft/ReverseDSC) natively, which means that it needs to define a fourth function named **Export-TargetResource** in each resources. This function should only ever accept the **GlobalAdminAccount** property. The logic of this function should loop through each instances of your resources in the tenant, and convert them into DSC strings. Please refer to existing resources to better understand the logic of this function.
+Microsoft365DSC also supports [ReverseDSC](https://github.com/Microsoft/ReverseDSC) natively, which means that it needs to define a fourth function named **Export-TargetResource** in each resources. This function should only ever accept the **GlobalAdminAccount** property. The logic of this function should loop through each instances of your resources in the tenant, and convert them into DSC strings. Please refer to existing resources to better understand the logic of this function.
 
 ## Define the Schema
 
