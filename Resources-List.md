@@ -1,4 +1,4 @@
-![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Office365DSC/Microsoft365DSC/Images/AzureAD.jpg)
+![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AzureAD.jpg)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
 - [AADGroupsSettings](AADGroupsSettings)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
