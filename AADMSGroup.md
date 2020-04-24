@@ -1,0 +1,59 @@
+﻿# AADMSGroup
+
+## Parameters
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **DisplayName** | Key | String | DisplayName of the AADMS Group ||
+| **Description** | Write | String | Specifies a description for the group. ||
+| **GroupTypes** | Write | StringArray[] | Specifies that the group is a dynamic group. To create a dynamic group, specify a value of DynamicMembership. ||
+| **MembershipRule** | Write | String | Specifies the membership rule for a dynamic group. ||
+| **MembershipRuleProcessingState** | Write | String | Specifies the rule processing state. The acceptable values for this parameter are: On. Process the group rule or Paused. Stop processing the group rule. |On, Paused|
+| **SecurityEnabled** | Write | Boolean | Specifies whether the group is security enabled. For security groups, this value must be $True. ||
+| **MailEnabled** | Write | Boolean | Specifies whether this group is mail enabled. Currently, you cannot create mail enabled groups in Azure AD. ||
+| **MailNickname** | Write | String | Specifies a mail nickname for the group. If MailEnabled is $False you must still specify a mail nickname. ||
+| **Visibility** | Write | String | This parameter determines the visibility of the group's content and members list. |Public, Private, HiddenMembership|
+| **Ensure** | Write | String | Specify if the Azure AD Group should exist or not. |Present, Absent|
+| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Azure Active Directory Admin ||
+
+# AADMSGroup
+
+### Description
+
+This resource configures an Azure Active Directory group.
+
+## Examples
+
+### Example 1
+
+This example is used to test new resources and showcase the usage of new resources being worked on.
+It is not meant to use as a production baseline.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Microsoft365DSC
+
+    node localhost
+    {
+        AADMSGroup MyGroups
+        {
+            DisplayName                   = "DSCGroup"
+            Description                   = "Microsoft DSC Group"
+            SecurityEnabled               = $True
+            MailEnabled                   = $True
+            GroupTypes                    = @("Unified")
+            MailNickname                  = "M365DSC"
+            Visibility                    = "Private"
+            GlobalAdminAccount            = $credsGlobalAdmin
+            Ensure                        = "Present"
+        }
+    }
+}
+```
+
