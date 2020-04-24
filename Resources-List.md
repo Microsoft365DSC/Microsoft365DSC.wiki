@@ -1,6 +1,7 @@
 ![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AzureAD.jpg)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
 - [AADGroupsSettings](AADGroupsSettings)
+- [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
 
 ![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
