@@ -111,7 +111,7 @@
 - [SPOTheme](SPOTheme)
 - [SPOUserProfileProperty](SPOUserProfileProperty)
 
-![Teams](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Office365DSC/Microsoft365DSC/Images/Teams.jpg)
+![Teams](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Teams.jpg)
 
 - [TeamsCallingPolicy](TeamsCallingPolicy)
 - [TeamsChannel](TeamsChannel)
