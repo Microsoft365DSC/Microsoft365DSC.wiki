@@ -128,6 +128,8 @@
 - [TeamsMeetingPolicy](TeamsMeetingPolicy)
 - [TeamsMessagingPolicy](TeamsMessagingPolicy)
 - [TeamsTeam](TeamsTeam)
+- [TeamsTenantDialPlan](TeamsTenantDialPlan)
 - [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
 - [TeamsUpgradePolicy](TeamsUpgradePolicy)
 - [TeamsUser](TeamsUser)
+- [TeamsVoiceRoutingPolicy](TeamsVoiceRoutingPolicy)
