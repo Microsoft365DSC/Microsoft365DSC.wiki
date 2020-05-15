@@ -13,13 +13,27 @@
 | **AllowToAddGuests** | Write | Boolean | A boolean indicating whether or not is allowed to add guests to this directory. ||
 | **UsageGuidelinesUrl** | Write | String | A link to the Group Usage Guidelines. ||
 | **Ensure** | Write | String | Specify if the Azure AD Groups Naming Policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADGroupsNamingPolicy
 
 ### Description
 
 This resource configures an Azure Active Directory Groups Settings.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * None
+* **Export**
+  * None
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 

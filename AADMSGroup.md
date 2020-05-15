@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **DisplayName** | Key | String | DisplayName of the AADMS Group ||
 | **Description** | Write | String | Specifies a description for the group. ||
+| **Id** | Write | String | Specifies an ID for the group. ||
 | **GroupTypes** | Write | StringArray[] | Specifies that the group is a dynamic group. To create a dynamic group, specify a value of DynamicMembership. ||
 | **MembershipRule** | Write | String | Specifies the membership rule for a dynamic group. ||
 | **MembershipRuleProcessingState** | Write | String | Specifies the rule processing state. The acceptable values for this parameter are: On. Process the group rule or Paused. Stop processing the group rule. |On, Paused|
@@ -14,13 +15,27 @@
 | **MailNickname** | Write | String | Specifies a mail nickname for the group. If MailEnabled is $False you must still specify a mail nickname. ||
 | **Visibility** | Write | String | This parameter determines the visibility of the group's content and members list. |Public, Private, HiddenMembership|
 | **Ensure** | Write | String | Specify if the Azure AD Group should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADMSGroup
 
 ### Description
 
 This resource configures an Azure Active Directory group.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions: 
+
+* **Automate**
+  * None
+* **Export**
+  * None
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 

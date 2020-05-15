@@ -9,11 +9,27 @@
 | **NewDisplayName** | Write | String | Used to update current channel name ||
 | **Description** | Write | String | Channel description ||
 | **Ensure** | Write | String | Present ensures the Team channel exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Teams Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 ## Description
 
 This resource is used to add and update channels in existing Teams.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * Microsoft.Graph
+    * Group.ReadWrite.All
+* **Export**
+  * Microsoft.Graph
+    * Group.ReadAll
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 
