@@ -96,6 +96,7 @@
 - [SPOApp](SPOApp)
 - [SPOHomeSite](SPOHomeSite)
 - [SPOHubSite](SPOHubSite)
+- [SPOOrgAssetsLibrary](SPOOrgAssetsLibrary)
 - [SPOPropertyBag](SPOPropertyBag)
 - [SPOSearchManagedProperty](SPOSearchManagedProperty)
 - [SPOSearchResultSource](SPOSearchResultSource)
