@@ -107,6 +107,7 @@
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 - [SPOSiteGroup](SPOSiteGroup)
 - [SPOStorageEntity](SPOStorageEntity)
+- [SPOTenantCDNEnabled](SPOTenantCDNEnabled)
 - [SPOTenantCDNPolicy](SPOTenantCDNPolicy)
 - [SPOTenantSettings](SPOTenantSettings)
 - [SPOTheme](SPOTheme)
