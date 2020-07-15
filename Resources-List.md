@@ -1,4 +1,5 @@
 ![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AzureAD.jpg)
+- [AADApplication](AADApplication)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
 - [AADGroupsSettings](AADGroupsSettings)
 - [AADMSGroup](AADMSGroup)
@@ -129,6 +130,7 @@
 - [TeamsMeetingConfiguration](TeamsMeetingConfiguration)
 - [TeamsMeetingPolicy](TeamsMeetingPolicy)
 - [TeamsMessagingPolicy](TeamsMessagingPolicy)
+- [TeamsPSTNUsage](TeamsPSTNUsage)
 - [TeamsTeam](TeamsTeam)
 - [TeamsTenantDialPlan](TeamsTenantDialPlan)
 - [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
