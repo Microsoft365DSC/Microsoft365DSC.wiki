@@ -21,7 +21,12 @@
 | **TestMode** | Write | Boolean | The TestMode parameter specifies whether you want to enabled or disable test mode for the Outbound connector. Valid values are: $true | $false (default) ||
 | **ValidationRecipients** | Write | StringArray[] | The ValidationRecipients parameter specifies the email addresses of the validation recipients for the Outbound connector. You can specify multiple email addresses separated by commas. ||
 | **Ensure** | Write | String | Specifies if this Outbound connector should exist. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for CertificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
 
 # EXOOutboundConnector
 

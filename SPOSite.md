@@ -31,11 +31,29 @@
 | **SocialBarOnSitePagesDisabled** | Write | Boolean | Disables or enables the Social Bar for Site Collection. ||
 | **OverrideTenantAnonymousLinkExpirationPolicy** | Write | Boolean | False - Respect the organization-level policy for anonymous or anyone link expiration. True - Override the organization-level policy for anonymous or anyone link expiration (can be more or less restrictive) ||
 | **Ensure** | Write | String | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 ## Description
 
 This resource allows users to create and monitor SharePoint Online Site Collections.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * SharePoint
+    * Sites.FullControl.All
+* **Export**
+  * SharePoint
+    * Sites.FullControl.All
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 

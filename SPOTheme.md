@@ -10,7 +10,12 @@
 | **IsInverted** | Write | Boolean | This value should be false for light themes and true for dark themes; it controls whether SharePoint uses dark or light theme colors to render text on colored backgrounds. ||
 | **Palette** | Write | InstanceArray[] | Specifies the color scheme which composes your theme. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # SPO Theme
@@ -32,6 +37,21 @@ the JSON Output and put it directly into your configuration.
 
 More details on the theme schema can be found
 [here](https://aka.ms/AboutSPOThemes)
+
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * SharePoint
+    * Sites.FullControl.All
+* **Export**
+  * SharePoint
+    * Sites.FullControl.All
+
+NOTE: All permisions listed above require admin consent.
+
 
 ## Examples
 

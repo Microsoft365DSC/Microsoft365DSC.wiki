@@ -24,7 +24,12 @@
 | **MappedCrawledProperties** | Write | StringArray[] | Names of the crawled properties that are mapped to this managed property ||
 | **CompanyNameExtraction** | Write | Boolean | Enables the system to extract company name entities from the managed property when crawling new or updated items. Afterwards, the extracted entities can be used to set up refiners in the web part. ||
 | **Ensure** | Write | String | Present ensures the Search Managed Property exists. |Present|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 ## Description
 

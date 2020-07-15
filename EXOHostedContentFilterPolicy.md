@@ -11,7 +11,7 @@
 | **AllowedSenders** | Write | StringArray[] | The AllowedSenders parameter specifies a list of trusted senders that aren't processed by the spam filter.  ||
 | **BlockedSenderDomains** | Write | StringArray[] | The BlockedSenderDomains parameter specifies domains that are always marked as spam sources. ||
 | **BlockedSenders** | Write | StringArray[] | The BlockedSenders parameter specifies senders that are always marked as spam sources.  ||
-| **BulkSpamAction** | Write | String | The BulkSpamAction parameter specifies the action to take on messages that are classified as bulk email. |MoveToJmf, AddXHeader, ModifySubject, Redirect, Delete, Quarantine|
+| **BulkSpamAction** | Write | String | The BulkSpamAction parameter specifies the action to take on messages that are classified as bulk email. |MoveToJmf, AddXHeader, ModifySubject, Redirect, Delete, Quarantine, NoAction|
 | **BulkThreshold** | Write | UInt32 | The BulkThreshold parameter specifies the Bulk Complaint Level (BCL) threshold setting. Valid values are from 1 - 9, where 1 marks most bulk email as spam, and 9 allows the most bulk email to be delivered. The default value is 7. ||
 | **DownloadLink** | Write | Boolean | The DownloadLink parameter shows or hides a link in end-user spam notification messages to download the Junk Email Reporting Tool plugin for Outlook. Valid input for this parameter is $true or $false. The default value is $false. ||
 | **EnableEndUserSpamNotifications** | Write | Boolean | The EnableEndUserSpamNotification parameter enables for disables sending end-user spam quarantine notification messages. Valid input for this parameter is $true or $false. The default value is $false. ||
@@ -52,7 +52,12 @@
 | **TestModeBccToRecipients** | Write | StringArray[] | The TestModeBccToRecipients parameter specifies the blind carbon copy recipients to add to spam messages when the TestModeAction action parameter is set to the value BccMessage. ||
 | **ZapEnabled** | Write | Boolean | The ZapEnabled parameter specifies whether to enable zero-hour auto purge (ZAP) for spam. ZAP detects unread spam messages that have already been delivered to the user's Inbox. The default value is $true ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for CertificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
 
 # EXOHostedContentFilterPolicy
 

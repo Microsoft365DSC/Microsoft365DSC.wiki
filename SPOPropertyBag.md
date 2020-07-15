@@ -8,13 +8,31 @@
 | **Key** | Key | String | Key that should be configured. ||
 | **Value** | Key | String | Value of the assigned key. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # SPOPropertyBag
 
 ### Description
 
 Configures a value in a site's property bag.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * SharePoint
+    * Sites.FullControl.All
+* **Export**
+  * SharePoint
+    * Sites.FullControl.All
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 

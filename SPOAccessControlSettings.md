@@ -17,13 +17,31 @@
 | **EmailAttestationRequired** | Write | Boolean | Sets email attestation to required ||
 | **EmailAttestationReAuthDays** | Write | UInt32 | Sets email attestation re-auth days ||
 | **Ensure** | Write | String | Only value accepted is 'Present' |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # SPO Access Control Settings
 
 This resource allows users to configure and monitor the access control settings for
 your SPO tenant sharing settings.
+
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * SharePoint
+    * Sites.FullControl.All
+* **Export**
+  * SharePoint
+    * Sites.FullControl.All
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 

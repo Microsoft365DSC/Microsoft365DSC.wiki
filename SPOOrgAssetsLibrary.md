@@ -9,6 +9,11 @@
 | **ThumbnailUrl** | Write | String | Indicates the absolute URL of the library to be designated as a central location for organization Indicates the URL of the background image used when the library is publicly displayed. If no thumbnail URL is indicated, the card will have a gray background. ||
 | **Ensure** | Write | String | Specify if the SPO Org Assets library should exist or not. |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
+| **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
+| **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # SPOOrgAssetsLibrary
 
@@ -16,6 +21,18 @@
 
 This resource configures an SharePoint Online Org site assets library.
 
+## Azure AD Permissions
+
+To authenticate via Azure Active Directory, this resource required the following Application permissions:
+
+* **Automate**
+  * SharePoint
+    * Sites.FullControl.All
+* **Export**
+  * SharePoint
+    * Sites.FullControl.All
+
+NOTE: All permisions listed above require admin consent.
 
 ## Examples
 
