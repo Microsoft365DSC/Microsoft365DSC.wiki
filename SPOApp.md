@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Identity** | Key | String | The name of the App. ||
-| **Path** | Required | String | The path the the app package on disk. ||
+| **Path** | Key | String | The path the the app package on disk. ||
 | **Publish** | Write | Boolean | This will deploy/trust an app into the app catalog. ||
 | **Overwrite** | Write | Boolean | Overwrites the existing app package if it already exists. ||
 | **Ensure** | Write | String | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
