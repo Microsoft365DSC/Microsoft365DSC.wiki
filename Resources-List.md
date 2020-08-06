@@ -107,6 +107,7 @@
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 - [SPOSiteGroup](SPOSiteGroup)
+- [SPOSiteScript](SPOSiteScript)
 - [SPOStorageEntity](SPOStorageEntity)
 - [SPOTenantCDNEnabled](SPOTenantCDNEnabled)
 - [SPOTenantCDNPolicy](SPOTenantCDNPolicy)
