@@ -4,6 +4,7 @@
 - [AADGroupsSettings](AADGroupsSettings)
 - [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
+- [AADServicePrincipal](AADServicePrincipal)
 
 ![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
 
@@ -51,6 +52,10 @@
 - [EXOSharedMailbox](EXOSharedMailbox)
 - [EXOSharingPolicy](EXOSharingPolicy)
 
+![Intune](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Intune.jpg)
+
+- [IntuneDeviceCategory](IntuneDeviceCategory)
+
 ![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
@@ -85,6 +90,7 @@
 - [SCFilePlanPropertyDepartment](SCFilePlanPropertyDepartment)
 - [SCFilePlanPropertyReferenceId](SCFilePlanPropertyReferenceId)
 - [SCFilePlanPropertySubCategory](SCFilePlanPropertySubCategory)
+- [SCLabelPolicy](SCLabelPolicy)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
 - [SCSensitivityLabel](SCSensitivityLabel)
@@ -107,6 +113,7 @@
 - [SPOSiteDesign](SPOSiteDesign)
 - [SPOSiteDesignRights](SPOSiteDesignRights)
 - [SPOSiteGroup](SPOSiteGroup)
+- [SPOSiteScript](SPOSiteScript)
 - [SPOStorageEntity](SPOStorageEntity)
 - [SPOTenantCDNEnabled](SPOTenantCDNEnabled)
 - [SPOTenantCDNPolicy](SPOTenantCDNPolicy)
