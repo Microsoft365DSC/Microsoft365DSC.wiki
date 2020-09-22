@@ -4,6 +4,7 @@
 - [AADGroupsSettings](AADGroupsSettings)
 - [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
+- [AADServicePrincipal](AADServicePrincipal)
 
 ![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
 
@@ -89,6 +90,7 @@
 - [SCFilePlanPropertyDepartment](SCFilePlanPropertyDepartment)
 - [SCFilePlanPropertyReferenceId](SCFilePlanPropertyReferenceId)
 - [SCFilePlanPropertySubCategory](SCFilePlanPropertySubCategory)
+- [SCLabelPolicy](SCLabelPolicy)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
 - [SCSensitivityLabel](SCSensitivityLabel)
