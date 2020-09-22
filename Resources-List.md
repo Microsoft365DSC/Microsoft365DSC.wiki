@@ -51,6 +51,10 @@
 - [EXOSharedMailbox](EXOSharedMailbox)
 - [EXOSharingPolicy](EXOSharingPolicy)
 
+![Intune](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Intune.jpg)
+
+- [IntuneDeviceCategory](IntuneDeviceCategory)
+
 ![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
