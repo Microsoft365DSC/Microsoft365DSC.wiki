@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Action** | Key | String | The Action parameter specifies what type of action to define. Accepted values are Export, Retention and Purge. |Export, Purge, Retention|
+| **Action** | Key | String | The Action parameter specifies what type of action to define. Accepted values are Export, Retention and Purge. |Export, Preview, Purge, Retention|
 | **SearchName** | Key | String | The SearchName parameter specifies the name of the existing content search to associate with the content search action. You can specify multiple content searches separated by commas. ||
 | **FileTypeExclusionsForUnindexedItems** | Write | StringArray[] | The FileTypeExclusionsForUnindexedItems specifies the file types to exclude because they can't be indexed. You can specify multiple values separated by commas. ||
 | **EnableDedupe** | Write | Boolean | The EnableDedupe parameter eliminates duplication of messages when you export content search results. ||

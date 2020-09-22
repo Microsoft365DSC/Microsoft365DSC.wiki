@@ -47,7 +47,6 @@
 | **EncryptionProtectionType** | Write | String | The EncryptionProtectionType parameter specifies the protection type for encryption. |Template, RemoveProtection, UserDefined|
 | **EncryptionRightsDefinitions** | Write | String | The EncryptionRightsDefinitions parameter specifies the rights users have when accessing protected. This parameter uses the syntax Identity1:Rights1,Rights2;Identity2:Rights3,Rights4. For example, john@contoso.com:VIEW,EDIT;microsoft.com:VIEW. ||
 | **EncryptionRightsUrl** | Write | String | The EncryptionRightsUrl parameter specifies the URL for hold your own key (HYOK) protection. ||
-| **EncryptionTemplateId** | Write | String | The EncryptionTemplateId parameter links an existing Azure RMS template to a new label. ||
 | **SiteAndGroupProtectionAllowAccessToGuestUsers** | Write | Boolean | The SiteAndGroupProtectionAllowAccessToGuestUsers parameter enables or disables access to guest users. ||
 | **SiteAndGroupProtectionAllowEmailFromGuestUsers** | Write | Boolean | The SiteAndGroupProtectionAllowEmailFromGuestUsers parameter enables or disables email from guest users. ||
 | **SiteAndGroupProtectionAllowFullAccess** | Write | Boolean | The SiteAndGroupProtectionAllowFullAccess parameter enables or disables full access. ||
