@@ -54,6 +54,7 @@
 
 ![Intune](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Intune.jpg)
 
+- [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneDeviceCategory](IntuneDeviceCategory)
 
 ![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
