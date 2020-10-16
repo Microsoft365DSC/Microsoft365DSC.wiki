@@ -145,4 +145,5 @@
 - [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
 - [TeamsUpgradePolicy](TeamsUpgradePolicy)
 - [TeamsUser](TeamsUser)
+- [TeamsVoiceRoute](TeamsVoiceRoute)
 - [TeamsVoiceRoutingPolicy](TeamsVoiceRoutingPolicy)
