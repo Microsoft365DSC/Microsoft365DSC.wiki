@@ -8,3 +8,7 @@ The following wiki acts as the official support document for the Microsoft365DSC
 
 * [Setup your Environment](https://github.com/microsoft/Microsoft365DSC/wiki/Setting-up-your-Environment-to-Contribute-to-the-Project)
 * [Develop a new Resource](https://github.com/microsoft/Microsoft365DSC/wiki/Develop-a-New-Resource)
+
+**Permissions**
+
+* [OneDrive for Business & SharePoint Online](https://github.com/Microsoft/Microsoft365DSC/wiki/ODSP-Permissions) 

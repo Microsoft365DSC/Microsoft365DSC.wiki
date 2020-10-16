@@ -5,6 +5,7 @@
 - [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
 - [AADServicePrincipal](AADServicePrincipal)
+- [AADTenantDetails](AADTenantDetails)
 
 ![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
 
@@ -54,6 +55,7 @@
 
 ![Intune](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Intune.jpg)
 
+- [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneDeviceCategory](IntuneDeviceCategory)
 
 ![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
@@ -143,4 +145,5 @@
 - [TeamsUpgradeConfiguration](TeamsUpgradeConfiguration)
 - [TeamsUpgradePolicy](TeamsUpgradePolicy)
 - [TeamsUser](TeamsUser)
+- [TeamsVoiceRoute](TeamsVoiceRoute)
 - [TeamsVoiceRoutingPolicy](TeamsVoiceRoutingPolicy)
