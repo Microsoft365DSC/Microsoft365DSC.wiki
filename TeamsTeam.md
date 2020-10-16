@@ -26,6 +26,7 @@
 | **AllowGuestCreateUpdateChannels** | Write | Boolean | Allow guests to create and update channels in Team. ||
 | **AllowGuestDeleteChannels** | Write | Boolean | Allow guests to delete channel in Team. ||
 | **AllowCreateUpdateChannels** | Write | Boolean | Allow members to create and update channels within Team. ||
+| **ShowInTeamsSearchAndSuggestions** | Write | Boolean | determines whether or not private teams should be searchable from Teams clients for users who do not belong to that team.  Set to $false to make those teams not discoverable from Teams clients. ||
 | **Ensure** | Write | String | Present ensures the Team exists, absent ensures it is removed. |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
