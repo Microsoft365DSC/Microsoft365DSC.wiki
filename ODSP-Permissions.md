@@ -30,7 +30,7 @@ typically permissions to entire tenant and can be used on all SharePoint and One
 
 When executing the Export-M365DSCConfiguration cmdlet user name and password should be filled in the following fields:
 
-![User name and Password](images/userpwdpng.png "Username and Password")
+![User name and Password](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/userpwdpng.png "Username and Password")
 
 
 ## Azure AD app permissions
@@ -38,7 +38,7 @@ When executing the Export-M365DSCConfiguration cmdlet user name and password sho
 The best option when using Microsoft365DSC with SharePoint and OneDrive is to use an Azure AD app principal. When using AAD App permission Microsoft365DSC supports 2 different scenarios, certificate path option or installing certificate and using the thumbprint. The permissions 
 required for Azure AD applications are SharePoint Site.FullControl.All scope. 
 
-![API Permissions](images/APIPermissions.png "SharePoint Permissions")
+![API Permissions](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/APIPermissions.png "SharePoint Permissions")
 
 ### Configure AzureAD app for Microsoft365DSC
 
@@ -63,9 +63,9 @@ DSC by default the LCM runs under the system account so easiest option to instal
 After AzureAD app is created and certificate is installed you need some additional properties before you can use with Microsoft365DSC. Login to 
 Azure Active Directory and browse to the App registrations page you should see the TestApp2 app created from the script above. We need to copy the following properties:
     
-![Application Id](images/AppId.png "Application ID")
+![Application Id](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AppId.png "Application ID")
 
-![Certificate Thumbprint](images/CertificateThump.png "Certificate Thumbprint")
+![Certificate Thumbprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/CertificateThump.png "Certificate Thumbprint")
 
 ### Using Certificate Thumbprint option
 
@@ -78,7 +78,7 @@ when using certificate thumbprint.
 
 From the Export-M365DSCConfiguration GUI the following fields should be used:
 
-![ExportThumprint](images/ExportCertThumb.png "Export using thumbprint")
+![ExportThumprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/ExportCertThumb.png "Export using thumbprint")
 
 ### Using Certificate Path option
 
@@ -92,4 +92,4 @@ would be the best solution. The following parameters are required when using cer
 
 From the Export-M365DSCConfiguration GUI the following fields should be used:
 
-![ExportThumprint](images/CertPath.png "Export using Certificate Path")
+![ExportThumprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/CertPath.png "Export using Certificate Path")
