@@ -9,7 +9,7 @@
 | **GroupID** | Write | String | Team group ID, only used to target a Team when duplicated display names occurs. ||
 | **MailNickName** | Write | String | MailNickName of O365 Group associated with Team ||
 | **Owner** | Write | StringArray[] | Owners of the Team ||
-| **Visibility** | Write | String | Visibility of the Team |Public, Private|
+| **Visibility** | Write | String | Visibility of the Team |Public, Private, HiddenMembership|
 | **AllowAddRemoveApps** | Write | Boolean | Allow add or remove apps from the Team. ||
 | **AllowGiphy** | Write | Boolean | Allow giphy in Team. ||
 | **GiphyContentRating** | Write | String | Giphy content rating of the Team. |Strict, Moderate|

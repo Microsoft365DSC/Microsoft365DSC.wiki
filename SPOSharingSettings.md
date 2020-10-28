@@ -13,9 +13,9 @@
 | **EnableGuestSignInAcceleration** | Write | Boolean | Accelerates guest-enabled site collections as well as member-only site collections when the SignInAccelerationDomain parameter is set. ||
 | **BccExternalSharingInvitations** | Write | Boolean | When the feature is enabled, all external sharing invitations that are sent will blind copy the e-mail messages listed in the BccExternalSharingsInvitationList. ||
 | **BccExternalSharingInvitationsList** | Write | String | Specifies a list of e-mail addresses to be BCC'd when the BCC for External Sharing feature is enabled.Multiple addresses can be specified by creating a comma separated list with no spaces. ||
-| **RequireAnonymousLinksExpireInDays** | Write | UInt32 | Specifies all anonymous links that have been created (or will be created) will expire after the set number of days . ||
-| **SharingAllowedDomainList** | Write | String | Specifies a list of email domains that is allowed for sharing with the external collaborators. Use the space character as the delimiter for entering multiple values. For example, âcontoso.com fabrikam.comâ.  ||
-| **SharingBlockedDomainList** | Write | String | Specifies a list of email domains that is blocked or prohibited for sharing with the external collaborators. Use space character as the delimiter for entering multiple values. For example, âcontoso.com fabrikam.comâ.  ||
+| **RequireAnonymousLinksExpireInDays** | Write | UInt32 | Specifies all anonymous links that have been created (or will be created) will expire after the set number of days. ||
+| **SharingAllowedDomainList** | Write | StringArray[] | Specifies a list of email domains that is allowed for sharing with the external collaborators. Entry values as an array of domains. ||
+| **SharingBlockedDomainList** | Write | StringArray[] | Specifies a list of email domains that is blocked or prohibited for sharing with the external collaborators. Entry values as an array of domains. ||
 | **SharingDomainRestrictionMode** | Write | String | Specifies the external sharing mode for domains. |None, AllowList, BlockList|
 | **DefaultSharingLinkType** | Write | String | Lets administrators choose what type of link appears is selected in the 'Get a link' sharing dialog box in OneDrive for Business and SharePoint Online |None, Direct, Internal, AnonymousAccess|
 | **PreventExternalUsersFromResharing** | Write | Boolean | Allow or deny external users re-sharing ||
@@ -71,8 +71,8 @@ Configuration Example
             BccExternalSharingInvitations              = $false
             BccExternalSharingInvitationsList          = ""
             RequireAnonymousLinksExpireInDays          = 730
-            SharingAllowedDomainList                   = "contoso.com"
-            SharingBlockedDomainList                   = "contoso.com"
+            SharingAllowedDomainList                   = @("contoso.com")
+            SharingBlockedDomainList                   = @("contoso.com")
             SharingDomainRestrictionMode               = "None"
             DefaultSharingLinkType                     = "AnonymousAccess"
             PreventExternalUsersFromResharing          = $false
