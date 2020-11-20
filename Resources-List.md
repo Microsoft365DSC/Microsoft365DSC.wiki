@@ -70,6 +70,12 @@
 
 - [ODSettings](ODSettings)
 
+![Planner](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Planner.png)
+
+- [PlannerBucket](PlannerBucket)
+- [PlannerPlan](PlannerPlan)
+- [PlannerTask](PlannerTask)
+
 ![PowerApps](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/PowerApps.png)
 
 - [PPPowerAppsEnvironment](PPPowerAppsEnvironment)
@@ -96,6 +102,7 @@
 - [SCLabelPolicy](SCLabelPolicy)
 - [SCRetentionCompliancePolicy](SCRetentionCompliancePolicy)
 - [SCRetentionComplianceRule](SCRetentionComplianceRule)
+- [SCRetentionEventType](SCRetentionEventType)
 - [SCSensitivityLabel](SCSensitivityLabel)
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
 - [SCSupervisoryReviewRule](SCSupervisoryReviewRule)
