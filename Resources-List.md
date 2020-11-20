@@ -5,6 +5,7 @@
 - [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
 - [AADPolicy](AADPolicy)
+- [AADRoleDefinition](AADRoleDefinition)
 - [AADServicePrincipal](AADServicePrincipal)
 - [AADTenantDetails](AADTenantDetails)
 
