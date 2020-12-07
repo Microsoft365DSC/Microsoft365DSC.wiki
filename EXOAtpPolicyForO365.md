@@ -10,7 +10,8 @@
 | **AllowClickThrough** | Write | Boolean | The AllowClickThrough parameter specifies whether to allow users to click through to the original blocked URL in Office 365 ProPlus. Default is $true. ||
 | **BlockUrls** | Write | StringArray[] | The BlockUrls parameter specifies the URLs that are always blocked by Safe Links scanning. You can specify multiple values separated by commas. ||
 | **EnableATPForSPOTeamsODB** | Write | Boolean | The EnableATPForSPOTeamsODB parameter specifies whether ATP is enabled for SharePoint Online, OneDrive for Business and Microsoft Teams. Default is $false. ||
-| **EnableSafeLinksForClients** | Write | Boolean | The EnableSafeLinksForClients parameter specifies whether Safe Links is enabled for Office 365 ProPlus clients. Default is $false. ||
+| **EnableSafeDocs** | Write | Boolean | The EnableSafeDocs parameter specifies whether to enable the Safe Documents feature in the organization. Default is $false. ||
+| **EnableSafeLinksForO365Clients** | Write | Boolean | The EnableSafeLinksForO365Clients parameter specifies whether Safe Links scanning is enabled for supported Office 365 desktop, mobile, and web apps. Default is $true. ||
 | **TrackClicks** | Write | Boolean | The TrackClicks parameter specifies whether to track user clicks related to blocked URLs. Default is $true. ||
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
@@ -71,12 +72,19 @@ EnableATPForSPOTeamsODB
   ATP is enabled for SharePoint Online, OneDrive for Business and
   Microsoft Teams. The default value is $false
 
-EnableSafeLinksForClients
+EnableSafeDocs
 
 - Required: No
-- Description: The EnableSafeLinksForClients parameter specifies whether
-   Safe Links is enabled for Office 365 ProPlus clients.
-   The default value is $false
+- Description: The EnableSafeDocs parameter specifies whether to enable the
+  Safe Documents feature in the organization.
+  The default value is $false
+
+EnableSafeLinksForO365Clients
+
+- Required: No
+- Description: The EnableSafeLinksForO365Clients parameter specifies whether Safe Links
+  scanning is enabled for supported Office 365 desktop, mobile, and web apps.
+   The default value is $true
 
 TrackClicks
 
@@ -95,7 +103,8 @@ TrackClicks
             AllowClickThrough               = $true
             BlockUrls                       = @('test1.badurl.com','test2.badurl.com')
             EnableATPForSPOTeamsODB         = $true
-            EnableSafeLinksForClients       = $true
+            EnableSafeDocs                  = $false
+            EnableSafeLinksForO365Clients   = $true
             TrackClicks                     = $true
         }
 ```

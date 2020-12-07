@@ -1,0 +1,47 @@
+﻿# IntuneDeviceEnrollmentLimitRestriction
+
+## Parameters
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **DisplayName** | Key | String | Display name of the device enrollment limit restriction. ||
+| **Description** | Write | String | Description of the device enrollment limit restriction. ||
+| **Limit** | Write | UInt32 | Specifies the maximum number of devices a user can enroll ||
+| **Ensure** | Write | String | Present ensures the restriction exists, absent ensures it is removed. |Present, Absent|
+| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Intune Admin ||
+
+
+# IntuneDeviceEnrollmentLimitRestriction
+
+This resource configures the Intune device enrollment limit restrictions.
+
+## Examples
+
+### Example 1
+
+This example creates a new Device Enrollment Limit Restriction.
+
+```powershell
+Configuration Example
+{
+    param(
+        [Parameter(Mandatory = $true)]
+        [PSCredential]
+        $credsGlobalAdmin
+    )
+    Import-DscResource -ModuleName Microsoft365DSC
+
+    node localhost
+    {
+        IntuneDeviceEnrollmentLimitRestriction LimitRestriction
+        {
+            Description          = "My Restriction";
+            DisplayName          = "My DSC Limit";
+            Ensure               = "Present"
+            GlobalAdminAccount   = $Credsglobaladmin;
+            Limit                = 12;
+        }
+    }
+}
+```
+

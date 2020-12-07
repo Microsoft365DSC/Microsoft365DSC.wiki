@@ -7,6 +7,7 @@
 | **Identity** | Key | String | The Identity parameter specifies the SafeLinks policy that you want to modify. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
 | **AdminDisplayName** | Write | String | The AdminDisplayName parameter specifies a description for the policy.  ||
+| **DeliverMessageAfterScan** | Write | Boolean | The DeliverMessageAfterScan parameter specifies whether to deliver email messages only after Safe Links scanning is complete. Valid values are: $true: Wait until Safe Links scanning is complete before delivering the message. $false: If Safe Links scanning can't complete, deliver the message anyway. This is the default value. ||
 | **DoNotAllowClickThrough** | Write | Boolean | The DoNotAllowClickThrough parameter specifies whether to allow users to click through to the original URL. Valid values are: $true: The user isn't allowed to click through to the original URL. This is the default value. $false: The user is allowed to click through to the original URL. ||
 | **DoNotRewriteUrls** | Write | StringArray[] | The DoNotRewriteUrls parameter specifies a URL that's skipped by Safe Links scanning. You can specify multiple values separated by commas. ||
 | **DoNotTrackUserClicks** | Write | Boolean | The DoNotTrackUserClicks parameter specifies whether to track user clicks related to links in email messages. Valid values are: $true: User clicks aren't tracked. This is the default value. $false: User clicks are tracked. ||
@@ -50,6 +51,15 @@ AdminDisplayName
 - Required: No
 - Description: The AdminDisplayName parameter specifies a
     description for the policy.
+
+DeliverMessageAfterScan
+
+- Required: No
+- Description: The DeliverMessageAfterScan parameter specifies whether
+  to deliver email messages only after Safe Links scanning is complete.
+  Valid values are:
+      $true: Wait until Safe Links scanning is complete before delivering the message.
+      $false: If Safe Links scanning can't complete, deliver the message anyway. This is the default value.
 
 DoNotAllowClickThrough
 
@@ -108,6 +118,7 @@ ScanUrls
         AdminDisplayName         = 'Test SafeLinks Policy'
         DoNotAllowClickThrough   = $true
         DoNotRewriteUrls         = @('test.contoso.com', 'test.fabrikam.com')
+        DeliverMessageAfterScan  = $true
         DoNotTrackUserClicks     = $true
         EnableForInternalSenders = $false
         IsEnabled                = $true

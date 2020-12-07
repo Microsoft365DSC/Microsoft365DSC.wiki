@@ -8,6 +8,7 @@
 | **AllowGiphy** | Write | Boolean | Determines whether a user is allowed to access and post Giphys. Set this to TRUE to allow. Set this FALSE to prohibit. ||
 | **AllowMemes** | Write | Boolean | Determines whether a user is allowed to access and post memes. Set this to TRUE to allow. Set this FALSE to prohibit. ||
 | **AllowOwnerDeleteMessage** | Write | Boolean | Determines whether owners are allowed to delete all the messages in their team. Set this to TRUE to allow. Set this to FALSE to prohibit. ||
+| **AllowUserEditMessage** | Write | Boolean | Determines whether a user is allowed to edit their own messages. Set this to TRUE to allow. Set this to FALSE to prohibit. ||
 | **AllowStickers** | Write | Boolean | Determines whether a user is allowed to access and post stickers. Set this to TRUE to allow. Set this FALSE to prohibit. ||
 | **AllowUrlPreviews** | Write | Boolean | Use this setting to turn automatic URL previewing on or off in messages. Set this to TRUE to turn on. Set this to FALSE to turn off. ||
 | **AllowUserChat** | Write | Boolean | Determines whether a user is allowed to chat. Set this to TRUE to allow a user to chat across private chat, group chat and in meetings. Set this to FALSE to prohibit all chat. ||
@@ -58,6 +59,7 @@ Configuration Example
             AllowUrlPreviews              = $false
             AllowUserChat                 = $True
             AllowUserDeleteMessage        = $false
+            AllowUserEditMessage          = $false
             AllowUserTranslation          = $True
             AllowRemoveUser               = $false
             AllowPriorityMessages         = $True
