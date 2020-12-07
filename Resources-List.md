@@ -59,6 +59,9 @@
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneDeviceCategory](IntuneDeviceCategory)
+- [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
+- [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
+- [IntuneDeviceEnrollmentPlatformRestriction](IntuneDeviceEnrollmentPlatformRestriction)
 
 ![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
 
