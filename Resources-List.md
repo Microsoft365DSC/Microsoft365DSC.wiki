@@ -59,6 +59,7 @@
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneDeviceCategory](IntuneDeviceCategory)
+- [IntuneDeviceCompliancePolicyiOS](IntuneDeviceCompliancePolicyiOS)
 - [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
 - [IntuneDeviceEnrollmentPlatformRestriction](IntuneDeviceEnrollmentPlatformRestriction)
