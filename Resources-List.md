@@ -142,6 +142,7 @@
 
 - [TeamsCallingPolicy](TeamsCallingPolicy)
 - [TeamsChannel](TeamsChannel)
+- [TeamsChannelTab](TeamsChannelTab)
 - [TeamsChannelsPolicy](TeamsChannelsPolicy)
 - [TeamsClientConfiguration](TeamsClientConfiguration)
 - [TeamsEmergencyCallingPolicy](TeamsEmergencyCallingPolicy)
