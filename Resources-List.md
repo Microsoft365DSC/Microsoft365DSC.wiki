@@ -1,5 +1,6 @@
 ![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AzureAD.jpg)
 - [AADApplication](AADApplication)
+- [AADConditionalAccessPolicy](AADConditionalAccessPolicy)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
 - [AADGroupsSettings](AADGroupsSettings)
 - [AADMSGroup](AADMSGroup)
