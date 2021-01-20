@@ -3,6 +3,7 @@
 - [AADConditionalAccessPolicy](AADConditionalAccessPolicy)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
 - [AADGroupsSettings](AADGroupsSettings)
+- [AADNamedLocationPolicy](AADNamedLocationPolicy)
 - [AADMSGroup](AADMSGroup)
 - [AADMSGroupLifecyclePolicy](AADMSGroupLifecyclePolicy)
 - [AADPolicy](AADPolicy)
