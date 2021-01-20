@@ -12,6 +12,7 @@
 | **DoNotRewriteUrls** | Write | StringArray[] | The DoNotRewriteUrls parameter specifies a URL that's skipped by Safe Links scanning. You can specify multiple values separated by commas. ||
 | **DoNotTrackUserClicks** | Write | Boolean | The DoNotTrackUserClicks parameter specifies whether to track user clicks related to links in email messages. Valid values are: $true: User clicks aren't tracked. This is the default value. $false: User clicks are tracked. ||
 | **EnableForInternalSenders** | Write | Boolean | EnableForInternalSenders $true or $false ||
+| **EnableSafeLinksForTeams** | Write | Boolean | The EnableSafeLinksForTeams parameter specifies whether Safe Links is enabled for Microsoft Teams. Valid values are: $true: Safe Links is enabled for Teams. If a protected user clicks a malicious link in a Teams conversation, group chat, or from channels, a warning page will appear in the default web browser. $false: Safe Links isn't enabled for Teams. This is the default value. ||
 | **IsEnabled** | Write | Boolean | This parameter specifies whether the rule or policy is enabled.  ||
 | **ScanUrls** | Write | Boolean | The ScanUrls parameter specifies whether to enable or disable the scanning of links in email messages. Valid values are: $true: Scanning links in email messages is enabled. $false: Scanning links in email messages is disabled. This is the default value. ||
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
@@ -91,6 +92,15 @@ EnableForInternalSenders
 - Required: No
 - Description: This parameter specifies whether the policy is enabled
   for internal senders. $true or $false
+
+EnableSafeLinksForTeams
+
+- Required: No
+- Description: The EnableSafeLinksForTeams parameter specifies whether Safe Links
+  is enabled for Microsoft Teams. Valid values are:
+  $true: Safe Links is enabled for Teams. If a protected user clicks a malicious link in
+  a Teams conversation, group chat, or from channels, a warning page will appear in the default web browser.
+  $false: Safe Links isn't enabled for Teams. This is the default value.
 
 IsEnabled
 
