@@ -28,7 +28,7 @@ Specific workload configurations can be checked by selecting the checkbox beside
 
 **NOTE:** This tool fully supports Multi Factor Authentication (MFA) when extracting the configuration. The tool does not support MFA when pushing a configuration to a target tenant.
 
-To get a full list of all components support by Microsoft365DSC, please refer to our [Resources List](Resources-List.md) on our GitHub repository.
+To get a full list of all components support by Microsoft365DSC, please refer to our [Resources List](Resources-List on our GitHub repository.
 
 Once the extraction completes it will prompt you to enter in a file location where the extractions will be stored. If the path entered does not exist, the tool will create it. The following files with the extracted data will be placed in the file location specified:
 

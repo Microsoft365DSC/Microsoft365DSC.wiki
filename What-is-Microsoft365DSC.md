@@ -39,7 +39,7 @@ SPOSearchManagedProperty SearchMP
 
 Just like any other normal PowerShell DSC configuration, your Microsoft365DSC file will need to be compiled into a .MOF file for the Local Configuration Manager to be able to apply it. Once your configuration file has been compiled, you can execute the configuration process by calling into the **Start-DSCConfiguration** PowerShell cmdlet. All configuration resources defined by Microsoft365DSC will make remote calls back to the Microsoft 365 tenant using various underlying frameworks and components (Microsoft Teams PowerShell Module, SharePoint PnP, Azure Active Directory, etc.). It is therefore important that the machine that executes the configuration has internet connectivity back to the Microsoft 365 tenant you are trying to configure. For additional information on how to get started with PowerShell Desired State Configuration, you can refer to the [Introduction to PowerShell Desired State Configuraton](https://channel9.msdn.com/Series/SharePoint-Automation-with-DSC/Video-Introduction-to-PowerShell-DSC) training video.
 
-See the [Automating](Automating.md) page for more information about possible options.
+See the [Automating](Automating page for more information about possible options.
 
 ## Export <img align="left" width="100" src="media/Export.png">
 ***
@@ -53,7 +53,7 @@ Upon providing credentials with correct permissions, the tool will begin the ext
 
 The tool will extract several artifacts, including all SharePoint Add-ins and Frameworks packages, the configuration itself, and a metadata file that contains all variables that are specific to your environment. That metadata file (.psd1) abstracts components of you configuration, such as the tenant name, in order to make it as easy as possible for you to replicate those configurations across tenants. As an example, you can extract the configuration from any given tenant using the ReverseDSC functionality, open the extracted .psd1 metadata file, change the tenant's name to a new destination, and apply that new configuration. This allows organizations to keep the configuration of multiple tenants in synchronization with one another.
 
-See the [Exporting](Exporting.md) page for more information about possible options.
+See the [Exporting](Exporting page for more information about possible options.
 
 ## Synchronize <img align="left" width="100" src="media/Synchronize.png">
 ***
@@ -79,7 +79,7 @@ Microsoft365DSC also allows you to compare two configuration files and obtain th
 <img align="center" width="500" src="media\AssessFlowTenant.png">
 </p>
 
-See the [Assessing](Assessing.md) page for more information about possible options.
+See the [Assessing](Assessing page for more information about possible options.
 
 ## Monitor <img align="left" width="100" src="media/Monitor.png">
 ***
@@ -93,7 +93,7 @@ Automatic monitoring of configuration drifts in your tenant and notification abo
 <img align="center" width="500" src="media\MonitorFlow.png">
 </p>
 
-See the [Monitoring](Monitoring.md) page for more information about possible options.
+See the [Monitoring](Monitoring page for more information about possible options.
 
 ## Report <img align="left" width="100" src="media/Report.png">
 ***
@@ -103,4 +103,4 @@ Take any Microsoft365DSC configuration and generate a user friendly report from 
 <img align="center" width="500" src="media\ReportFlow.png">
 </p>
 
-See the [Reporting](Reporting.md) page for more information about possible options.
+See the [Reporting](Reporting page for more information about possible options.

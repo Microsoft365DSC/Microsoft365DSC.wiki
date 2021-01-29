@@ -37,4 +37,4 @@ In order to assess an existing tenant against a given Microsoft365DSC Blueprint,
 Assert-M365DSCBlueprint -BluePrintUrl [Url or local path to the .m365] -OutputReportPath [Full path to where to save the HTML report] -Credentials [Optional credentials for the tenant to assess]
 ```
 
-See the [Assessing](Assessing.md) page for more information about blueprints.
+See the [Assessing](Assessing page for more information about blueprints.
