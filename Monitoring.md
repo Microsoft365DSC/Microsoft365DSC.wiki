@@ -15,7 +15,7 @@ This default behavior can be changed by configuring the Local Configuration Mana
 Several options are available to monitor your Microsoft 365 tenant for configuration drifts:
 
 ## 1. Dedicated Agent
-***
+
 In this scenario, you organization will dedicate a server (Virtual Machine) to deploying the configuration and runing the consistency checks. Consistency checks by default are performed every 15 minutes with DSC. However, this value known as the Configuration Mode Refresh rate, can be increased to up to every 31 days. It is crucial that this dedicated agent has internet connectivity in order to be able to communicate back to your Microsoft 365 tenant.
 
 ### **Pros**:
@@ -26,7 +26,7 @@ The advantages of using a dedicated agent is that you can leverage Azure Automat
 This approach requires you to have an active machine that needs to stayed powered-up, just so that it can act as a middle-man and communicate back to your Microsoft 365 tenants remotely and ensure its compliance. This can add unnecessary complexity to your solution and incur additional costs that may be avoided by using one of the approaches discussed below. It is important to note however that it is still, to this day, the only approach that will let you use Azure Automation DSC.
 
 ## 2. Dedicated Container Agent
-***
+
 Another very common approach to executing Microsoft365DSC script and ensure continuous monitoring is to use a container as a dedicated agent. This approach requires you to use a container image that offers a version of PowerShell which comes with the Local Configuration Manager. This means that we are not able to use any Core or Nano images to run our agent from. The recommended Container image at this point is to run the agent as a [mcr.microsoft.com/windows:1903](https://hub.docker.com/_/microsoft-windows) docker image.
 
 ### **Pros**:
@@ -36,7 +36,7 @@ This approach will reduce the overall cost of having a dedicated agent, compared
 Although you can run multiple agents at a lower cost using this approach, you still need a container host to exists somewhere which can add complexity to the solution, especially if you are not looking at scaling up performance or monitoring more than 1 tenant. It is also important to account for the fact that Azure Container Instances does not yet support versions of containers that offer a full Local Configuration Manager, which therefore prevents us from using this as a potential option.
 
 ## 3. Azure DevOPS Monitoring Pipelines
-***
+
 This option involves creating one or multiple Azure DevOPS Release pipelines that will remotely validate the compliance of your Microsoft 365 tenant and schedule them on a regular interval. This approach is explained in more details at [Monitor the Compliance of your Microsoft 365 Configuration with Azure DevOPS and DSC](http://nikcharlebois.com/monitor-the-compliance-of-your-office-365-configuration-with-azure-devops-and-dsc/).
 
 ### **Pros**:

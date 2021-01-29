@@ -1,11 +1,11 @@
 ## Videos
-***
+
 - [How to Write your First Resource](https://www.youtube.com/watch?v=Bax6eVshfwY&t=11s)
 
 Before getting ready to contribute a resource to the project, make sure you've read and followed the steps described in [Setting up your Environment to Contribute to the Project](Setting-up-your-Environment-to-Contribute-to-the-Project).
 
 ## Select the Resource to Add
-***
+
 DSC resources need to support CRUD operations, meaning that we need to be able to read them, create (or set) instances of them, update them and sometimes remove them. In that regards, your first step in selecting a resource to add should be to make sure there are associated PowerShell cmdlets (or APIs) available to support your resource.
 
 For example, the SCComplianceCase resource has the following cmdlets available in the Security and Compliance Powershell module: **New-ComplianceCase**, **Set-ComplianceCase**, **Get-ComplianceCase** and **Remove-ComplianceCase**. It is therefore a candidate to be added as a resource to the project.
@@ -16,7 +16,7 @@ A few rules also apply to your resource selection:
 * Some cmdlets in the Exchange and Security and Compliance modules are only available to certain SKUs, you will need to make sure that executing a configuration that uses your resource against a SKU that doesn’t support its underlying cmdlets or API is gracefully handled, and does not throw a blocking error.
 
 ## Create the Resource Files
-***
+
 The best way to get started here is to simply copy and existing resource, and then to rename and modify it. All resources are found under **/Modules/Microsoft365DSC/DSCResources**. Each resource is represented by a folder, a .psm1 file which contains the logic of the resource, a .schema.mof file which is a class defining the properties of the resource as well as with a readme.md file which describes what the resource is for.
 
 The Folder, module and schema files need to be named based on the following pattern:
@@ -25,7 +25,7 @@ The Folder, module and schema files need to be named based on the following patt
 - The rest of the name should normally follow the same naming convention as the cmdlet it represents. For example, because the cmdlet to create a new compliance case is New-ComplianceCase, the associated resource would be named **MSFT_SCComplianceCase**.
 
 ## Start with the Parameters
-***
+
 Now that you've identified what resource you wish to work on, take a look at the documentation for the associated cmdlets or APIs. For example, the MSFT_SCComplianceCase cmdlet information is found at [https://docs.microsoft.com/en-us/powershell/module/exchange/policy-and-compliance-ediscovery/new-compliancecase?view=exchange-ps](https://docs.microsoft.com/en-us/powershell/module/exchange/policy-and-compliance-ediscovery/new-compliancecase?view=exchange-ps).
 
 Take a look at the list of parameters and figure out which one should be implemented by your resource. For the Compliance Case example, the documentation lists the following properties:
@@ -97,7 +97,7 @@ param
 Microsoft365DSC also supports [ReverseDSC](https://github.com/Microsoft/ReverseDSC) natively, which means that it needs to define a fourth function named **Export-TargetResource** in each resources. This function should only ever accept the **GlobalAdminAccount** property. The logic of this function should loop through each instances of your resources in the tenant, and convert them into DSC strings. Please refer to existing resources to better understand the logic of this function.
 
 ## Define the Schema
-***
+
 Next is the schema file where we will define what properties are expected by our resources in the public scope. You need to make sure you clearly identify the requirement type of each parameter in our resources. These can be:
 
 - **Key**: Represents a unique identifier of the resource. There can be more than one key parameter for your resource. Any given configuration cannot define duplicates of the same instance of key parameters. These need to be unique inside a node in your configuration.

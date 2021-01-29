@@ -1,4 +1,4 @@
-![Azure Active Directory](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AzureAD.jpg)
+![Azure Active Directory](media/AzureAD.jpg)
 - [AADApplication](AADApplication)
 - [AADConditionalAccessPolicy](AADConditionalAccessPolicy)
 - [AADGroupsNamingPolicy](AADGroupsNamingPolicy)
@@ -11,7 +11,7 @@
 - [AADServicePrincipal](AADServicePrincipal)
 - [AADTenantDetails](AADTenantDetails)
 
-![Exchange Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Exchange.jpg)
+![Exchange Online](media/Exchange.jpg)
 
 - [EXOAcceptedDomain](EXOAcceptedDomain)
 - [EXOActiveSyncDeviceAccessRule](EXOActiveSyncDeviceAccessRule)
@@ -57,7 +57,7 @@
 - [EXOSharedMailbox](EXOSharedMailbox)
 - [EXOSharingPolicy](EXOSharingPolicy)
 
-![Intune](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Intune.jpg)
+![Intune](media/Intune.jpg)
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneAppProtectionPolicyiOS](IntuneAppProtectionPolicyiOS)
@@ -67,29 +67,29 @@
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
 - [IntuneDeviceEnrollmentPlatformRestriction](IntuneDeviceEnrollmentPlatformRestriction)
 
-![Office365](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Office365.jpg)
+![Office365](media/Office365.jpg)
 
 - [O365AdminAuditLogConfig](O365AdminAuditLogConfig)
 - [O365Group](O365Group)
 - [O365OrgCustomizationSetting](O365OrgCustomizationSetting)
 - [O365User](O365User)
 
-![OneDrive for Business](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/OneDrive.jpg)
+![OneDrive for Business](media/OneDrive.jpg)
 
 - [ODSettings](ODSettings)
 
-![Planner](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Planner.png)
+![Planner](media/Planner.png)
 
 - [PlannerBucket](PlannerBucket)
 - [PlannerPlan](PlannerPlan)
 - [PlannerTask](PlannerTask)
 
-![PowerApps](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/PowerApps.png)
+![PowerApps](media/PowerApps.png)
 
 - [PPPowerAppsEnvironment](PPPowerAppsEnvironment)
 
 
-![Security & Compliance](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/SecurityAndCompliance.png)
+![Security & Compliance](media/SecurityAndCompliance.png)
 
 - [SCAuditConfigurationPolicy](SCAuditConfigurationPolicy)
 - [SCCaseHoldPolicy](SCCaseHoldPolicy)
@@ -115,7 +115,7 @@
 - [SCSupervisoryReviewPolicy](SCSupervisoryReviewPolicy)
 - [SCSupervisoryReviewRule](SCSupervisoryReviewRule)
 
-![SharePoint Online](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/SharePoint.jpg)
+![SharePoint Online](media/SharePoint.jpg)
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
@@ -139,7 +139,7 @@
 - [SPOTheme](SPOTheme)
 - [SPOUserProfileProperty](SPOUserProfileProperty)
 
-![Teams](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/Teams.jpg)
+![Teams](media/Teams.jpg)
 
 - [TeamsCallingPolicy](TeamsCallingPolicy)
 - [TeamsChannel](TeamsChannel)

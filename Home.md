@@ -1,7 +1,7 @@
 The following wiki acts as the official support document for the Microsoft365DSC module. While the efforts around Microsoft365DSC are driven by Microsoft engineers, it remains an Open-Source project supported by the community.
 
 - [What is Microsoft365DSC?](What-is-Microsoft365DSC)
-- [Getting Started](GettingStarted)
+- [Getting Started](Getting-Started)
 - [Resources List and Examples](Resources-List)
 - [How to Create a M365DSC Blueprint](How-to-Create-a-M365DSC-Blueprint)
 
