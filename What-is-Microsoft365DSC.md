@@ -3,7 +3,7 @@ Microsoft365DSC is an Open-Source initiative lead by Microsoft engineers and mai
 Microsoft365DSC is build as a module for the [PowerShell Desired State Configuration](https://docs.microsoft.com/en-us/powershell/scripting/dsc/overview/overview) framework and is made available via the [PowerShell Gallery](https://www.powershellgallery.com/packages/Microsoft365DSC/).
 
 <p align="center">
-<img align="center" width="500" src="media\M365DSC-InfoGraphic.png">
+<img align="center" width="500" src="media/M365DSC-InfoGraphic.png">
 </p>
 
 ## Automate <img align="left" width="100" src="media/Automate.png">
