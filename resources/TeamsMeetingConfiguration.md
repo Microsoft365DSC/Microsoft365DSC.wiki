@@ -55,10 +55,10 @@ Configuration Example
             DisableAnonymousJoin        = $False;
             EnableQoS                   = $False;
             GlobalAdminAccount          = $credsglobaladmin;
-            HelpURL                     = "https://github.com/Microsoft/Office365DSC/Help";
+            HelpURL                     = "https://github.com/Microsoft/Microsoft365Dsc/Help";
             Identity                    = "Global";
-            LegalURL                    = "https://github.com/Microsoft/Office365DSC/Legal";
-            LogoURL                     = "https://github.com/Microsoft/Office365DSC/Logo.png";
+            LegalURL                    = "https://github.com/Microsoft/Microsoft365Dsc/Legal";
+            LogoURL                     = "https://github.com/Microsoft/Microsoft365Dsc/Logo.png";
         }
     }
 }

@@ -1,8 +1,8 @@
-The Microsoft365DSC project is open to contribution from the community. In order to contribute to it, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to the project by providing you with a step-by-step process. 
+The Microsoft365DSC project is open to contribution from the community. In order to contribute to it, you are expected to have some basic level of knowledge of how GitHub works. This wiki page tries to simplify the process of contributing back to the project by providing you with a step-by-step process.
 
 ***
 1. **Fork the base repository**
-* Navigate to the main repository page of the Office365DSC project (e.g. https://GitHub.com/Microsoft/Microsoft365DSC);
+* Navigate to the main repository page of the Microsoft365DSC project (e.g. https://GitHub.com/Microsoft/Microsoft365DSC);
 
 * In the top right corner of the page, click on the **Fork** button; ![Fork button in GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Fork.png)
 
@@ -15,7 +15,7 @@ The Microsoft365DSC project is open to contribution from the community. In order
 2. **Create a Feature Branch**
 
 * Creating a Fork is the equivalent of creating a separate workspace for you to start working on your changes. What we need to do now, is create a new Branch inside that Fork. Think of a branch as being a project within your workspace. Every feature or issue you work on should be in its own branch. By default, when you forked the main repository, you created a copy of the **Master** repository from the main repository, inside your fork. Every branch you create in your fork, will essentially be a copy of that Forked Master branch. Let's put all this in context:
-    
+
           **Main Repository**                             **Forked Repository**
                  Branches:                                      Branches:
                      - Master                                         - Master
@@ -89,4 +89,4 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 * At that point, you are done! The Core team will review your changes, provide feedback if required, and will merge the changes back into the official Main Repository.
 
-Thanks for contributing to Office365DSC!
+Thanks for contributing to Microsoft365Dsc!
