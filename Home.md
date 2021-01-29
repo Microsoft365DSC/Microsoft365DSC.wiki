@@ -1,18 +1,18 @@
 The following wiki acts as the official support document for the Microsoft365DSC module. While the efforts around Microsoft365DSC are driven by Microsoft engineers, it remains an Open-Source project supported by the community.
 
-- [What is Microsoft365DSC?](What-is-Microsoft365DSC.md)
-- [Getting Started](GettingStarted.md)
-- [Resources List and Examples](Resources-List.md)
-- [How to Create a M365DSC Blueprint](How-to-Create-a-M365DSC-Blueprint.md)
+- [What is Microsoft365DSC?](What-is-Microsoft365DSC)
+- [Getting Started](GettingStarted)
+- [Resources List and Examples](Resources-List)
+- [How to Create a M365DSC Blueprint](How-to-Create-a-M365DSC-Blueprint)
 
 **Contribute to the project**
 
-- [Setup your Environment](Setting-up-your-Environment-to-Contribute-to-the-Project.md)
-- [Develop a new Resource](Develop-a-New-Resource.md)
+- [Setup your Environment](Setting-up-your-Environment-to-Contribute-to-the-Project)
+- [Develop a new Resource](Develop-a-New-Resource)
 
 **Permissions**
 
-- [OneDrive for Business & SharePoint Online](ODSP-Permissions.md)
+- [OneDrive for Business & SharePoint Online](ODSP-Permissions)
 
 **Links**
 
