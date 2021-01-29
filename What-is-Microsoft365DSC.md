@@ -7,7 +7,7 @@ Microsoft365DSC is build as a module for the [PowerShell Desired State Configura
 </p>
 
 ## Automate <img align="left" width="100" src="media/Automate.png">
-***
+
 Using PowerShell Desired State Configuration (DSC) syntax, write a complete definition of how you want your Microsoft 365 tenant to be configured. The Microsoft365DSC module allows Microsoft 365 administrators to define how the configuration of the various workloads (SharePoint, Exchange, Security & Compliance, Teams, etc.), and apply the configuration in an automated way. For example, administrator that wishes to deploy a new Search Managed Property to their SharePoint Online workload, can do so with similar lines of code (all code examples ca be found on the [Resources List](https://github.com/microsoft/Microsoft365DSC/wiki/Resources-List) wiki page):
 
 ```powershell
@@ -42,11 +42,11 @@ Just like any other normal PowerShell DSC configuration, your Microsoft365DSC fi
 See the [Automating](Automating) page for more information about possible options.
 
 ## Export <img align="left" width="100" src="media/Export.png">
-***
+
 Microsoft365DSC is the very first PowerShell project that natively supports ReverseDSC. This means that by simply installing the module, you are able to leverage ReverseDSC to extract the entire configuration of any existing tenants. The module exposes a cmdlet called **Export-M365DSCConfiguration** which launches a Graphical User Interface (GUI) that allows you to pick and choose what configuration components you wish to extract in a granular fashion.
 
 <p align="center">
-<img align="center" width="500" src="media\ExportUI.png">
+<img align="center" width="500" src="media/ExportUI.png">
 </p>
 
 Upon providing credentials with correct permissions, the tool will begin the extraction of the configuration. Once it completes the extraction, it will prompt you to specify a destination directory to store the extracted artifacts.
@@ -56,33 +56,33 @@ The tool will extract several artifacts, including all SharePoint Add-ins and Fr
 See the [Exporting](Exporting) page for more information about possible options.
 
 ## Synchronize <img align="left" width="100" src="media/Synchronize.png">
-***
+
 Microsoft365DSC makes it very easy for users to keep multiple tenants' configuration synchronized. With the tool you can export the configuration from any existing tenant and re-apply it onto multiple other tenants, keeping their configuration synchronized.
 
 <p align="center">
-<img align="center" width="500" src="media\SyncFlow.png">
+<img align="center" width="500" src="media/SyncFlow.png">
 </p>
 
 You can use this to grab the configuration of a production tenant and apply this configuration onto a test tenant, making sure you can troubleshoot issues with the exact production configuration.
 
 ## Assess <img align="left" width="100" src="media/Assess.png">
-***
+
 Assess any Microsoft 365 tenant against a known good configuration and generate a discrepency report. Microsoft365DSC makes it feasible for organizations to validate the configuration of their existing Microsoft 365 tenant against industry's best practices with a single line command. You can assess any tenant against any baseline configuration that you and your team developed or use official Blueprints.
 
 <p align="center">
-<img align="center" width="500" src="media\AssessFlowBlueprint.png">
+<img align="center" width="500" src="media/AssessFlowBlueprint.png">
 </p>
 
 Microsoft365DSC also allows you to compare two configuration files and obtain the delta between the two. Whether you wish to compare the configuration between 2 tenants or two point-in-time exports of the same tenant, we've got you covered!
 
 <p align="center">
-<img align="center" width="500" src="media\AssessFlowTenant.png">
+<img align="center" width="500" src="media/AssessFlowTenant.png">
 </p>
 
 See the [Assessing](Assessing) page for more information about possible options.
 
 ## Monitor <img align="left" width="100" src="media/Monitor.png">
-***
+
 Automatic monitoring of configuration drifts in your tenant and notification about detected drifts with in-depth details for troubleshooting. Microsoft365DSC will perform regular checks to detect configuration drifts (every 15 minutes by default) and can take one of the following 3 actions when drifts are detected:
 
 - Fix the drift automatically by re-applying the desired configuration;
@@ -90,17 +90,17 @@ Automatic monitoring of configuration drifts in your tenant and notification abo
 - Notify administrators via emails when drifts are detected, providing them with a detailed report as to what the drifts are (requires the use of Azure DevOPS pipelines);
 
 <p align="center">
-<img align="center" width="500" src="media\MonitorFlow.png">
+<img align="center" width="500" src="media/MonitorFlow.png">
 </p>
 
 See the [Monitoring](Monitoring) page for more information about possible options.
 
 ## Report <img align="left" width="100" src="media/Report.png">
-***
+
 Take any Microsoft365DSC configuration and generate a user friendly report from it in an Excel or HTML format. With a single command you can convert any Microsoft365DSC configuration
 
 <p align="center">
-<img align="center" width="500" src="media\ReportFlow.png">
+<img align="center" width="500" src="media/ReportFlow.png">
 </p>
 
 See the [Reporting](Reporting) page for more information about possible options.

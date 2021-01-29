@@ -7,7 +7,7 @@ The component responsible for this check is the PowerShell Desired State Configu
 
 By default, when a configuration drift is detected, the agent will simply log a new error in Event Viewer under **Applications and Services Logs > M365DSC** (ApplyAndMonitor). If you are using a Pull Server (DSC Pull Server or Azure Automation Pull Server), DSC will also report back its status to that Pull Server.
 <p align="center">
-<img width="500" src="media\M365DSCEventViewer.png" alt="M365DSC event log">
+<img width="500" src="media/M365DSCEventViewer.png" alt="M365DSC event log">
 </p>
 
 This default behavior can be changed by configuring the Local Configuration Manager (LCM) of the agent. Other behaviors include just apply a new configuration and then do nothing (ApplyOnly) or automatically fixing drifts when they get detected (ApplyAndAutoCorrect). For more information on how to configure the agent's LCM, please refer to the [Configuring the Local Configuration Manager (parameter ConfigurationMode)](https://docs.microsoft.com/en-us/powershell/scripting/dsc/managing-nodes/metaconfig) article.

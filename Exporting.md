@@ -19,7 +19,7 @@ The Export-M365DSCConfiguration cmdlet exposes several parameters to help you cu
 The unattended extraction will extract the SPO sites, Hub sites which cannot be done using the graphical interface shown below:
 
 <p align="center">
-<img align="center" width="500" src="media\ExportUI.png" alt="Microsoft365DSC Extraction Graphical User Interface">
+<img align="center" width="500" src="media/ExportUI.png" alt="Microsoft365DSC Extraction Graphical User Interface">
 </p>
 
 When using the Graphical Interface, you will need to enter in the Tenant Admin credentials and click "**Start Extraction**" to capture the configurations for that tenant.

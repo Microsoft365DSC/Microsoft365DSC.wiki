@@ -15,7 +15,7 @@ Import-Module Microsoft365DSC -Force
 ```
 
 <p align="center">
-<img align="center" width="500" src="media\ImportModule.png" alt="Importing the Microsoft365DSC module">
+<img align="center" width="500" src="media/ImportModule.png" alt="Importing the Microsoft365DSC module">
 </p>
 
 Note: It is important that the machine that executes the configuration has internet connectivity back to the Microsoft 365 tenant you are trying to configure or extract the configuration from.
