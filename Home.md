@@ -1,14 +1,25 @@
-The following wiki acts as the official support document for the Microsoft365DSC module. While the efforts around Microsoft365DSC are driven by Microsoft engineers, it remains an Open-Source project supported by the community. 
+The following wiki acts as the official support document for the Microsoft365DSC module. While the efforts around Microsoft365DSC are driven by Microsoft engineers, it remains an Open-Source project supported by the community.
 
-* [What is Microsoft365DSC?](https://github.com/microsoft/Microsoft365DSC/wiki/What-is-Microsoft365DSC)
-* [Resources List and Examples](https://github.com/microsoft/Microsoft365DSC/wiki/Resources-List)
-* [How to Create a M365DSC Blueprint](https://github.com/microsoft/Microsoft365DSC/wiki/How-to-Create-a-M365DSC-Blueprint)
+- [What is Microsoft365DSC?](What-is-Microsoft365DSC)
+- [Getting Started](Getting-Started)
+- [Resources List and Examples](Resources-List)
+- [How to Create a M365DSC Blueprint](How-to-Create-a-M365DSC-Blueprint)
 
 **Contribute to the project**
 
-* [Setup your Environment](https://github.com/microsoft/Microsoft365DSC/wiki/Setting-up-your-Environment-to-Contribute-to-the-Project)
-* [Develop a new Resource](https://github.com/microsoft/Microsoft365DSC/wiki/Develop-a-New-Resource)
+- [Setup your Environment](Setting-up-your-Environment-to-Contribute-to-the-Project)
+- [Develop a new Resource](Develop-a-New-Resource)
 
 **Permissions**
 
-* [OneDrive for Business & SharePoint Online](https://github.com/Microsoft/Microsoft365DSC/wiki/ODSP-Permissions) 
+- [OneDrive for Business & SharePoint Online](ODSP-Permissions)
+
+**Links**
+
+- [Microsoft365DSC Website](https://microsoft365dsc.com/)
+- [Microsoft365DSC on Twitter](https://twitter.com/Microsoft365DSC)
+- [Microsoft365DSC in the PowerShell Gallery](https://www.powershellgallery.com/packages/Microsoft365DSC/)
+- [Microsoft365DSC YouTube channel](https://www.youtube.com/channel/UCveScabVT6pxzqYgGRu17iw)
+- [Whitepaper: Managing Microsoft 365 with Microsoft365DSC and Azure DevOps](https://microsoft365dsc.com/Pages/Resources/Whitepapers/Managing%20Microsoft%20365%20with%20Microsoft365Dsc%20and%20Azure%20DevOps.pdf)
+- [Other Microsoft365DSC content](https://microsoft365dsc.com/Pages/Resources/Default.aspx)
+

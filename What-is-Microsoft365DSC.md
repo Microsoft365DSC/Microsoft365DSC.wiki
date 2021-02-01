@@ -1,9 +1,14 @@
-Microsoft365DSC is a PowerShell Desired State Configuration module that is made available on the [PowerShell Gallery](https://www.powershellgallery.com/packages/Microsoft365DSC/). The module helps small to large organizations automate the configuration, the compliance, the extraction and the documentation of Office 365 tenants.
+Microsoft365DSC is an Open-Source initiative lead by Microsoft engineers and maintained by the community. It allows you to write a definition for how your Microsoft 365 tenant should be configured, automate the deployment of that configuration and ensures the monitoring of the defined configuration, notifying and acting on detected configuration drifts. It also allows you to extract a full-fidelity configuration out of any existing Microsoft 365 tenant. The tool covers all major Microsoft 365 workloads such as Exchange Online, Teams, SharePoint, OneDrive, Security and Compliance, Power Platforms, Intune and Planner.
 
-![Configuration as Code](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/Configascode.png)
-## Automate Configuration Settings
+Microsoft365DSC is build as a module for the [PowerShell Desired State Configuration](https://docs.microsoft.com/en-us/powershell/scripting/dsc/overview/overview) framework and is made available via the [PowerShell Gallery](https://www.powershellgallery.com/packages/Microsoft365DSC/).
 
-The Microsoft365DSC module allows Office 365 administrators to define how the configuration of the various workloads (SharePoint, Exchange, Security & Compliance, Teams, etc.), and apply the configuration in an automated way. For example, administrator that which to deploy a new Search Managed Property to their SharePoint Online workload, can do so with similar lines of code (all code examples ca be found on the [Resources List](https://github.com/microsoft/Microsoft365DSC/wiki/Resources-List) wiki page):
+<p align="center">
+<img align="center" width="500" src="media/M365DSC-InfoGraphic.png">
+</p>
+
+## Automate <img align="left" width="100" src="media/Automate.png">
+
+Using PowerShell Desired State Configuration (DSC) syntax, write a complete definition of how you want your Microsoft 365 tenant to be configured. The Microsoft365DSC module allows Microsoft 365 administrators to define how the configuration of the various workloads (SharePoint, Exchange, Security & Compliance, Teams, etc.), and apply the configuration in an automated way. For example, administrator that wishes to deploy a new Search Managed Property to their SharePoint Online workload, can do so with similar lines of code (all code examples ca be found on the [Resources List](https://github.com/microsoft/Microsoft365DSC/wiki/Resources-List) wiki page):
 
 ```powershell
 SPOSearchManagedProperty SearchMP
@@ -34,44 +39,68 @@ SPOSearchManagedProperty SearchMP
 
 Just like any other normal PowerShell DSC configuration, your Microsoft365DSC file will need to be compiled into a .MOF file for the Local Configuration Manager to be able to apply it. Once your configuration file has been compiled, you can execute the configuration process by calling into the **Start-DSCConfiguration** PowerShell cmdlet. All configuration resources defined by Microsoft365DSC will make remote calls back to the Microsoft 365 tenant using various underlying frameworks and components (Microsoft Teams PowerShell Module, SharePoint PnP, Azure Active Directory, etc.). It is therefore important that the machine that executes the configuration has internet connectivity back to the Microsoft 365 tenant you are trying to configure. For additional information on how to get started with PowerShell Desired State Configuration, you can refer to the [Introduction to PowerShell Desired State Configuraton](https://channel9.msdn.com/Series/SharePoint-Automation-with-DSC/Video-Introduction-to-PowerShell-DSC) training video.
 
+See the [Automating](Automating) page for more information about possible options.
 
-![Ensuring Compliance](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/Monitoring.png)
-## Ensuring Compliance
+## Export <img align="left" width="100" src="media/Export.png">
 
-By default, the PowerShell Desired State Configuration engine, known as the **Local Configuration Manager** executes what we call consistency checks every 15 minutes. A consistency check is effectively the process of making sure that the Microsoft 365 Tenant is still configured the way we told him to within our Microsoft365DSC configuration file, and to make sure that no configuration drifts occurred. Several options are available to monitor your Microsoft 365 tenant for configuration drifts. O
-
-### Dedicated Agent
-In this scenario, you organization will dedicate a server (Virtual Machine) to deploying the configuration and runing the consistency checks. Consistency checks by default are performed every 15 minutes with DSC. However, this value known as the Configuration Mode Refresh rate, can be increased to up to every 31 days. It is crucial that this dedicated agent has internet connectivity in order to be able to communicate back to your Microsoft 365 tenant.
-
-**Pros**: 
-The advantages of using a dedicated agent is that you can leverage Azure Automation DSC to act as a Pull Server to centrally store the configuration of your tenants. In addition to providing you with a central location to store the configuration for what can be multiple tenants, Azure Automation DSC also provides you with some rich reporting on the compliance of your Office 365 tenants. This provides rich reporting dashboards for your user and makes it easy to identify and report on any configuration drifts across any of your environments.
-![Azure Automation DSC Monitoring Microsoft 365 Tenants' Compliance](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/AzureAutomationTenantCompliance.jpg)
-
-**Cons**: 
-This approach requires you to have an active machine that needs to stayed powered-up, just so that it can act as a middle-man and communicate back to your Microsoft 365 tenants remotely and ensure its compliance. This can add unnecessary complexity to your solution and incur additional costs that may be avoided by using one of the approaches discussed below. It is important to note however that it is still, to this day, the only approach that will let you use Azure Automation DSC. 
-
-### Dedicated Container Agent
-Another very common approach to executing Microsoft365DSC script and ensure continuous monitoring is to use a container as a dedicated agent. This approach requires you to use a container image that offers a version of PowerShell which comes with the Local Configuration Manager. This means that we are not able to use any Core or Nano images to run our agent from. The recommended Container image at this point is to run the agent as a [mcr.microsoft.com/windows:1903](https://hub.docker.com/_/microsoft-windows) docker image.
-
-**Pros**: 
-This approach will reduce the overall cost of having a dedicated agent, compared to the dedicated Virtual Machine approach described above. It also allows you to run several agents, either to scale performance or to manage multiple tenants, on the same container host.
-
-**Cons**:
-Although you can run multiple agents at a lower cost using this approach, you still need a container host to exists somewhere which can add complexity to the solution, especially if you are not looking at scaling up performance or monitoring more than 1 tenant. It is also important to account for the fact that Azure Container Instances does not yet support versions of containers that offer a full Local Configuration Manager, which therefore prevents us from using this as a potential option.
-
-### Azure DevOPS Monitoring Pipelines
-This option involves creating one or multiple Azure DevOPS Release pipelines that will remotely validate the compliance of your Microsoft 365 tenant and schedule them on a regular interval. This approach is explained in more details at [Monitor the Compliance of your Microsoft 365 Configuration with Azure DevOPS and DSC](http://nikcharlebois.com/monitor-the-compliance-of-your-office-365-configuration-with-azure-devops-and-dsc/).
-
-**Pros**:
-This approach is very low-cost compare to some of the other options discussed above, and integrated best if you are already leveraging Azure DevOPS to manage your entire configuraton-as-code life cycle. You can control the frequency at which the Release pipeline is scheduled for execution, and can manage notifications in the case where a configuration drift is detected. It also makes it very easy to scale performance or monitor multiple tenants for compliance.
-
-**Cons**:
-Azure DevOPS requires you to login to your project's portal on a regular basis in order to keep these schedules pipelines active. This could prove to be an issue for organizations that wish to write their configuration once and ensure continuous monitoring over time without making any changes to their environment.
-
-![ReverseDSC for Microsoft365DSC](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/extract.jpg)
-## Extract Configuration from Existing Tenants
 Microsoft365DSC is the very first PowerShell project that natively supports ReverseDSC. This means that by simply installing the module, you are able to leverage ReverseDSC to extract the entire configuration of any existing tenants. The module exposes a cmdlet called **Export-M365DSCConfiguration** which launches a Graphical User Interface (GUI) that allows you to pick and choose what configuration components you wish to extract in a granular fashion.
-![Microsoft365DSC Export GUI](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2019/07/GUI.jpg)
-Upon providing credentials for a Global Tenant Admin account, the tool will begin the extraction of the configuration. Once it completes the extraction, it will prompt you to specify a destination directory to store the extracted artefacts. 
+
+<p align="center">
+<img align="center" width="500" src="media/ExportUI.png">
+</p>
+
+Upon providing credentials with correct permissions, the tool will begin the extraction of the configuration. Once it completes the extraction, it will prompt you to specify a destination directory to store the extracted artifacts.
 
 The tool will extract several artifacts, including all SharePoint Add-ins and Frameworks packages, the configuration itself, and a metadata file that contains all variables that are specific to your environment. That metadata file (.psd1) abstracts components of you configuration, such as the tenant name, in order to make it as easy as possible for you to replicate those configurations across tenants. As an example, you can extract the configuration from any given tenant using the ReverseDSC functionality, open the extracted .psd1 metadata file, change the tenant's name to a new destination, and apply that new configuration. This allows organizations to keep the configuration of multiple tenants in synchronization with one another.
+
+See the [Exporting](Exporting) page for more information about possible options.
+
+## Synchronize <img align="left" width="100" src="media/Synchronize.png">
+
+Microsoft365DSC makes it very easy for users to keep multiple tenants' configuration synchronized. With the tool you can export the configuration from any existing tenant and re-apply it onto multiple other tenants, keeping their configuration synchronized.
+
+<p align="center">
+<img align="center" width="500" src="media/SyncFlow.png">
+</p>
+
+You can use this to grab the configuration of a production tenant and apply this configuration onto a test tenant, making sure you can troubleshoot issues with the exact production configuration.
+
+## Assess <img align="left" width="100" src="media/Assess.png">
+
+Assess any Microsoft 365 tenant against a known good configuration and generate a discrepency report. Microsoft365DSC makes it feasible for organizations to validate the configuration of their existing Microsoft 365 tenant against industry's best practices with a single line command. You can assess any tenant against any baseline configuration that you and your team developed or use official Blueprints.
+
+<p align="center">
+<img align="center" width="500" src="media/AssessFlowBlueprint.png">
+</p>
+
+Microsoft365DSC also allows you to compare two configuration files and obtain the delta between the two. Whether you wish to compare the configuration between 2 tenants or two point-in-time exports of the same tenant, we've got you covered!
+
+<p align="center">
+<img align="center" width="500" src="media/AssessFlowTenant.png">
+</p>
+
+See the [Assessing](Assessing) page for more information about possible options.
+
+## Monitor <img align="left" width="100" src="media/Monitor.png">
+
+Automatic monitoring of configuration drifts in your tenant and notification about detected drifts with in-depth details for troubleshooting. Microsoft365DSC will perform regular checks to detect configuration drifts (every 15 minutes by default) and can take one of the following 3 actions when drifts are detected:
+
+- Fix the drift automatically by re-applying the desired configuration;
+- Log detailed information about the drifts detected in Event Viewer;
+- Notify administrators via emails when drifts are detected, providing them with a detailed report as to what the drifts are (requires the use of Azure DevOPS pipelines);
+
+<p align="center">
+<img align="center" width="500" src="media/MonitorFlow.png">
+</p>
+
+See the [Monitoring](Monitoring) page for more information about possible options.
+
+## Report <img align="left" width="100" src="media/Report.png">
+
+Take any Microsoft365DSC configuration and generate a user friendly report from it in an Excel or HTML format. With a single command you can convert any Microsoft365DSC configuration
+
+<p align="center">
+<img align="center" width="500" src="media/ReportFlow.png">
+</p>
+
+See the [Reporting](Reporting) page for more information about possible options.

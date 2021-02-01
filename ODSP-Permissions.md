@@ -1,58 +1,45 @@
 # Microsoft365DSC Permissions for SharePoint and OneDrive
 
-The latest version of Microsoft365DSC support both user and AzureAD App principal authentication. It is recommended to use
-AzureAD app authentication for several reasons. The first is that when granting permission to the AAD App it will ensure
-it has permissions to all SharePoint and OneDrive resources. The second reason is that most organizations enforce MFA
-authentication on user account that have roles assigned to them. This will cause issues when monitoring or apply changes to 
-SharePoint or OneDrive as it will prompt for MFA numerous times. AzureAD app and user based authentication both can have passwords
-stored in compiled MOF files so ensure the are secured. Please refer to following [video](https://www.youtube.com/watch?v=SCZv79wZNh0&t=11s).
+The latest version of Microsoft365DSC support both user and AzureAD App principal authentication. It is recommended to use AzureAD app authentication for several reasons. The first is that when granting permission to the AAD App it will ensure it has permissions to all SharePoint and OneDrive resources. The second reason is that most organizations enforce MFA authentication on user account that have roles assigned to them. This will cause issues when monitoring or apply changes to SharePoint or OneDrive as it will prompt for MFA numerous times. AzureAD app and user based authentication both can have passwords stored in compiled MOF files so ensure the are secured. Please refer to following [video](https://www.youtube.com/watch?v=SCZv79wZNh0&t=11s).
 
 ## User based authentication
 
-When using a user account with Microsoft365DSC make sure the account is a cloud only user account for example admin@contoso.onmicrosoft.com.
-Microsoft365DSC uses account name for determining tenant within the resources so using federate accounts may cause issue when running Microsoft365DSC.
-
+When using a user account with Microsoft365DSC make sure the account is a cloud only user account for example admin@contoso.onmicrosoft.com. Microsoft365DSC uses account name for determining tenant within the resources so using federate accounts may cause issue when running Microsoft365DSC.
 
 ### Roles and permissions
 
 When using user based authentication several of the resources do support the Global reader role. The following resources support global reader:
 
-> * SPOApp
-> * SPOSearchManagedProperty
-> * SPOSearchResultSource
-> * SPOStorageEntity
-> * SPOTenantCdnEnabled
-> * SPOTenantCdnPolicy
-> * SPOUserProfileProperty
+- SPOApp
+- SPOSearchManagedProperty
+- SPOSearchResultSource
+- SPOStorageEntity
+- SPOTenantCdnEnabled
+- SPOTenantCdnPolicy
+- SPOUserProfileProperty
 
-All SharePoint and OneDrive resources work with the SharePoint Admin role assigned. The SPOSiteGroup resource will error if the account doesn't have site collection admin permissions even if account is has the role of SharePoint admin. This is why we recommend using AAD App permissions. This role does provide full control so it can also be used for pushing configurations to your tenant. Lastly using an account that has Global Admin permissions
-typically permissions to entire tenant and can be used on all SharePoint and OneDrive resources. 
+All SharePoint and OneDrive resources work with the SharePoint Admin role assigned. The SPOSiteGroup resource will error if the account doesn't have site collection admin permissions even if account is has the role of SharePoint admin. This is why we recommend using AAD App permissions. This role does provide full control so it can also be used for pushing configurations to your tenant. Lastly using an account that has Global Admin permissions typically permissions to entire tenant and can be used on all SharePoint and OneDrive resources.
 
 When executing the Export-M365DSCConfiguration cmdlet user name and password should be filled in the following fields:
 
-![User name and Password](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/userpwdpng.png "Username and Password")
-
+![User name and Password](media/userpwdpng.png "Username and Password")
 
 ## Azure AD app permissions
 
-The best option when using Microsoft365DSC with SharePoint and OneDrive is to use an Azure AD app principal. When using AAD App permission Microsoft365DSC supports 2 different scenarios, certificate path option or installing certificate and using the thumbprint. The permissions 
-required for Azure AD applications are SharePoint Site.FullControl.All scope. 
+The best option when using Microsoft365DSC with SharePoint and OneDrive is to use an Azure AD app principal. When using AAD App permission Microsoft365DSC supports 2 different scenarios, certificate path option or installing certificate and using the thumbprint. The permissions required for Azure AD applications are SharePoint Site.FullControl.All scope.
 
-![API Permissions](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/APIPermissions.png "SharePoint Permissions")
+![API Permissions](media/APIPermissions.png "SharePoint Permissions")
 
 ### Configure AzureAD app for Microsoft365DSC
 
-The SharePoint PNP team created a cmdlet that simplifies the setup of AzureAD App called [Initialize-PNPPowerShellAuthentication](https://docs.microsoft.com/en-us/powershell/module/sharepoint-pnp/initialize-pnppowershellauthentication?view=sharepoint-ps). The following script can be used to 
-create the AzureAD app permissions needed for Microsoft365DSC
+The SharePoint PNP team created a cmdlet that simplifies the setup of AzureAD App called [Initialize-PNPPowerShellAuthentication](https://docs.microsoft.com/en-us/powershell/module/sharepoint-pnp/initialize-pnppowershellauthentication?view=sharepoint-ps). The following script can be used to create the AzureAD app permissions needed for Microsoft365DSC
 
-~~~
-
+```PowerShell
 Initialize-PnPPowerShellAuthentication -ApplicationName TestApp2 -Tenant contoso.onmicrosoft.com -OutPath c:\DSC -CertificatePassword (ConvertTo-SecureString -String "password" -AsPlainText -Force) -store CurrentUser -scopes "SPO.Sites.FullControl.All"
+```
 
-~~~
-
-This cmdlet will open a dialog box to authenticate to Azure AD and grant admin consent once its created the AzureAD app. It will also install 
-the certificate in current user store and output a PFX file in the c:\dsc directory. If you plan to use the certificate thumbprint option when using 
+This cmdlet will open a dialog box to authenticate to Azure AD and grant admin consent once its created the AzureAD app. It will also install
+the certificate in current user store and output a PFX file in the c:\dsc directory. If you plan to use the certificate thumbprint option when using
 DSC by default the LCM runs under the system account so easiest option to install in cert store is by using [PSExec](https://docs.microsoft.com/en-us/sysinternals/downloads/psexec).  To install certificate under system account using PSExec run the following:
 
     1. .\PsExec.exe -s -i mmc.exe
@@ -60,17 +47,17 @@ DSC by default the LCM runs under the system account so easiest option to instal
     3. Open Certificate - Current User and select Personal
     4. Select import certificate and browse to location from outpath in code from above and select the PFX file
 
-After AzureAD app is created and certificate is installed you need some additional properties before you can use with Microsoft365DSC. Login to 
+After AzureAD app is created and certificate is installed you need some additional properties before you can use with Microsoft365DSC. Login to
 Azure Active Directory and browse to the App registrations page you should see the TestApp2 app created from the script above. We need to copy the following properties:
-    
-![Application Id](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/AppId.png "Application ID")
 
-![Certificate Thumbprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/CertificateThump.png "Certificate Thumbprint")
+![Application Id](media/AppId.png "Application ID")
+
+![Certificate Thumbprint](media/CertificateThump.png "Certificate Thumbprint")
 
 ### Using Certificate Thumbprint option
 
-When running the export or creating configuration files for resources the following are the required parameters for authentication 
-when using certificate thumbprint. 
+When running the export or creating configuration files for resources the following are the required parameters for authentication
+when using certificate thumbprint.
 
     * ApplicationID
     * TenantID  - This must be in format of contoso.onmicrosoft.com
@@ -78,7 +65,7 @@ when using certificate thumbprint.
 
 From the Export-M365DSCConfiguration GUI the following fields should be used:
 
-![ExportThumprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/ExportCertThumb.png "Export using thumbprint")
+![ExportThumprint](media/ExportCertThumb.png "Export using thumbprint")
 
 ### Using Certificate Path option
 
@@ -92,4 +79,4 @@ would be the best solution. The following parameters are required when using cer
 
 From the Export-M365DSCConfiguration GUI the following fields should be used:
 
-![ExportThumprint](https://github.com/Microsoft/Microsoft365DSC/raw/Dev/Modules/Microsoft365DSC/Dependencies/Images/CertPath.png "Export using Certificate Path")
+![ExportThumprint](media/CertPath.png "Export using Certificate Path")
