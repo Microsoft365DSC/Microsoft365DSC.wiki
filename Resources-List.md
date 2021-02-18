@@ -119,6 +119,7 @@
 
 - [SPOAccessControlSettings](SPOAccessControlSettings)
 - [SPOApp](SPOApp)
+- [SPOBrowserIdleSignout](SPOBrowserIdleSignout)
 - [SPOHomeSite](SPOHomeSite)
 - [SPOHubSite](SPOHubSite)
 - [SPOOrgAssetsLibrary](SPOOrgAssetsLibrary)
