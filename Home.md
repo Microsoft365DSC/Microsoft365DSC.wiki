@@ -3,7 +3,9 @@ The following wiki acts as the official support document for the Microsoft365DSC
 - [What is Microsoft365DSC?](What-is-Microsoft365DSC)
 - [Getting Started](Getting-Started)
 - [Resources List and Examples](Resources-List)
+- [Breaking Changes Policy](Breaking-Changes-Policy)
 - [How to Create a M365DSC Blueprint](How-to-Create-a-M365DSC-Blueprint)
+- [Troubleshooting](Troubleshooting)
 
 **Contribute to the project**
 
