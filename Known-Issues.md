@@ -1,6 +1,6 @@
 This article describes all known issues with Microsoft365DSC
 
-## Overview
+## Index
 
 - [SharePoint Online resources can throw Internet Explorer error message](#sharepoint-online-resources-can-throw-internet-explorer-error-message)
 - [Export-M365DSCConfiguration hangs when using GUI to export SharePoint Online and OneDrive resources](#export-m365dscconfiguration-hangs-when-using-gui-to-export-sharepoint-online-and-onedrive-resources)
