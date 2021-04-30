@@ -56,12 +56,15 @@
 - [EXOSafeLinksRule](EXOSafeLinksRule)
 - [EXOSharedMailbox](EXOSharedMailbox)
 - [EXOSharingPolicy](EXOSharingPolicy)
+- [EXOTransportRule](EXOTransportRule)
 
 ![Intune](media/Intune.jpg)
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneAppProtectionPolicyiOS](IntuneAppProtectionPolicyiOS)
 - [IntuneDeviceCategory](IntuneDeviceCategory)
+- [IntuneDeviceCompliancePolicyAndroid](IntuneDeviceCompliancePolicyAndroid)
+- [IntuneDeviceCompliancePolicyAndroidWorkProfile](IntuneDeviceCompliancePolicyAndroidWorkProfile)
 - [IntuneDeviceCompliancePolicyiOS](IntuneDeviceCompliancePolicyiOS)
 - [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
