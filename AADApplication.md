@@ -4,8 +4,13 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Name** | Write | String | Name of the requested permission. ||
+| **SourceAPI** | Write | String | Name of the API from which the permission comes from. ||
+| **Type** | Write | String | Type of permission. |AppOnly, Delegated|
+| **AdminConsentGranted** | Write | Boolean | Represented whether or not the Admin consent been granted on the app. ||
 | **DisplayName** | Key | String | DisplayName of the app ||
 | **ObjectId** | Write | String | ObjectID of the app. ||
+| **AppId** | Write | String | AppId for the app. ||
 | **AvailableToOtherTenants** | Write | Boolean | Indicates whether this application is available in other tenants. ||
 | **GroupMembershipClaims** | Write | String | A bitmask that configures the groups claim issued in a user or OAuth 2.0 access token that the application expects. The bitmask values are: 0: None, 1: Security groups and Azure AD roles, 2: Reserved, and 4: Reserved. Setting the bitmask to 7 will get all of the security groups, distribution groups, and Azure AD directory roles that the signed-in user is a member of. ||
 | **Homepage** | Write | String | The URL to the application's homepage. ||
@@ -22,6 +27,7 @@
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure AD Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **Permissions** | Write | InstanceArray[] | API permissions for the Azure Active Directory Application. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADApplication
@@ -62,21 +68,44 @@ Configuration Example
     {
         AADApplication DSCApp1
         {
-            DisplayName                   = "AppDisplayName"
-            AvailableToOtherTenants       = $false
-            GroupMembershipClaims         = "0"
-            Homepage                      = "https://app.contoso.com"
-            IdentifierUris                = "https://app.contoso.com"
-            KnownClientApplications       = ""
-            LogoutURL                     = "https://app.contoso.com/logout"
-            Oauth2AllowImplicitFlow       = $false
-            Oauth2AllowUrlPathMatching    = $false
-            Oauth2RequirePostResponse     = $false
-            PublicClient                  = $false
-            ReplyURLs                     = "https://app.contoso.com"
-            SamlMetadataUrl               = ""
-            Ensure                        = "Present"
-            GlobalAdminAccount            = $credsGlobalAdmin
+            DisplayName                = "AppDisplayName"
+            AvailableToOtherTenants    = $false
+            GroupMembershipClaims      = "0"
+            Homepage                   = "https://app.contoso.com"
+            IdentifierUris             = "https://app.contoso.com"
+            KnownClientApplications    = ""
+            LogoutURL                  = "https://app.contoso.com/logout"
+            Oauth2AllowImplicitFlow    = $false
+            Oauth2AllowUrlPathMatching = $false
+            Oauth2RequirePostResponse  = $false
+            PublicClient               = $false
+            ReplyURLs                  = "https://app.contoso.com"
+            SamlMetadataUrl            = ""
+            Permissions                = @(
+                MSFT_AADApplicationPermission
+                {
+                    Name                = 'User.Read'
+                    Type                = 'Delegated'
+                    SourceAPI           = 'Microsoft Graph'
+                    AdminConsentGranted = $false
+                }
+                MSFT_AADApplicationPermission
+                {
+                    Name                = 'User.ReadWrite.All'
+                    Type                = 'Delegated'
+                    SourceAPI           = 'Microsoft Graph'
+                    AdminConsentGranted = $True
+                }
+                MSFT_AADApplicationPermission
+                {
+                    Name                = 'User.Read.All'
+                    Type                = 'AppOnly'
+                    SourceAPI           = 'Microsoft Graph'
+                    AdminConsentGranted = $True
+                }
+            )
+            Ensure                     = "Present"
+            GlobalAdminAccount         = $credsGlobalAdmin
         }
     }
 }

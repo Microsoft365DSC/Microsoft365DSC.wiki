@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Title** | Key | String | The title of the site design. ||
 | **SiteScriptNames** | Write | StringArray[] | The names of the site design scripts. ||
-| **WebTemplate** | Write | String | Web template to which the site design is applied to when invoked. |CommunicationSite, TeamSite|
+| **WebTemplate** | Write | String | Web template to which the site design is applied to when invoked. |CommunicationSite, TeamSite, GrouplessTeamSite|
 | **Description** | Write | String | Description of site design. ||
 | **IsDefault** | Write | Boolean | Is site design applied by default to web templates. ||
 | **PreviewImageAltText** | Write | String | Site design alternate preview image text. ||
