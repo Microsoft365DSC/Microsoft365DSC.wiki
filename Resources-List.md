@@ -62,10 +62,13 @@
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneAppProtectionPolicyiOS](IntuneAppProtectionPolicyiOS)
+
 - [IntuneDeviceCategory](IntuneDeviceCategory)
 - [IntuneDeviceCompliancePolicyAndroid](IntuneDeviceCompliancePolicyAndroid)
 - [IntuneDeviceCompliancePolicyAndroidWorkProfile](IntuneDeviceCompliancePolicyAndroidWorkProfile)
 - [IntuneDeviceCompliancePolicyiOS](IntuneDeviceCompliancePolicyiOS)
+- [IntuneDeviceCompliancePolicyMacOS](IntuneDeviceCompliancePolicyMacOS)
+- [IntuneDeviceCompliancePolicyWindows10](IntuneDeviceCompliancePolicyWindows10)
 - [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
 - [IntuneDeviceEnrollmentPlatformRestriction](IntuneDeviceEnrollmentPlatformRestriction)
