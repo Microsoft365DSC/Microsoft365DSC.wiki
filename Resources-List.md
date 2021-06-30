@@ -62,7 +62,6 @@
 
 - [IntuneAppConfigurationPolicy](IntuneAppConfigurationPolicy)
 - [IntuneAppProtectionPolicyiOS](IntuneAppProtectionPolicyiOS)
-
 - [IntuneDeviceCategory](IntuneDeviceCategory)
 - [IntuneDeviceCompliancePolicyAndroid](IntuneDeviceCompliancePolicyAndroid)
 - [IntuneDeviceCompliancePolicyAndroidWorkProfile](IntuneDeviceCompliancePolicyAndroidWorkProfile)
