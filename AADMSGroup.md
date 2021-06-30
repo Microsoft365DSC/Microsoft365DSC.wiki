@@ -5,6 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **DisplayName** | Key | String | DisplayName of the AADMS Group ||
+| **MailNickname** | Key | String | Specifies a mail nickname for the group. ||
 | **Description** | Write | String | Specifies a description for the group. ||
 | **Id** | Write | String | Specifies an ID for the group. ||
 | **GroupTypes** | Write | StringArray[] | Specifies that the group is a dynamic group. To create a dynamic group, specify a value of DynamicMembership. ||
@@ -13,7 +14,6 @@
 | **SecurityEnabled** | Write | Boolean | Specifies whether the group is security enabled. For security groups, this value must be $True. ||
 | **MailEnabled** | Write | Boolean | Specifies whether this group is mail enabled. Currently, you cannot create mail enabled groups in Azure AD. ||
 | **IsAssignableToRole** | Write | Boolean | Specifies whether this group can be assigned a role. Only available when creating a group and can't be modified after group is created. ||
-| **MailNickname** | Write | String | Specifies a mail nickname for the group. If MailEnabled is $False you must still specify a mail nickname. ||
 | **Visibility** | Write | String | This parameter determines the visibility of the group's content and members list. |Public, Private, HiddenMembership|
 | **Ensure** | Write | String | Specify if the Azure AD Group should exist or not. |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||

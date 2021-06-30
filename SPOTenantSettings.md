@@ -22,6 +22,7 @@
 | **ApplyAppEnforcedRestrictionsToAdHocRecipients** | Write | Boolean |  ||
 | **FilePickerExternalImageSearchEnabled** | Write | Boolean |  ||
 | **HideDefaultThemes** | Write | Boolean | Defines if the default themes are visible or hidden ||
+| **MarkNewFilesSensitiveByDefault** | Write | String | Allow or block external sharing until at least one Office DLP policy scans the content of the file. |AllowExternalSharing, BlockExternalSharing|
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
@@ -89,6 +90,7 @@ Configuration Example
             ApplyAppEnforcedRestrictionsToAdHocRecipients = $true
             FilePickerExternalImageSearchEnabled          = $true
             HideDefaultThemes                             = $false
+            MarkNewFilesSensitiveByDefault                = "AllowExternalSharing"
             Ensure                                        = "Present"
         }
     }

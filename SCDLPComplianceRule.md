@@ -22,7 +22,7 @@
 | **Disabled** | Write | Boolean | The Disabled parameter specifies whether the DLP rule is disabled. ||
 | **GenerateAlert** | Write | StringArray[] | The GenerateAlert parameter specifies an action for the DLP rule that notifies the specified users when the conditions of the rule are met. ||
 | **GenerateIncidentReport** | Write | StringArray[] | The GenerateIncidentReport parameter specifies an action for the DLP rule that sends an incident report to the specified users when the conditions of the rule are met. ||
-| **IncidentReportContent** | Write | StringArray[] | The IncidentReportContent parameter specifies the content to include in the report when you use the GenerateIncidentReport parameter. |All, Default, DetectionDetails, Detections, DocumentAuthor, DocumentLastModifier, MatchedItem, OriginalContent, RulesMatched, Service, Severity, Title|
+| **IncidentReportContent** | Write | StringArray[] | The IncidentReportContent parameter specifies the content to include in the report when you use the GenerateIncidentReport parameter. |All, Default, DetectionDetails, Detections, DocumentAuthor, DocumentLastModifier, MatchedItem, OriginalContent, RulesMatched, Service, Severity, Title, RetentionLabel, SensitivityLabel|
 | **NotifyAllowOverride** | Write | StringArray[] | The NotifyAllowOverride parameter specifies the notification override options when the conditions of the rule are met. |FalsePositive, WithoutJustification, WithJustification|
 | **NotifyEmailCustomText** | Write | String | The NotifyEmailCustomText parameter specifies the custom text in the email notification message that's sent to recipients when the conditions of the rule are met. ||
 | **NotifyPolicyTipCustomText** | Write | String | The NotifyPolicyTipCustomText parameter specifies the custom text in the Policy Tip notification message that's shown to recipients when the conditions of the rule are met. The maximum length is 256 characters. HTML tags and tokens (variables) aren't supported. ||
@@ -31,6 +31,20 @@
 | **RuleErrorAction** | Write | String | The RuleErrorAction parameter specifies what to do if an error is encountered during the evaluation of the rule. |Ignore, RetryThenBlock|
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
 | **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **AnyOfRecipientAddressContainsWords** | Write | StringArray[] | The AnyOfRecipientAddressContainsWords parameter specifies a condition for the DLP rule that looks for words or phrases in recipient email addresses. ||
+| **AnyOfRecipientAddressMatchesPatterns** | Write | StringArray[] | The AnyOfRecipientAddressMatchesPatterns parameter specifies a condition for the DLP rule that looks for text patterns in recipient email addresses by using regular expressions.. ||
+| **RemoveRMSTemplate** | Write | Boolean | The RemoveRMSTemplate parameter specifies an action for the DLP rule that removes Office 365 Message Encryption from messages and their attachments. ||
+| **StopPolicyProcessing** | Write | Boolean | The StopPolicyProcessing parameter specifies an action that stops processing more DLP policy rules. ||
+| **DocumentIsUnsupported** | Write | Boolean | The DocumentIsUnsupported parameter specifies a condition for the DLP rule that looks for files that can't be scanned. ||
+| **ExceptIfDocumentIsUnsupported** | Write | Boolean | The ExceptIfDocumentIsUnsupported parameter specifies an exception for the DLP rule that looks for files that can't be scanned. ||
+| **HasSenderOverride** | Write | Boolean | The SenderOverride parameter specifies a condition for the rule that looks for messages where the sender chose to override a DLP policy. ||
+| **ExceptIfHasSenderOverride** | Write | Boolean | The ExceptIfHasSenderOverride parameter specifies an exception for the rule that looks for messages where the sender chose to override a DLP policy. ||
+| **ProcessingLimitExceeded** | Write | Boolean | The ProcessingLimitExceeded parameter specifies a condition for the DLP rule that looks for files where scanning couldn't complete. ||
+| **ExceptIfProcessingLimitExceeded** | Write | Boolean | The ExceptIfProcessingLimitExceeded parameter specifies an exception for the DLP rule that looks for files where scanning couldn't complete. ||
+| **DocumentIsPasswordProtected** | Write | Boolean | The DocumentIsPasswordProtected parameter specifies a condition for the DLP rule that looks for password protected files (because the contents of the file can't be inspected). Password detection only works for Office documents and .zip files. ||
+| **ExceptIfDocumentIsPasswordProtected** | Write | Boolean | The ExceptIfDocumentIsPasswordProtected parameter specifies an exception for the DLP rule that looks for password protected files (because the contents of the file can't be inspected). Password detection only works for Office documents and .zip files.  ||
+| **ContentExtensionMatchesWords** | Write | StringArray[] | The ContentExtensionMatchesWords parameter specifies a condition for the DLP rule that looks for words in file name extensions. You can specify multiple words separated by commas. ||
+| **ExceptIfContentExtensionMatchesWords** | Write | StringArray[] | The ExceptIfContentExtensionMatchesWords parameter specifies an exception for the DLP rule that looks for words in file name extensions. You can specify multiple words separated by commas. ||
 
 # SCDLPComplianceRule
 
@@ -60,11 +74,39 @@ Configuration Example
     {
         SCDLPComplianceRule Rule
         {
-            Name               = "MyRule"
-            Policy             = "MyPolicy"
-            Comment            = "Test Rule"
-            Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            AccessScope                         = "InOrganization";
+            BlockAccess                         = $True;
+            BlockAccessScope                    = "All";
+            ContentContainsSensitiveInformation = @(MSFT_SCDLPSensitiveInformation
+            {
+                name = 'EU Debit Card Number'
+                id = '0e9b3178-9678-47dd-a509-37222ca96b42'
+                maxconfidence = '100'
+                minconfidence = '75'
+                classifiertype = 'Content'
+                mincount = '1'
+                maxcount = '9'
+            }
+            );
+            Disabled                            = $False;
+            DocumentIsPasswordProtected         = $False;
+            DocumentIsUnsupported               = $False;
+            Ensure                              = "Present";
+            ExceptIfDocumentIsPasswordProtected = $False;
+            ExceptIfDocumentIsUnsupported       = $False;
+            ExceptIfHasSenderOverride           = $False;
+            ExceptIfProcessingLimitExceeded     = $False;
+            GenerateIncidentReport              = @("SiteAdmin");
+            GlobalAdminAccount                  = $Credsglobaladmin;
+            HasSenderOverride                   = $False;
+            IncidentReportContent               = @("DocumentLastModifier","Detections","Severity","DetectionDetails","OriginalContent");
+            Name                                = "Low volume EU Sensitive content found";
+            NotifyUser                          = @("LastModifier");
+            Policy                              = "General Data Protection Regulation (GDPR)";
+            ProcessingLimitExceeded             = $False;
+            RemoveRMSTemplate                   = $False;
+            ReportSeverityLevel                 = "Low";
+            StopPolicyProcessing                = $False;
         }
     }
 }

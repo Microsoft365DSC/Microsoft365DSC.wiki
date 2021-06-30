@@ -89,10 +89,11 @@
 | **ExceptIfRecipientAddressMatchesPatterns** | Write | StringArray[] | The ExceptIfRecipientAddressMatchesPatterns parameter specifies an exception that looks for text patterns in recipient email addresses by using regular expressions. ||
 | **ExceptIfRecipientDomainIs** | Write | StringArray[] | The ExceptIfRecipientDomainIs parameter specifies an exception that looks for recipients with email address in the specified domains. ||
 | **ExceptIfRecipientInSenderList** | Write | StringArray[] | This parameter is reserved for internal Microsoft use. ||
+| **ExceptIfSCLOver** | Write | String | The ExceptIfSCLOver parameter specifies an exception that looks for the SCL value of messages ||
 | **ExceptIfSenderADAttributeContainsWords** | Write | StringArray[] | The ExceptIfSenderADAttributeContainsWords parameter specifies an exception that looks for words in Active Directory attributes of message senders. ||
 | **ExceptIfSenderADAttributeMatchesPatterns** | Write | StringArray[] | The ExceptIfSenderADAttributeMatchesPatterns parameter specifies an exception that looks for text patterns in Active Directory attributes of message senders by using regular expressions. ||
 | **ExceptIfSenderDomainIs** | Write | StringArray[] | The ExceptIfSenderDomainIs parameter specifies an exception that looks for senders with email address in the specified domains. ||
-| **ExceptIfSenderInRecipientList** | Write | String | This parameter is reserved for internal Microsoft use. ||
+| **ExceptIfSenderInRecipientList** | Write | StringArray[] | This parameter is reserved for internal Microsoft use. ||
 | **ExceptIfSenderIpRanges** | Write | StringArray[] | The ExceptIfSenderIpRanges parameter specifies an exception that looks for senders whose IP addresses matches the specified value, or fall within the specified ranges. ||
 | **ExceptIfSenderManagementRelationship** | Write | String | The ExceptIfSenderManagementRelationship parameter specifies an exception that looks for the relationship between the sender and recipients in messages. |Manager, DirectReport|
 | **ExceptIfSentTo** | Write | StringArray[] | The ExceptIfSentTo parameter specifies an exception that looks for recipients in messages. You can use any value that uniquely identifies the recipient. ||
@@ -148,6 +149,7 @@
 | **RouteMessageOutboundRequireTls** | Write | Boolean | The RouteMessageOutboundRequireTls parameter specifies an action that uses Transport Layer Security (TLS) encryption to deliver messages outside your organization. ||
 | **RuleErrorAction** | Write | String | The RuleErrorAction parameter specifies what to do if rule processing can't be completed on messages. |Ignore, Defer|
 | **RuleSubType** | Write | String | The RuleSubType parameter specifies the rule type. |Dlp, None|
+| **SCLOver** | Write | String | The SCLOver parameter specifies a condition that looks for the SCL value of messages ||
 | **SenderADAttributeContainsWords** | Write | StringArray[] | The SenderADAttributeContainsWords parameter specifies a condition that looks for words in Active Directory attributes of message senders. ||
 | **SenderADAttributeMatchesPatterns** | Write | StringArray[] | The SenderADAttributeMatchesPatterns parameter specifies a condition that looks for text patterns in Active Directory attributes of message senders by using regular expressions. ||
 | **SenderAddressLocation** | Write | String | The SenderAddressLocation parameter specifies where to look for sender addresses in conditions and exceptions that examine sender email addresses. |Header, Envelope, HeaderOrEnvelope|
