@@ -34,6 +34,7 @@
 - [EXOHostedOutboundSpamFilterPolicy](EXOHostedOutboundSpamFilterPolicy)
 - [EXOInboundConnector](EXOInboundConnector)
 - [EXOIntraOrganizationConnector](EXOIntraOrganizationConnector)
+- [EXOJournalRule](EXOJournalRule)
 - [EXOMobileDeviceMailboxPolicy](EXOMobileDeviceMailboxPolicy)
 - [EXOMailboxSettings](EXOMailboxSettings)
 - [EXOMailTips](EXOMailTips)
