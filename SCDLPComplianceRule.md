@@ -11,13 +11,20 @@
 | **classifiertype** | Write | String | Type of Classifier value for the Sensitive Information ||
 | **mincount** | Write | String | Minimum Count value for the Sensitive Information ||
 | **maxcount** | Write | String | Maximum Count value for the Sensitive Information ||
+| **SensitiveInformation** | Required | InstanceArray[] | Sensitive Information Content Types ||
+| **Name** | Required | String | Name of the group ||
+| **Operator** | Required | String | Operator |And, Or|
+| **SensitiveInformation** | Write | InstanceArray[] | Sensitive Information Content Types ||
+| **Groups** | Write | InstanceArray[] | Groups of sensitive information types. ||
+| **Operator** | Write | String | Operator |And, Or|
 | **Name** | Key | String | Name of the Rule. ||
 | **Policy** | Required | String | Name of the associated DLP Compliance Policy. ||
 | **AccessScope** | Write | StringArray[] | The AccessScope parameter specifies a condition for the DLP rule that's based on the access scope of the content. The rule is applied to content that matches the specified access scope. |InOrganization, NotInOrganization, None|
 | **BlockAccess** | Write | Boolean | The BlockAccess parameter specifies an action for the DLP rule that blocks access to the source item when the conditions of the rule are met. $true: Blocks further access to the source item that matched the rule. The owner, author, and site owner can still access the item. $false: Allows access to the source item that matched the rule. This is the default value. ||
 | **BlockAccessScope** | Write | String | The BlockAccessScope parameter specifies the scope of the block access action. |All, PerUser|
 | **Comment** | Write | String | The Comment parameter specifies an optional comment. If you specify a value that contains spaces, enclose the value in quotation marks. ||
-| **ContentContainsSensitiveInformation** | Write | InstanceArray[] | The ContentContainsSensitiveInformation parameter specifies a condition for the rule that's based on a sensitive information type match in content. The rule is applied to content that contains the specified sensitive information type. ||
+| **ContentContainsSensitiveInformation** | Write | Instance | The ContentContainsSensitiveInformation parameter specifies a condition for the rule that's based on a sensitive information type match in content. The rule is applied to content that contains the specified sensitive information type. ||
+| **ExceptIfContentContainsSensitiveInformation** | Write | Instance | The ExceptIfContentContainsSensitiveInformation parameter specifies an exception for the rule that's based on a sensitive information type match in content. The rule isn't applied to content that contains the specified sensitive information type. ||
 | **ContentPropertyContainsWords** | Write | StringArray[] | The ContentPropertyContainsWords parameter specifies a condition for the DLP rule that's based on a property match in content. The rule is applied to content that contains the specified property. ||
 | **Disabled** | Write | Boolean | The Disabled parameter specifies whether the DLP rule is disabled. ||
 | **GenerateAlert** | Write | StringArray[] | The GenerateAlert parameter specifies an action for the DLP rule that notifies the specified users when the conditions of the rule are met. ||

@@ -20,6 +20,9 @@
 | **ServicePrincipalType** | Write | String | The type of the service principal. ||
 | **Tags** | Write | StringArray[] | Tags linked to this service principal.Note that if you intend for this service principal to show up in the All Applications list in the admin portal, you need to set this value to {WindowsAzureActiveDirectoryIntegratedApp} ||
 | **Ensure** | Write | String | Specify if the Azure AD App should exist or not. |Present, Absent|
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure AD Admin ||
 
 # AADServicePrincipal
