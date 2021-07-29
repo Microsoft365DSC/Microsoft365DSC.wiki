@@ -20,22 +20,6 @@ Import-Module Microsoft365DSC -Force
 
 Note: It is important that the machine that executes the configuration has internet connectivity back to the Microsoft 365 tenant you are trying to configure or extract the configuration from.
 
-## Using the Dev Branch from GitHub
-
-Official releases of the Microsoft365DSC module are published to the PowerShell Gallery every 6 weeks. However, bug fixes and improvements are commited to the official code base on a daily basis on our GitHub repository. It is our recommendation that you try using the latest code base as much as possible. To make it easier for you to acquire the latest version of the modules from GitHub, we've included the following cmdlet as part of the tool:
-
-```PowerShell
-Install-M365DSCDevBranch
-```
-
-By running the above cmdlet, you will automatically download the bits from the GitHub Dev branch, and all the associated dependencies. If you are trying to configure a brand new machine that never had Microsoft365DSC installed on it before, and wish to use the Dev branch, simply run the following two lines of PowerShell in order:
-
-```PowerShell
-Install-Module Microsoft365DSC -Force
-Install-M365DSCDevBranch
-```
-
-Note: You may be getting errors when running the **Install-M365DSCDevBranch** cmdlet right after installing the module. In this case, simply run the Install-Module command first, close the PowerShell session, re-open a new one as an administrator and then run the Install-M365DSCDevBranch command.
 
 # Write your First Microsoft365DSC Configuration
 
