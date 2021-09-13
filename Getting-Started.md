@@ -20,22 +20,6 @@ Import-Module Microsoft365DSC -Force
 
 Note: It is important that the machine that executes the configuration has internet connectivity back to the Microsoft 365 tenant you are trying to configure or extract the configuration from.
 
-## Using the Dev Branch from GitHub
-
-Official releases of the Microsoft365DSC module are published to the PowerShell Gallery every 6 weeks. However, bug fixes and improvements are commited to the official code base on a daily basis on our GitHub repository. It is our recommendation that you try using the latest code base as much as possible. To make it easier for you to acquire the latest version of the modules from GitHub, we've included the following cmdlet as part of the tool:
-
-```PowerShell
-Install-M365DSCDevBranch
-```
-
-By running the above cmdlet, you will automatically download the bits from the GitHub Dev branch, and all the associated dependencies. If you are trying to configure a brand new machine that never had Microsoft365DSC installed on it before, and wish to use the Dev branch, simply run the following two lines of PowerShell in order:
-
-```PowerShell
-Install-Module Microsoft365DSC -Force
-Install-M365DSCDevBranch
-```
-
-Note: You may be getting errors when running the **Install-M365DSCDevBranch** cmdlet right after installing the module. In this case, simply run the Install-Module command first, close the PowerShell session, re-open a new one as an administrator and then run the Install-M365DSCDevBranch command.
 
 # Write your First Microsoft365DSC Configuration
 
@@ -77,3 +61,17 @@ The above DSC Resource Block could be inserted inside the **Node** section of th
 You will also notice from the example above that we are defining a **GlobalAdminAccount** property, passing it the obtained credentials for our tenant's admin account. This property is required for every DSC Resource Block and specifies what account to impersonate when configuring or analyzing the Microsoft 365 tenant. The other property in the resource block is **Ensure**. Most resources that can be used to create instances of a component have that property available. It can either be set to **Present** or **Absent**. If the above example had the property set to Absent, it would mean that a site collection should never exist at the specified URL. If there was such an existing site, Microsoft365DSC would remove it. Omitting to specify this property on resources that support it will default to a value of **Present**.
 
 For a full list of all DSC resources supported by Microsoft365DSC, their associated properties and examples on how to use them, please refer to our [List of Resources](Resources-List on the wiki of our GitHub repository.
+
+# National Clouds
+
+Microsoft365DSC is supported in the GCC, GCC High, Germany and Public Clouds. There are however some restrictions on how you can authenticate using Microsoft365DSC in each of them. This section describes additional steps that need to be taken in order to connect to each specific environment.
+
+## GCC High/US Government High
+
+### OneDrive for Business & SharePoint Online
+
+Under the cover, Microsoft365DSC leverages the PowerShell PnP Module. You cannot connect using user credentials to this workload in the GCC High cloud using PnP. Instead you will need to register an Azure Active Directory Application following [these steps](https://pnp.github.io/powershell/articles/authentication.html#authentication-to-gcc-or-national-cloud-environments) and use a Service Principal with a Certificate Thumbprint (pass in the ApplicationId, TenantId and CertificateThumbprint parameters) in order to authenticate properly.
+
+## Intune
+
+If you are trying to authenticate to the Intune workload with User Credentials in GCC High, you will first need to trust the Intune PowerShell Azure Active Directory application in your environment. To do so, simply launch a new PowerShell console and execute `Connect-MSGraph` without any parameters. This will launch a prompt asking you to login to your environment and to grant admin access to the Intune PowerShell application. Once you've granted access to the application on behalf of your organization, you will be able to connect to the GCCHigh environment like you would in the public cloud for the Intune workload.
