@@ -70,6 +70,7 @@
 - [IntuneDeviceCompliancePolicyMacOS](IntuneDeviceCompliancePolicyMacOS)
 - [IntuneDeviceCompliancePolicyWindows10](IntuneDeviceCompliancePolicyWindows10)
 - [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
+- [IntuneDeviceConfigurationPolicyWindows](IntuneDeviceConfigurationPolicyWindows)
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
 - [IntuneDeviceEnrollmentPlatformRestriction](IntuneDeviceEnrollmentPlatformRestriction)
 
@@ -93,6 +94,7 @@
 ![PowerApps](media/PowerApps.png)
 
 - [PPPowerAppsEnvironment](PPPowerAppsEnvironment)
+- [PPTenantSettings](PPTenantSettings)
 
 
 ![Security & Compliance](media/SecurityAndCompliance.png)
