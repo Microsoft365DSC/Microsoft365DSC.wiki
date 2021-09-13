@@ -31,7 +31,10 @@
 | **Assignments** | Write | StringArray[] | List of IDs of the groups assigned to this iOS Protection Policy. ||
 | **ExcludedGroups** | Write | StringArray[] | List of IDs of the groups that are excluded from this iOS Protection Policy. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Intune Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
 
 
 # IntuneDeviceConfigurationPolicyiOS

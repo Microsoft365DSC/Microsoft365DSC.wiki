@@ -7,7 +7,10 @@
 | **DisplayName** | Key | String | Display name of the device category. ||
 | **Description** | Write | String | Description of the device category. ||
 | **Ensure** | Write | String | Present ensures the category exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Intune Admin ||
+| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
 
 
 # IntuneDeviceCategory

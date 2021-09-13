@@ -23,9 +23,12 @@
 | **FilePickerExternalImageSearchEnabled** | Write | Boolean |  ||
 | **HideDefaultThemes** | Write | Boolean | Defines if the default themes are visible or hidden ||
 | **MarkNewFilesSensitiveByDefault** | Write | String | Allow or block external sharing until at least one Office DLP policy scans the content of the file. |AllowExternalSharing, BlockExternalSharing|
+| **ConditionalAccessPolicy** | Write | String | Allow or Block Conditional Access Policy on the SharePoint Tenant |AllowFullAccess, AllowLimitedAccess, BlockAccess|
+| **DisabledWebPartIds** | Write | String | Provide GUID for the Web Parts that are to be disabled on the Sharepoint Site ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
 | **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
 | **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||

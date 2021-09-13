@@ -11,6 +11,7 @@
 | **Ensure** | Write | String | Present ensures the site script exists, absent ensures it is removed |Present, Absent|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
 | **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
 | **CertificatePath** | Write | String | Path to certificate used in service principal usually a PFX file. ||

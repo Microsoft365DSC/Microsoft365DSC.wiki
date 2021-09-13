@@ -11,7 +11,11 @@
 | **classifiertype** | Write | String | Type of Classifier value for the Sensitive Information ||
 | **mincount** | Write | String | Minimum Count value for the Sensitive Information ||
 | **maxcount** | Write | String | Maximum Count value for the Sensitive Information ||
-| **SensitiveInformation** | Required | InstanceArray[] | Sensitive Information Content Types ||
+| **name** | Required | String | Name of the Sensitive Label ||
+| **id** | Write | String | Id of the Sensitive Information label ||
+| **type** | Write | String | Type of the Sensitive Information label ||
+| **SensitiveInformation** | Write | InstanceArray[] | Sensitive Information Content Types ||
+| **Labels** | Write | InstanceArray[] | Sensitive Information Labels ||
 | **Name** | Required | String | Name of the group ||
 | **Operator** | Required | String | Operator |And, Or|
 | **SensitiveInformation** | Write | InstanceArray[] | Sensitive Information Content Types ||
