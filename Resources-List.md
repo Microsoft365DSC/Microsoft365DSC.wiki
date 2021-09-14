@@ -32,6 +32,7 @@
 - [EXOHostedContentFilterPolicy](EXOHostedContentFilterPolicy)
 - [EXOHostedContentFilterRule](EXOHostedContentFilterRule)
 - [EXOHostedOutboundSpamFilterPolicy](EXOHostedOutboundSpamFilterPolicy)
+- [EXOHostedOutboundSpamFilterRule](EXOHostedOutboundSpamFilterRule)
 - [EXOInboundConnector](EXOInboundConnector)
 - [EXOIntraOrganizationConnector](EXOIntraOrganizationConnector)
 - [EXOJournalRule](EXOJournalRule)
