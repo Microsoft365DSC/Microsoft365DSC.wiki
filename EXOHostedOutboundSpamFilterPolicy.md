@@ -10,6 +10,11 @@
 | **BccSuspiciousOutboundMail** | Write | Boolean | The BccSuspiciousOutboundMail parameter enables or disables adding recipients to the Bcc field of outgoing spam messages. Valid input for this parameter is $true or $false. The default value is $false. You specify the additional recipients using the BccSuspiciousOutboundAdditionalRecipients parameter. ||
 | **NotifyOutboundSpam** | Write | Boolean | The NotifyOutboundSpam parameter enables or disables sending notification messages to administrators when an outgoing message is determined to be spam. Valid input for this parameter is $true or $false. The default value is $false. You specify the administrators to notify by using the NotifyOutboundSpamRecipients parameter. ||
 | **NotifyOutboundSpamRecipients** | Write | StringArray[] | The NotifyOutboundSpamRecipients parameter specifies the administrators to notify when an outgoing message is determined to be spam. Valid input for this parameter is an email address. Separate multiple email addresses with commas. ||
+| **RecipientLimitInternalPerHour** | Write | String | The RecipientLimitInternalPerHour parameter specifies the maximum number of internal recipients that a user can send to within an hour. A valid value is 0 to 10000. The default value is 0, which means the service defaults are used. ||
+| **RecipientLimitPerDay** | Write | String | The RecipientLimitPerDay parameter specifies the maximum number of recipients that a user can send to within a day. A valid value is 0 to 10000. The default value is 0, which means the service defaults are used. ||
+| **RecipientLimitExternalPerHour** | Write | String | The RecipientLimitExternalPerHour parameter specifies the maximum number of external recipients that a user can send to within an hour. A valid value is 0 to 10000. The default value is 0, which means the service defaults are used. ||
+| **ActionWhenThresholdReached** | Write | String | The ActionWhenThresholdReached parameter specifies the action to take when any of the limits specified in the policy are reached. Valid values are: Alert, BlockUser, BlockUserForToday. BlockUserForToday is the default value. ||
+| **AutoForwardingMode** | Write | String | The AutoForwardingMode specifies how the policy controls automatic email forwarding to outbound recipients. Valid values are: Automatic, On, Off. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not.  This value must be 'Present' as the Default policy cannot be deleted. |Present|
 | **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
@@ -90,6 +95,46 @@ NotifyOutboundSpamRecipients
   spam. Valid input for this parameter is an email address.
   Separate multiple email addresses with commas.
 
+RecipientLimitInternalPerHour
+
+- Required: No
+- Description: The RecipientLimitInternalPerHour parameter specifies the
+  maximum number of internal recipients that a user can send to within
+  an hour. A valid value is 0 to 10000. The default value is 0, which
+  means the service defaults are used.
+
+RecipientLimitPerDay
+
+- Required: No
+- Description: The RecipientLimitPerDay parameter specifies the maximum
+  number of recipients that a user can send to within a day. A valid
+  value is 0 to 10000. The default value is 0, which means the service
+  defaults are used.
+
+RecipientLimitExternalPerHour
+
+- Required: No
+- Description: The RecipientLimitExternalPerHour parameter specifies the
+  maximum number of external recipients that a user can send to within
+  an hour. A valid value is 0 to 10000. The default value is 0, which
+  means the service defaults are used.
+
+ActionWhenThresholdReached
+
+- Required: No
+- Description: The ActionWhenThresholdReached parameter specifies the
+  action to take when any of the limits specified in the policy are
+  reached. Valid values are: Alert, BlockUser, BlockUserForToday.
+  BlockUserForToday is the default value.
+
+AutoForwardingMode
+
+- Required: No
+- Description: The AutoForwardingMode specifies how the policy controls
+  automatic email forwarding to outbound recipients. Valid values are:
+  Automatic, On, Off.
+
+
 ## Example
 
 ```PowerShell
@@ -103,6 +148,11 @@ EXOHostedOutboundSpamFilterPolicy HostedOutboundSpamFilterPolicyExample {
   BccSuspiciousOutboundAdditionalRecipients = @('admin@contoso.com')
   NotifyOutboundSpam                        = $true
   NotifyOutboundSpamRecipients              = @('supervisor@contoso.com')
+  RecipientLimitInternalPerHour             = '0'
+  RecipientLimitPerDay                      = '0'
+  RecipientLimitExternalPerHour             = '0'
+  ActionWhenThresholdReached                = 'BlockUserForToday'
+  AutoForwardingMode                        = 'Automatic'
 }
 ```
 
