@@ -7,7 +7,7 @@
 | **CDNType** | Key | String | Type of Content Delivery Network. Can be 'Private' or 'Public'. |Private, Public|
 | **ExcludeRestrictedSiteClassifications** | Write | StringArray[] | List of site classifications to exclude. ||
 | **IncludeFileExtensions** | Write | StringArray[] | List of file extensions to include in the Policy. ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
+| **Credential** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -59,14 +59,14 @@ Configuration Example
         SPOTenantCDNPolicy PublicCDNPolicy
         {
             IncludeFileExtensions                = @('.jpg', '.png');
-            GlobalAdminAccount                   = $credsGlobalAdmin
+            Credential                           = $credsGlobalAdmin
             CDNType                              = "Public";
             ExcludeRestrictedSiteClassifications = @();
         }
         SPOTenantCDNPolicy PrivateCDNPolicy
         {
             IncludeFileExtensions                = @('.gif');
-            GlobalAdminAccount                   = $credsGlobalAdmin
+            Credential                           = $credsGlobalAdmin
             CDNType                              = "Private";
             ExcludeRestrictedSiteClassifications = @();
         }

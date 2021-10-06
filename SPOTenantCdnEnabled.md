@@ -7,7 +7,7 @@
 | **CdnType** | Key | String | Specifies the CDN type. The valid values are public or private. |Public, Private|
 | **Enable** | Write | Boolean | Specify to enable or disable tenant CDN. ||
 | **Ensure** | Write | String | Get-PNPTenantCdnEnabled always returns a value, only support value is Present |Present|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Admin ||
+| **Credential** | Write | PSCredential | Credentials of the SharePoint Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -60,7 +60,7 @@ Configuration Example
         {
             Enable             = $True
             CdnType            = "Public"
-            GlobalAdminAccount = $credsGlobalAdmin;
+            Credential         = $credsGlobalAdmin;
             Ensure             = "Present"
         }
 

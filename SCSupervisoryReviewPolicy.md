@@ -8,7 +8,7 @@
 | **Comment** | Write | String | The Comment parameter specifies an optional comment. If you specify a value that contains spaces, enclose the value in quotation marks. ||
 | **Reviewers** | Required | StringArray[] | The Reviewers parameter specifies the SMTP addresses of the reviewers for the supervisory review policy. You can specify multiple email addresses separated by commas. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCSupervisoryReviewPolicy
 
@@ -41,7 +41,7 @@ Configuration Example
             Comment            = "Test Policy"
             Reviewers          = @("admin@contoso.com")
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

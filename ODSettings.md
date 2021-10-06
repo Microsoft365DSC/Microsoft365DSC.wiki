@@ -18,7 +18,7 @@
 | **ExcludedFileExtensions** | Write | StringArray[] | Exclude files from being synced to OneDrive ||
 | **GrooveBlockOption** | Write | String | Groove block options |OptOut, HardOptIn, SoftOptIn|
 | **Ensure** | Write | String | Present ensures the user exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
 | **CertificatePassword** | Write | PSCredential | Username can be made up to anything but password will be used for certificatePassword ||
@@ -67,7 +67,7 @@ Configuration Example
         ODSettings OneDriveSettings
         {
             IsSingleInstance                          = "Yes"
-            GlobalAdminAccount                        = $credsGlobalAdmin
+            Credential                                = $credsGlobalAdmin
             OneDriveStorageQuota                      = "1024"
             ExcludedFileExtensions                    = @("pst")
             DomainGuids                               = "786548dd-877b-4760-a749-6b1efbc1190a"

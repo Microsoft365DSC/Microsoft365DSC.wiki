@@ -8,7 +8,7 @@
 | **CitationUrl** | Write | String | URL of the citation. ||
 | **CitationJurisdiction** | Write | String | Jurisdiction of the citation. ||
 | **Ensure** | Write | String | Specify if this citation should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCFilePlanPropertyCitation
 
@@ -42,7 +42,7 @@ Configuration Example
             CitationURL          = "https://contoso.com"
             CitationJurisdiction = "Federal"
             Ensure               = "Present";
-            GlobalAdminAccount   = $credsGlobalAdmin;
+            Credential           = $credsGlobalAdmin;
         }
     }
 }

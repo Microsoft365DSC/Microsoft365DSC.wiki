@@ -16,7 +16,7 @@
 | **SentTo** | Write | StringArray[] | The SentTo parameter specifies a condition that looks for recipients in messages. You can use any value that uniquely identifies the recipient. ||
 | **SentToMemberOf** | Write | StringArray[] | The SentToMemberOf parameter looks for messages sent to members of groups. You can use any value that uniquely identifies the group. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -44,10 +44,10 @@ Ensure
 - Description: `Present` is the only value accepted.
     Configurations using `Ensure = 'Absent'` will throw an Error!
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
-- Description: Credentials of an Office365 Global Admin
+- Description: Credentials of the account to authenticate with
 
 Identity
 
@@ -60,7 +60,7 @@ Identity
         EXOHostedContentFilterRule TestHostedContentFilterRule {
             Ensure = 'Present'
             Identity = 'TestRule'
-            GlobalAdminAccount = $GlobalAdminAccount
+            Credential = $Credential
             HostedContentFilterPolicy = 'TestPolicy'
             Enabled = $true
             Priority = 0

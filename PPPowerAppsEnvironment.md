@@ -8,7 +8,7 @@
 | **Location** | Required | String | Location of the PowerApps environment. |canada, unitedstates, europe, asia, australia, india, japan, unitedkingdom, unitedstatesfirstrelease, southamerica, france, usgov|
 | **EnvironmentSKU** | Required | String | Environment type. |Production, Standard, Trial, Sandbox|
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Power Platform Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -41,7 +41,7 @@ Configuration Example
             DisplayName        = "My Demo Environment"
             Ensure             = "Present"
             EnvironmentSKU     = "Production"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
             Location           = "canada"
         }
     }

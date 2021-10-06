@@ -171,7 +171,7 @@
 | **SubjectOrBodyMatchesPatterns** | Write | StringArray[] | The SubjectOrBodyMatchesPatterns parameter specifies a condition that looks for text patterns in the Subject field or body of messages. ||
 | **WithImportance** | Write | String | The WithImportance parameter specifies a condition that looks for messages with the specified importance level. |Low, Normal, High|
 | **Ensure** | Write | String | Specify if the Transport Rule should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||

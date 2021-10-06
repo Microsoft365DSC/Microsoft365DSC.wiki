@@ -7,10 +7,11 @@
 | **DisplayName** | Key | String | Display name of the device category. ||
 | **Description** | Write | String | Description of the device category. ||
 | **Ensure** | Write | String | Present ensures the category exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # IntuneDeviceCategory
@@ -40,7 +41,7 @@ Configuration Example
             DisplayName          = "Contoso"
             Description          = "Contoso Category"
             Ensure               = "Present"
-            GlobalAdminAccount   = $credsGlobalAdmin;
+            Credential           = $credsGlobalAdmin;
         }
     }
 }

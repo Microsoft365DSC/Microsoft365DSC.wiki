@@ -8,7 +8,7 @@
 | **PrimarySMTPAddress** | Write | String | The primary email address of the Shared Mailbox ||
 | **Aliases** | Write | StringArray[] | Aliases for the Shared Mailbox ||
 | **Ensure** | Write | String | Present ensures the group exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -44,7 +44,7 @@ Configuration Example
             PrimarySMTPAddress = "Test@O365DSC1.onmicrosoft.com"
             Aliases            = @("Joufflu@o365dsc1.onmicrosoft.com", "Gilles@O365dsc1.onmicrosoft.com")
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

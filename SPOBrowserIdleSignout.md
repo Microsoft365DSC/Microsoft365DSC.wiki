@@ -8,7 +8,7 @@
 | **Enabled** | Write | Boolean | Enables the browser idle sign-out policy ||
 | **SignOutAfter** | Write | String | Specifies a time interval of inactivity before the user gets signed out ||
 | **WarnAfter** | Write | String | Specifies a time interval of inactivity before the user gets a warning about being signed out ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Admin ||
+| **Credential** | Write | PSCredential | Credentials of the SharePoint Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -57,7 +57,7 @@ Configuration Example
         SPOBrowserIdleSignout MyTenant
         {
             Enabled            = $True;
-            GlobalAdminAccount = $Credsglobaladmin;
+            Credential         = $Credsglobaladmin;
             IsSingleInstance   = "Yes";
             SignOutAfter       = "04:00:00";
             WarnAfter          = "03:30:00";

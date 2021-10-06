@@ -14,7 +14,7 @@
 | **RetryOnError** | Write | Boolean | The RetryOnError switch specifies whether to retry the action on any items that failed without re-running the entire action all over again. ||
 | **ActionScope** | Write | String | The ActionScope parameter specifies the items to include when the action is Export. |IndexedItemsOnly, UnindexedItemsOnly, BothIndexedAndUnindexedItems|
 | **Ensure** | Write | String | Specify if this action should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCComplianceSearchAction
 
@@ -44,7 +44,7 @@ Configuration Example
         SCComplianceSearchAction DemoPurge
         {
             Action             = "Purge";
-            GlobalAdminAccount = $credsGlobalAdmin;
+            Credential         = $credsGlobalAdmin;
             PurgeType          = "SoftDelete";
             IncludeCredential  = $True;
             Ensure             = "Present";
@@ -56,7 +56,7 @@ Configuration Example
             IncludeSharePointDocumentVersions   = $False;
             Action                              = "Export";
             SearchName                          = "Demo Search";
-            GlobalAdminAccount                  = $credsGlobalAdmin;
+            Credential                          = $credsGlobalAdmin;
             FileTypeExclusionsForUnindexedItems = $null;
             IncludeCredential                   = $False;
             RetryOnError                        = $False;
@@ -69,7 +69,7 @@ Configuration Example
             IncludeSharePointDocumentVersions   = $False;
             Action                              = "Retention";
             SearchName                          = "Demo Search";
-            GlobalAdminAccount                  = $credsGlobalAdmin;
+            Credential                          = $credsGlobalAdmin;
             FileTypeExclusionsForUnindexedItems = $null;
             IncludeCredential                   = $False;
             RetryOnError                        = $False;

@@ -9,7 +9,7 @@
 | **DomainType** | Write | String | The type of AcceptedDomain.  Currently the EXOAcceptedDomain DSC Resource accepts a value of 'Authoritative' and 'InternalRelay'. |Authoritative, InternalRelay|
 | **MatchSubDomains** | Write | Boolean | The MatchSubDomains parameter must be false on Authoritative domains. The default value is false. ||
 | **OutboundOnly** | Write | Boolean | The OutboundOnly must be false on Authoritative domains. The default value is false. ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -35,10 +35,10 @@ DomainType
 - Required: No (Defaults to 'Authoritative')
 - Description: The DomainType parameter specifies the accepted domain type.
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
-- Description: Credentials of an Office365 Global Admin
+- Description: Credentials of a Microsoft 365 Admin
 
 Identity
 
@@ -70,7 +70,7 @@ OutboundOnly
 EXOAcceptedDomain ExampleEmailDomain {
     Ensure              = 'Present'
     Identity            = 'example.contoso.com'
-    GlobalAdminAccount  = $GlobalAdminAccount
+    Credential          = $Credential
 }
 ```
 

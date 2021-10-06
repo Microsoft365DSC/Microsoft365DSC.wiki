@@ -39,10 +39,11 @@
 | **DeviceCompliancePolicyScript** | Write | String | DeviceCompliancePolicyScript of the Windows 10 device compliance policy. ||
 | **ValidOperatingSystemBuildRanges** | Write | StringArray[] | ValidOperatingSystemBuildRanges of the Windows 10 device compliance policy. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # IntuneDeviceCompliancePolicyWindows10
@@ -289,7 +290,7 @@ Surface Hubs that run Windows 10 Team OS do not support the Microsoft Defender f
             deviceCompliancePolicyScript                = $null;
             ValidOperatingSystemBuildRanges             = [];
             Ensure                                      = 'Present';
-            GlobalAdminAccount                          = $GlobalAdminAccount;
+            Credential                          = $Credential;
         }
 
 ```
@@ -348,9 +349,9 @@ Configuration Example
             ConfigurationManagerComplianceRequired      = $False;
             TPMRequired                                 = $False;
             deviceCompliancePolicyScript                = $null;
-            ValidOperatingSystemBuildRanges             = [];
+            ValidOperatingSystemBuildRanges             = @();
             Ensure                                      = 'Present';
-            GlobalAdminAccount                          = $GlobalAdminAccount;
+            Credential                                  = $Credential;
         }
     }
 }
@@ -376,7 +377,7 @@ Configuration Example
         {
             DisplayName          = 'Demo Windows 10 Device Compliance Policy';
             Ensure               = 'Absent';
-            GlobalAdminAccount   = $credsGlobalAdmin;
+            Credential           = $credsGlobalAdmin;
         }
     }
 }

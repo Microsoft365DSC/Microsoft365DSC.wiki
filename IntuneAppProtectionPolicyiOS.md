@@ -31,10 +31,11 @@
 | **Assignments** | Write | StringArray[] | List of IDs of the groups assigned to this iOS Protection Policy. ||
 | **ExcludedGroups** | Write | StringArray[] | List of IDs of the groups that are excluded from this iOS Protection Policy. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # IntuneDeviceConfigurationPolicyiOS
@@ -88,7 +89,7 @@ Configuration Example
             SaveAsBlocked                           = $True;
             SimplePinBlocked                        = $False;
             Ensure                                  = 'Present'
-            GlobalAdminAccount                      = $credsGlobalAdmin;
+            Credential                              = $credsGlobalAdmin;
         }
     }
 }

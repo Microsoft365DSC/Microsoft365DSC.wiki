@@ -7,7 +7,7 @@
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
 | **Url** | Write | String | The URL of the home site collection ||
 | **Ensure** | Write | String | Present ensures the site collection is registered as home site, absent ensures it is unregistered |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -64,7 +64,7 @@ Configuration Example
             IsSingleInstance     = "Yes"
             Url                  = "https://office365dsc.sharepoint.com/sites/Marketing"
             Ensure               = "Present"
-            GlobalAdminAccount   = $credsGlobalAdmin
+            Credential           = $credsGlobalAdmin
         }
     }
 }

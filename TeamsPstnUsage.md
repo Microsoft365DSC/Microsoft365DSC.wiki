@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Usage** | Key | String | An online PSTN usage (such as Local or Long Distance) that can be used in conjunction with voice routes and voice routing policies. ||
 | **Ensure** | Write | String | Present ensures the policyexists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin ||
 
 
 # TeamsPstnUsage
@@ -35,7 +35,7 @@ Configuration Example
         {
             Usage              = 'Long Distance'
             Ensure             = 'Present'
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

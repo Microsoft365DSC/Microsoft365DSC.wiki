@@ -8,7 +8,7 @@
 | **Key** | Key | String | Key that should be configured. ||
 | **Value** | Key | String | Value of the assigned key. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -60,7 +60,7 @@ Configuration Example
             Key                = "MyKey"
             Value              = "MyValue"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

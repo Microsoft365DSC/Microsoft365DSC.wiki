@@ -11,7 +11,7 @@
 | **SdnLicenseId** | Write | String | Specifies the Software Defined Network (SDN) license identifier. This is required and provided by some SDN providers. This parameter is only required if AllowSdnProviderForBroadcastMeeting is set to $true. ||
 | **SdnApiTemplateUrl** | Write | String | Specifies the Software Defined Network (SDN) provider's HTTP API endpoint. This information is provided to you by the SDN provider. This parameter is only required if AllowSdnProviderForBroadcastMeeting is set to $true. ||
 | **SdnApiToken** | Write | String | Specifies the Software Defined Network (SDN) provider's authentication token which is required to use their SDN license. This is required by some SDN providers who will give you the required token. This parameter is only required if AllowSdnProviderForBroadcastMeeting is set to $true. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Admin ||
 
 ## Description
 

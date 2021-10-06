@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The Name parameter specifies the unique name of the department. ||
 | **Ensure** | Write | String | Specify if this department should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCFilePlanPropertyDepartment
 
@@ -38,7 +38,7 @@ Configuration Example
         {
             Name               = "Demo Department"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

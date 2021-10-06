@@ -26,7 +26,7 @@
 | **DefaultLinkPermission** | Write | String | Specifies the link permission on the tenant level. |None, View, Edit|
 | **RequireAcceptingAccountMatchInvitedAccount** | Write | Boolean | Ensures that an external user can only accept an external sharing invitation with an account matching the invited email address.Administrators who desire increased control over external collaborators should consider enabling this feature. False (default) - When a document is shared with an external user, bob@contoso.com, it can be accepted by any user with access to the invitation link in the original e-mail.True - User must accept this invitation with bob@contoso.com. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -62,7 +62,7 @@ Configuration Example
         SPOSharingSettings MyTenant
         {
             IsSingleInstance                           = "Yes"
-            GlobalAdminAccount                         = $credsGlobalAdmin
+            Credential                                 = $credsGlobalAdmin
             SharingCapability                          = 'ExternalUserSharingOnly'
             ShowEveryoneClaim                          = $false
             ShowAllUsersClaim                          = $false
@@ -81,7 +81,7 @@ Configuration Example
             FileAnonymousLinkType                      = "Edit"
             FolderAnonymousLinkType                    = "Edit"
             NotifyOwnersWhenItemsReshared              = $true
-            DefaultLinkPermission                         ="View"
+            DefaultLinkPermission                      ="View"
             RequireAcceptingAccountMatchInvitedAccount = $false
             Ensure                                     = "Present"
         }

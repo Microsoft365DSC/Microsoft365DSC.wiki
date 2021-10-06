@@ -9,7 +9,7 @@
 | **Owner** | Write | String | The owner (email address) of the site group ||
 | **PermissionLevels** | Write | StringArray[] | The permission level of the site group ||
 | **Ensure** | Write | String | Used to add or remove site design. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
+| **Credential** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -61,7 +61,7 @@ Configuration Example
             Owner                                       = "admin@Office365DSC.onmicrosoft.com"
             PermissionLevels                            = @("Edit", "Read")
             Ensure                                      = "Present"
-            GlobalAdminAccount                          = $credsGlobalAdmin
+            Credential                                  = $credsGlobalAdmin
         }
 
         SPOSiteGroup adfd6217-29de-4297-95d4-7004455d3daa
@@ -71,7 +71,7 @@ Configuration Example
             Owner                                       = "admin@Office365DSC.onmicrosoft.com"
             PermissionLevels                            = @("Edit", "Read")
             Ensure                                      = "Present"
-            GlobalAdminAccount                          = $credsGlobalAdmin
+            Credential                                  = $credsGlobalAdmin
         }
     }
 }

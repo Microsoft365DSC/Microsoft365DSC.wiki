@@ -10,7 +10,7 @@
 | **Description** | Write | String | The group's description. ||
 | **Members** | Write | StringArray[] | Members of the group. ||
 | **Ensure** | Write | String | Present ensures the group exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -48,7 +48,7 @@ Configuration Example
             ManagedBy          = "TenantAdmin@contoso.onmicrosoft.com"
             Members            = @("Bob.Houle", "John.Smith")
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

@@ -46,7 +46,7 @@
 | **TeamsCameraFarEndPTZMode** | Write | String | Determines whether or not meetings created by users with this policy are able to utilize the Camera Far-End PTZ Mode. |Disabled, Enabled|
 | **AllowMeetingReactions** | Write | Boolean | Determines whether or not meetings created by users with this policy are able to utilize the Meeting Reactions feature. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin. ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin. ||
 
 
 # TeamsMeetingPolicy
@@ -89,7 +89,7 @@ Configuration Example
             AutoAdmittedUsers                          = "Everyone";
             Description                                = "My Demo Meeting Policy";
             Ensure                                     = "Present";
-            GlobalAdminAccount                         = $credsglobaladmin;
+            Credential                                 = $credsglobaladmin;
             Identity                                   = "Demo Policy";
             MediaBitRateKb                             = 50000;
             ScreenSharingMode                          = "EntireScreen";

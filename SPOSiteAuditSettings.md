@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Url** | Key | String | URL of the site collection to configure. ||
 | **AuditFlags** | Required | String | Audit flag for the site collection. Can be 'All' or 'None'. |All, None|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -56,7 +56,7 @@ Configuration Example
         {
             Url                = "https://contoso.sharepoint.com/sites/DemoSite"
             AuditFlags         = "All"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

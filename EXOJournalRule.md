@@ -10,7 +10,7 @@
 | **Enabled** | Write | Boolean | Specifies whether the Journal Rule is enabled or not. ||
 | **RuleScope** | Write | String | The Scope parameter specifies the scope of email messages to which the journal rule is applied |Global, Internal, External|
 | **Ensure** | Write | String | Present ensures the rule exists, Absent that it does not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -44,7 +44,7 @@ Configuration Example
         {
             Enabled              = $True;
             Ensure               = "Present";
-            GlobalAdminAccount   = $credsGlobalAdmin;
+            Credential           = $credsGlobalAdmin;
             JournalEmailAddress  = "John.Smith@contoso.com";
             Name                 = "Send to John"
             RuleScope            = "Global";

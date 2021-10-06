@@ -10,7 +10,7 @@
 | **ContentMatchQuery** | Write | String | The ContentMatchQuery parameter specifies a content search filter. Use this parameter to create a query-based hold so only the content that matches the specified search query is placed on hold. This parameter uses a text search string or a query that's formatted by using the Keyword Query Language (KQL). ||
 | **Disabled** | Write | Boolean | The Disabled parameter specifies whether the case hold rule is enabled or disabled. ||
 | **Ensure** | Write | String | Present ensures the rule exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin Account ||
+| **Credential** | Required | PSCredential | Credentials of the Global Admin Account ||
 
 # SCCaseHoldRule
 
@@ -46,7 +46,7 @@ Configuration Example
             Disabled           = $false
             ContentMatchQuery  = "filename:2016 budget filetype:xlsx"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

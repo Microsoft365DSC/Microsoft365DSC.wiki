@@ -16,7 +16,7 @@
 | **ActionWhenThresholdReached** | Write | String | The ActionWhenThresholdReached parameter specifies the action to take when any of the limits specified in the policy are reached. Valid values are: Alert, BlockUser, BlockUserForToday. BlockUserForToday is the default value. ||
 | **AutoForwardingMode** | Write | String | The AutoForwardingMode specifies how the policy controls automatic email forwarding to outbound recipients. Valid values are: Automatic, On, Off. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not.  This value must be 'Present' as the Default policy cannot be deleted. |Present|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -43,7 +43,7 @@ IsSingleInstance
 - Required: Yes
 - Description: Single instance resource, the value must be 'Yes'
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
 - Description: Credentials of the Office 365 Global Admin
@@ -142,7 +142,7 @@ EXOHostedOutboundSpamFilterPolicy HostedOutboundSpamFilterPolicyExample {
   IsSingleInstance                          = 'Yes'
   Ensure                                    = 'Present'
   Identity                                  = 'Default'
-  GlobalAdminAccount                        = $GlobalAdminAccount
+  Credential                                = $Credential
   AdminDisplayName                          = 'Default Outbound Spam Filter Policy'
   BccSuspiciousOutboundMail                 = $true
   BccSuspiciousOutboundAdditionalRecipients = @('admin@contoso.com')

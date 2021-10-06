@@ -27,10 +27,11 @@
 | **WindowsMobileOSMinimumVersion** | Write | String | N/A ||
 | **WindowsMobileOSMaximumVersion** | Write | String | N/A ||
 | **Ensure** | Write | String | Present ensures the restriction exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # IntuneDeviceEnrollmentPlatformRestriction
@@ -62,7 +63,7 @@ Configuration Example
             Description                                  = "";
             DisplayName                                  = "My DSC Restriction";
             Ensure                                       = "Present"
-            GlobalAdminAccount                           = $GlobalAdminAccount;
+            Credential                                   = $Credential;
             iOSOSMaximumVersion                          = "11.0";
             iOSOSMinimumVersion                          = "9.0";
             iOSPersonalDeviceEnrollmentBlocked           = $False;

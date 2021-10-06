@@ -19,7 +19,7 @@
 | **UserRecipientFilter** | Write | String | The UserRecipientFilter parameter specifies a condition for the client access rule that uses OPath filter syntax to identify the user. ||
 | **UsernameMatchesAnyOfPatterns** | Write | StringArray[] | The UsernameMatchesAnyOfPatterns parameter specifies a condition for the client access rule that is based on the user's account name. ||
 | **Ensure** | Write | String | Specifies if this Client Access Rule should exist. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -47,7 +47,7 @@ Ensure
 - Description: Specifies whether the configured Client Access Rule
   should be Present or Absent.
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
 - Description: Credentials of the Office 365 Global Admin
@@ -210,7 +210,7 @@ UserRecipientFilter
 EXOClientAccessRule CliendAccessRuleExampleConfig {
     Ensure                               = 'Present'
     Identity                             = 'ExampleCASRule'
-    GlobalAdminAccount                   = $GlobalAdminAccount
+    Credential                           = $Credential
     Action                               = 'AllowAccess'
     AnyOfAuthenticationTypes             = @('AdfsAuthentication', 'BasicAuthentication')
     AnyOfClientIPAddressesOrRanges       = @('192.168.1.100', '10.1.1.0/24', '172.16.5.1-172.16.5.150')

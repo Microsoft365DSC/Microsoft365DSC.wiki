@@ -7,7 +7,7 @@
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
 | **Ensure** | Write | String | 'Present' is the only value accepted. |Present|
 | **UnifiedAuditLogIngestionEnabled** | Required | String | Determins if Unified Audit Log Ingestion is enabled |Enabled, Disabled|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -33,10 +33,10 @@ IsSingleInstance
 - Required: Yes
 - Description: Single instance resource, the value must be 'Yes'
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
-- Description: Credentials of the SharePoint Global Admin
+- Description: Credentials of the account to authenticate with
 
 UnifiedAuditLogIngestionEnabled
 
@@ -50,7 +50,7 @@ UnifiedAuditLogIngestionEnabled
             IsSingleInstance                = 'Yes'
             Ensure                          = 'Present'
             UnifiedAuditLogIngestionEnabled = 'Enabled'
-            GlobalAdminAccount              = $GlobalAdminAccount
+            Credential              = $Credential
         }
 ```
 
@@ -78,7 +78,7 @@ Configuration Example
             IsSingleInstance                = "Yes"
             UnifiedAuditLogIngestionEnabled = "Enabled"
             Ensure                          = "Present"
-            GlobalAdminAccount              = $credsGlobalAdmin
+            Credential                      = $credsGlobalAdmin
         }
     }
 }

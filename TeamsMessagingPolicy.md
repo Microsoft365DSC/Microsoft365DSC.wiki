@@ -24,7 +24,7 @@
 | **AudioMessageEnabledType** | Write | String | Determines whether a user is allowed to send audio messages. Possible values are: ChatsAndChannels,ChatsOnly,Disabled. |ChatsAndChannels, ChatsOnly, Disabled|
 | **Tenant** | Write | String | Globally unique identifier (GUID) of the tenant account whose external user communication policy are being created. ||
 | **Ensure** | Write | String | Present ensures the Team Message Policy exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Service Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Service Admin ||
 
 ## Description
 
@@ -67,7 +67,7 @@ Configuration Example
             AllowMemes                    = $False
             AudioMessageEnabledType       = "ChatsOnly"
             AllowOwnerDeleteMessage       = $False
-            GlobalAdminAccount            = $credsGlobalAdmin
+            Credential                    = $credsGlobalAdmin
             Ensure                        = "Present"
         }
     }

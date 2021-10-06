@@ -13,7 +13,7 @@
 | **PreviewImageUrl** | Write | String | Site design preview image url. ||
 | **Version** | Write | UInt32 | Site design version number. ||
 | **Ensure** | Write | String | Used to add or remove site design. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
+| **Credential** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -69,7 +69,7 @@ Configuration Example
             Description         = "Created by DSC"
             PreviewImageAltText = "Office 365"
             Ensure              = "Present"
-            GlobalAdminAccount  = $credsGlobalAdmin
+            Credential          = $credsGlobalAdmin
         }
     }
 }

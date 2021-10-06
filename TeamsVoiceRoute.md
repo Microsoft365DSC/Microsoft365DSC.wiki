@@ -11,7 +11,7 @@
 | **OnlinePstnUsages** | Write | StringArray[] | A list of online PSTN usages (such as Local, Long Distance, etc.) that can be applied to this online voice route. The PSTN usage must be an existing usage (PSTN usages can be retrieved by calling the Get-CsOnlinePstnUsage cmdlet). ||
 | **Priority** | Write | UInt32 | A number could resolve to multiple online voice routes. The priority determines the order in which the routes will be applied if more than one route is possible. ||
 | **Ensure** | Write | String | Present ensures the route exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin ||
 
 
 # TeamsVoiceRoute
@@ -45,7 +45,7 @@ Configuration Example
             OnlinePstnUsages      = @('Long Distance','Local','Internal')
             Priority              = 10
             Ensure                = 'Present'
-            GlobalAdminAccount    = $credsGlobalAdmin
+            Credential            = $credsGlobalAdmin
         }
     }
 }

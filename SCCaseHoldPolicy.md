@@ -12,7 +12,7 @@
 | **PublicFolderLocation** | Write | StringArray[] | The PublicFolderLocation parameter specifies that you want to include all public folders in the case hold policy. You use the value All for this parameter. ||
 | **SharePointLocation** | Write | StringArray[] | The SharePointLocation parameter specifies the SharePoint Online and OneDrive for Business sites to include. You identify a site by its URL value. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Global Admin ||
 
 # SCCaseHoldPolicy
 
@@ -49,7 +49,7 @@ Configuration Example
             Comment              = "This is a demo";
             Ensure               = "Present";
             Enabled              = $True;
-            GlobalAdminAccount   = $Credsglobaladmin;
+            Credential           = $Credsglobaladmin;
         }
     }
 }

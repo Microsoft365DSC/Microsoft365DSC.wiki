@@ -8,10 +8,11 @@
 | **Description** | Write | String | Description of the device enrollment limit restriction. ||
 | **Limit** | Write | UInt32 | Specifies the maximum number of devices a user can enroll ||
 | **Ensure** | Write | String | Present ensures the restriction exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 
 # IntuneDeviceEnrollmentLimitRestriction
@@ -41,7 +42,7 @@ Configuration Example
             Description          = "My Restriction";
             DisplayName          = "My DSC Limit";
             Ensure               = "Present"
-            GlobalAdminAccount   = $Credsglobaladmin;
+            Credential           = $Credsglobaladmin;
             Limit                = 12;
         }
     }

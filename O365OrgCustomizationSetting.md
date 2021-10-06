@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' |Yes|
 | **Ensure** | Write | String | Since there is only one setting availble, this must be set to 'Present' |Present|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -38,10 +38,10 @@ Ensure
 - Description: `Present` is the only value accepted.
   Configurations using `Ensure = 'Absent'` will throw an Error!
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
-- Description: Credentials of the Office 365 Global Admin
+- Description: Credentials of the account to authenticate with
 
 ## Example
 
@@ -49,7 +49,7 @@ GlobalAdminAccount
         O365OrgCustomizationSettting EnableOgranizationCustomization {
             IsSingleInstance    = 'Yes'
             Ensure              = 'Present'
-            GlobalAdminAccount  = $GlobalAdminAccount
+            Credential  = $Credential
         }
 ```
 
@@ -77,7 +77,7 @@ Configuration Example
         {
             IsSingleInstance   = "Yes"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

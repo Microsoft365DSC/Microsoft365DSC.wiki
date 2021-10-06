@@ -12,7 +12,7 @@
 | **Redirect** | Write | Boolean | The Redirect parameter specifies whether to send detected malware attachments to another email address. Valid values are: $true: Malware attachments are sent to the email address specified by the RedirectAddress parameter. $false: Malware attachments aren't sent to another email address. This is the default value. ||
 | **RedirectAddress** | Write | String | The RedirectAddress parameter specifies the email address where detected malware attachments are sent when the Redirect parameter is set to the value $true. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -33,7 +33,7 @@ Ensure
 - Required: No (Defaults to 'Present')
 - Description: Specifies if the configuration should exist or not
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
 - Description: Credentials of the Office 365 Global Admin
@@ -105,7 +105,7 @@ RedirectAddress
         EXOSafeAttachmentPolicy SafeAttachmentPolicyExample {
                 Ensure             = 'Present'
                 Identity           = 'TestSafeAttachmentPolicy'
-                GlobalAdminAccount = $GlobalAdminAccount
+                Credential = $Credential
                 AdminDisplayName   = 'Test Safe Attachment Policy'
                 Action             = 'Block'
                 Enable             = $true

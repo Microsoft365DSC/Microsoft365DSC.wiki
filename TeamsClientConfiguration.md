@@ -19,7 +19,7 @@
 | **ContentPin** | Write | String | This setting applies only to Skype for Business Online (not Microsoft Teams) and defines whether the user must provide a secondary form of authentication to access the meeting content from a resource device account. Meeting content is defined as files that are shared to the Content Bin - files that have been attached to the meeting. |NotRequired, RequiredOutsideScheduleMeeting, AlwaysRequired|
 | **ResourceAccountContentAccess** | Write | String | Require a secondary form of authentication to access meeting content. |NoAccess, PartialAccess, FullAccess|
 | **RestrictedSenderList** | Write | StringArray[] | Senders domains can be further restricted to ensure that only allowed SMTP domains can send emails to the Teams channels. This is a comma-separated string of the domains you'd like to allow to send emails to Teams channels. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Admin ||
 
 ## Description
 
@@ -57,7 +57,7 @@ Configuration Example
             AllowShareFile                   = $True;
             AllowSkypeBusinessInterop        = $True;
             ContentPin                       = "RequiredOutsideScheduleMeeting";
-            GlobalAdminAccount               = $credsGlobalAdmin;
+            Credential                       = $credsGlobalAdmin;
             Identity                         = "Global";
             ResourceAccountContentAccess     = "NoAccess";
         }

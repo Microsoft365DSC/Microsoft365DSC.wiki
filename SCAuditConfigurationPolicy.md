@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Workload** | Key | String | Workload associated with the policy. |Exchange, SharePoint, OneDriveForBusiness|
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Global Admin ||
 
 # SCAuditConfigurationPolicy
 
@@ -38,21 +38,21 @@ Configuration Example
         {
             Workload           = "Exchange"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
 
         SCAuditConfigurationPolicy OneDriveAuditPolicy
         {
             Workload           = "OneDriveForBusiness"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
 
         SCAuditConfigurationPolicy SharePointAuditPolicy
         {
             Workload           = "SharePoint"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

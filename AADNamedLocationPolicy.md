@@ -4,17 +4,18 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **OdataType** | Write | String | Specifies the Odata Type of a Named Location policy object in Azure Active Directory |#microsoft.graph.countryNamedLocation, #microsoft.graph.ipNamedLocation|
-| **Id** | Write | String | Specifies the ID of a Named Location policy in Azure Active Directory. ||
-| **DisplayName** | Key | String | Specifies the Display Name of a Named Location policy in Azure Active Directory ||
-| **IpRanges** | Write | StringArray[] | Specifies the IP ranges of the Named Location policy in Azure Active Directory ||
-| **IsTrusted** | Write | Boolean | Specifies the isTrusted value for the Named Location policy in Azure Active Directory ||
-| **CountriesAndRegions** | Write | StringArray[] | Specifies the countries and regions for the Named Location policy in Azure Active Directory ||
-| **IncludeUnknownCountriesAndRegions** | Write | Boolean | Specifies the includeUnknownCountriesAndRegions value for the Named Location policy in Azure Active Directory ||
+| **OdataType** | Write | String | Specifies the Odata Type of a Named Location object in Azure Active Directory |#microsoft.graph.countryNamedLocation, #microsoft.graph.ipNamedLocation|
+| **Id** | Write | String | Specifies the ID of a Named Location in Azure Active Directory. ||
+| **DisplayName** | Key | String | Specifies the Display Name of a Named Location in Azure Active Directory ||
+| **IpRanges** | Write | StringArray[] | Specifies the IP ranges of the Named Location in Azure Active Directory ||
+| **IsTrusted** | Write | Boolean | Specifies the isTrusted value for the Named Location in Azure Active Directory ||
+| **CountriesAndRegions** | Write | StringArray[] | Specifies the countries and regions for the Named Location in Azure Active Directory ||
+| **IncludeUnknownCountriesAndRegions** | Write | Boolean | Specifies the includeUnknownCountriesAndRegions value for the Named Location in Azure Active Directory ||
 | **Ensure** | Write | String | Specify if the Azure AD Named Location should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure AD Admin ||
+| **Credential** | Write | PSCredential | Credentials for the Microsoft Graph delegated permissions. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADNamedLocationPolicy
@@ -61,7 +62,7 @@ Configuration Example
             IsTrusted          = $True;
             OdataType          = "#microsoft.graph.ipNamedLocation";
             TenantId           = $ConfigurationData.NonNodeData.TenantId;
-            GlobalAdminAccount = $credsGlobalAdmin;
+            Credential         = $credsGlobalAdmin;
         }
         AADNamedLocationPolicy AllowedCountries
         {
@@ -71,7 +72,7 @@ Configuration Example
             IncludeUnknownCountriesAndRegions = $False;
             OdataType                         = "#microsoft.graph.countryNamedLocation";
             TenantId                          = $ConfigurationData.NonNodeData.TenantId;
-            GlobalAdminAccount                = $credsGlobalAdmin;
+            Credential                        = $credsGlobalAdmin;
         }
     }
 }

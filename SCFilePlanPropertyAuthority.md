@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The Name parameter specifies the unique name of the Authority. ||
 | **Ensure** | Write | String | Specify if this authority should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCFilePlanPropertyAuthority
 
@@ -38,7 +38,7 @@ Configuration Example
         {
             Name               = "My Authority"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

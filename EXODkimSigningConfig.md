@@ -11,7 +11,7 @@
 | **KeySize** | Write | UInt16 | The KeySize parameter specifies the size in bits of the public key that's used in the DKIM signing policy. The only available value is 1024. |1024|
 | **Enabled** | Write | Boolean | The Enabled parameter specifies whether the DKIM Signing Configuration is enabled or disabled. Default is $true. ||
 | **Ensure** | Write | String | Specifies if this Client Access Rule should exist. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -33,7 +33,7 @@ Ensure
 - Description: Specifies whether the configured Dkim Signing Config
   should be Present or Absent.
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
 - Description: Credentials of the Office 365 Global Admin
@@ -94,7 +94,7 @@ KeySize
         EXODkimSigningConfig DkimSigningConfigExample {
                 Ensure                 = 'Present'
                 Identity               = 'contoso.com'
-                GlobalAdminAccount     = $GlobalAdminAccount
+                Credential             = $Credential
                 AdminDisplayName       = 'contoso.com DKIM Config'
                 BodyCanonicalization   = 'Relaxed'
                 Enabled                = $false

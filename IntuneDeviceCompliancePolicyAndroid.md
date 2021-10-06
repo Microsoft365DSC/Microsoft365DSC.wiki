@@ -35,10 +35,11 @@
 | **RestrictedApps** | Write | String | RestrictedApps of the Android device compliance policy. ||
 | **RoleScopeTagIds** | Write | String | RoleScopeTagIds of the Android device compliance policy. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Intune Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Intune Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory tenant used for authentication. ||
+| **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # IntuneAndroidDeviceCompliancePolicy
 ### Description
@@ -229,7 +230,7 @@ IntuneDeviceCompliancePolicyAndroid a58cdba9-c410-4ba4-b7d2-3a09593b5d84
             DeviceThreatProtectionRequiredSecurityLevel        = "unavailable";
             DisplayName                                        = "Compliance Android";
             Ensure                                             = "Present";
-            GlobalAdminAccount                                 = $Credsglobaladmin;
+            Credential                                         = $Credsglobaladmin;
             osMinimumVersion                                   = "7";
             PasswordExpirationDays                             = 90;
             PasswordMinimumLength                              = 6;
@@ -275,7 +276,7 @@ Configuration Example
             DeviceThreatProtectionRequiredSecurityLevel        = "unavailable";
             DisplayName                                        = "Test Policy";
             Ensure                                             = "Present";
-            GlobalAdminAccount                                 = $Credsglobaladmin;
+            Credential                                         = $Credsglobaladmin;
             osMinimumVersion                                   = "7";
             PasswordExpirationDays                             = 90;
             PasswordMinimumLength                              = 6;
@@ -318,7 +319,7 @@ Configuration Example
         {
             DisplayName          = "Test Android Device Compliance Policy"
             Ensure               = "Absent"
-            GlobalAdminAccount   = $credsGlobalAdmin;
+            Credential           = $credsGlobalAdmin;
         }
     }
 }

@@ -10,7 +10,7 @@
 | **IsInverted** | Write | Boolean | This value should be false for light themes and true for dark themes; it controls whether SharePoint uses dark or light theme colors to render text on colored backgrounds. ||
 | **Palette** | Write | InstanceArray[] | Specifies the color scheme which composes your theme. ||
 | **Ensure** | Write | String | Only accepted value is 'Present'. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -75,7 +75,7 @@ Configuration Example
     {
         SPOTheme MySPOTheme
         {
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
             Name               = "PSTheme1"
             IsInverted         = $false
             Palette            =  @(MSFT_SPOThemePaletteProperty {

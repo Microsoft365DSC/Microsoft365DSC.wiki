@@ -8,9 +8,10 @@
 | **PrefixSuffixNamingRequirement** | Write | String | Prefixes and suffixes to add to the group name. ||
 | **CustomBlockedWordsList** | Write | StringArray[] | Comma delimited list of words that should be blocked from being included in groups' names. ||
 | **Ensure** | Write | String | Specify if the Azure AD Groups Naming Policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **Credential** | Write | PSCredential | Credentials for the Microsoft Graph delegated permissions. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADGroupsNamingPolicy
@@ -52,7 +53,7 @@ Configuration Example
         AADGroupsNamingPolicy GroupsNamingPolicy
         {
             CustomBlockedWordsList        = @("CEO", "President");
-            GlobalAdminAccount            = $credsGlobalAdmin;
+            Credential                    = $credsGlobalAdmin;
             IsSingleInstance              = "Yes";
             PrefixSuffixNamingRequirement = "[Title]Test[Company][GroupName][Office]Redmond";
             Ensure                        = "Present";

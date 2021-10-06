@@ -9,7 +9,7 @@
 | **Description** | Write | String | The description of the site script. ||
 | **Content** | Write | String | A JSON string containing the site script. ||
 | **Ensure** | Write | String | Present ensures the site script exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||

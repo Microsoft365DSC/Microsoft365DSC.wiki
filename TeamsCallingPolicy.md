@@ -23,7 +23,7 @@
 | **AutoAnswerEnabledType** | Write | String | This setting allows the tenant admin to enable or disable the Auto-Answer setting. Valid options are: Enabled, Disabled. |Enabled, Disabled|
 | **SpamFilteringEnabledType** | Write | String | Setting this parameter determines whether calls identified as Spam will be rejected or not (probably). Valid options are: Enabled, Disabled. |Enabled, Disabled|
 | **Ensure** | Write | String | Present ensures the policyexists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin. ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin. ||
 
 
 # TeamsCallingPolicy
@@ -42,7 +42,7 @@ Configuration Example
     param(
         [Parameter(Mandatory = $true)]
         [PSCredential]
-        $credsGlobalAdmin
+        $credsAdmin
     )
     Import-DscResource -ModuleName Microsoft365DSC
 
@@ -60,7 +60,7 @@ Configuration Example
             PreventTollBypass          = $true
             BusyOnBusyEnabledType      = 'Enabled'
             Ensure                     = 'Present'
-            GlobalAdminAccount         = $credsGlobalAdmin
+            Credential                 = $credsAdmin
         }
     }
 }

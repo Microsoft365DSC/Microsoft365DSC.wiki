@@ -8,7 +8,7 @@
 | **User** | Key | String | UPN of user to add to Team ||
 | **Role** | Write | String | User role in Team |Guest, Member, Owner|
 | **Ensure** | Write | String | Present ensures the Team user exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Teams Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -55,7 +55,7 @@ Configuration Example
             User               = "jdoe@dsazure.com"
             Role               = "Member"
             Ensure             = "Absent"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

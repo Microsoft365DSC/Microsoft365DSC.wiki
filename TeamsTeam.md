@@ -28,7 +28,7 @@
 | **AllowCreateUpdateChannels** | Write | Boolean | Allow members to create and update channels within Team. ||
 | **ShowInTeamsSearchAndSuggestions** | Write | Boolean | determines whether or not private teams should be searchable from Teams clients for users who do not belong to that team.  Set to $false to make those teams not discoverable from Teams clients. ||
 | **Ensure** | Write | String | Present ensures the Team exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Teams Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -93,7 +93,7 @@ Configuration Example
             AllowCustomMemes                  = $True
             AllowGuestCreateUpdateChannels    = $true
             AllowGuestDeleteChannels          = $true
-            GlobalAdminAccount                = $credsGlobalAdmin
+            Credential                        = $credsGlobalAdmin
             Ensure                            = "Present"
         }
     }

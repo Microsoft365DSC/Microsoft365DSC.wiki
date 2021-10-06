@@ -7,7 +7,7 @@
 | **AppId** | Key | String | The unique identifier for the associated application. ||
 | **ObjectID** | Write | String | The ObjectID of the ServicePrincipal ||
 | **DisplayName** | Write | String | Displayname of the ServicePrincipal. ||
-| **AlternativeNames** | Write | StringArray[] | The atlernative names for this service principal ||
+| **AlternativeNames** | Write | StringArray[] | The alternative names for this service principal ||
 | **AccountEnabled** | Write | Boolean | True if the service principal account is enabled; otherwise, false. ||
 | **AppRoleAssignmentRequired** | Write | Boolean | Indicates whether an application role assignment is required. ||
 | **ErrorUrl** | Write | String | Specifies the error URL of the ServicePrincipal. ||
@@ -23,7 +23,8 @@
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure AD Admin ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
+| **Credential** | Write | PSCredential | Credentials of the Azure AD Admin ||
 
 # AADServicePrincipal
 
@@ -98,7 +99,7 @@ Configuration Example
             ServicePrincipalType          = "Application"
             Tags                          = "{WindowsAzureActiveDirectoryIntegratedApp}"
             Ensure                        = "Present"
-            GlobalAdminAccount            = $credsGlobalAdmin
+            Credential                    = $credsGlobalAdmin
         }
     }
 }

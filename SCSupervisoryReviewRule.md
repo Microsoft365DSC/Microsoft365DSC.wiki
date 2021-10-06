@@ -9,7 +9,7 @@
 | **Condition** | Write | String | The Condition parameter specifies the conditions and exceptions for the rule. ||
 | **SamplingRate** | Write | UInt32 | The SamplingRate parameter specifies the percentage of communications for review. If you want reviewers to review all detected items, use the value 100. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCSupervisoryReviewRule
 
@@ -43,7 +43,7 @@ Configuration Example
             SamplingRate       = 100
             Policy             = 'TestPolicy'
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

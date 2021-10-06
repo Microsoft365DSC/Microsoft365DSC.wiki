@@ -8,7 +8,7 @@
 | **TimeZone** | Write | String | The name of the Time Zone to assign to the mailbox ||
 | **Locale** | Write | String | The code of the Locale to assign to the mailbox ||
 | **Ensure** | Write | String | Present ensures the Mailbox Settings are applied |Present|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -52,7 +52,7 @@ Configuration Example
             TimeZone           = "Eastern Standard Time"
             Locale             = "fr-CA"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

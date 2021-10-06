@@ -8,7 +8,7 @@
 | **Rights** | Key | String | Rights to grant user principals on site design rights. |View, None|
 | **UserPrincipals** | Write | StringArray[] | List of user principals with seperated by commas to site design rights. ||
 | **Ensure** | Write | String | Used to add or remove list of users from site design rights. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
+| **Credential** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -60,7 +60,7 @@ Configuration Example
             UserPrincipals     = "jdoe@O365DSC1.onmicrosoft.com"
             Rights             = "View"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

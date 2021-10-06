@@ -17,7 +17,7 @@
 | **EmailAttestationRequired** | Write | Boolean | Sets email attestation to required ||
 | **EmailAttestationReAuthDays** | Write | UInt32 | Sets email attestation re-auth days ||
 | **Ensure** | Write | String | Only value accepted is 'Present' |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -66,7 +66,7 @@ Configuration Example
         SPOAccessControlSettings MyTenantAccessControlSettings
         {
             IsSingleInstance             = "Yes"
-            GlobalAdminAccount           = $credsGlobalAdmin
+            Credential                   = $credsGlobalAdmin
             DisplayStartASiteOption      = $false
             StartASiteFormUrl            = "https://o365dsc1.sharepoint.com"
             IPAddressEnforcement         = $false

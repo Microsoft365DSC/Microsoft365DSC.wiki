@@ -7,7 +7,7 @@
 | **Name** | Key | String | The Name parameter specifies the unique name of the retention event type. ||
 | **Ensure** | Write | String | Specify if this rule should exist or not. |Present, Absent|
 | **Comment** | Write | String | The Comment parameter specifies an optional comment. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCRetentionEventType
 
@@ -39,7 +39,7 @@ Configuration Example
             Name               = "DemoEventType"
             Comment            = "Demo event comment"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

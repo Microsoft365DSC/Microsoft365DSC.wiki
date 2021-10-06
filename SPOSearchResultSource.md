@@ -13,7 +13,7 @@
 | **ShowPartialSearch** | Write | Boolean | Show partial search or not ||
 | **UseAutoDiscover** | Write | Boolean | Specifies if AutoDiscover should be used for the Exchange Source URL ||
 | **Ensure** | Write | String | Present ensures the Search Result Source exists. |Present|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -51,7 +51,7 @@ Configuration Example
             Description        = "Description of item"
             Protocol           = "Local"
             Type               = "SharePoint"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
             Ensure             = "Present"
         }
     }

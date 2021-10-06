@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **OrgWideAccount** | Key | String | Specify the OrgWideAccount for the AvailabilityConfig. ||
 | **Ensure** | Write | String | Specify if the AvailabilityConfig should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Exchange Global Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -27,10 +27,10 @@ Ensure
 - Description: Specifies whether the configured AvailabilityConfig
   should be Present or Absent.
 
-GlobalAdminAccount
+Credential
 
 - Required: Yes
-- Description: Credentials of an Office365 Global Admin
+- Description: Credentials of the account to authenticate with
 
 OrgWideAccount
 
@@ -43,7 +43,7 @@ OrgWideAccount
 EXOAvailabilityConfig ExampleAvailabilityConfig {
     Ensure              = 'Present'
     OrgWideAccount      = 'johndoe'
-    GlobalAdminAccount  = $GlobalAdminAccount
+    Credential          = $Credential
 }
 ```
 

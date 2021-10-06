@@ -20,7 +20,7 @@
 | **DisableShareWithEveryone** | Write | Boolean | When set to true this will disable the ability to share apps with the whole tenant. ||
 | **EnableGuestsToMake** | Write | Boolean | When set to true this will enable the ability for guests in your tenant to create Power Platform resources. ||
 | **ShareWithColleaguesUserLimit** | Write | UInt32 | The amount of people an app can be shared with in Dataverse for Teams (maximum is 10,000). ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Power Platform Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Power Platform Admin ||
 
 # PPTenantSettings
 
@@ -62,7 +62,7 @@ Configuration Example
       DisableShareWithEveryone                       = $false
       EnableGuestsToMake                             = $false
       ShareWithColleaguesUserLimit                   = 10000
-      GlobalAdminAccount                             = $GlobalAdminAccount
+      Credential                                     = $Credential
     }
   }
 }

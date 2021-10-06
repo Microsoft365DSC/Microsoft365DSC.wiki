@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Identity** | Key | String | The only valid input is Global - the tenant wide configuration |Global|
 | **AllowPrivateCalling** | Required | Boolean | Designates whether guests who have been enabled for Teams can use calling functionality. If $false, guests cannot call. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Admin ||
 
 ## Description
 
@@ -34,7 +34,7 @@ Configuration Example
         {
             Identity            = "Global";
             AllowPrivateCalling = $True;
-            GlobalAdminAccount  = $credsGlobalAdmin;
+            Credential          = $credsGlobalAdmin;
         }
     }
 }

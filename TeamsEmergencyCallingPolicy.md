@@ -10,7 +10,7 @@
 | **NotificationGroup** | Write | String | NotificationGroup is a email list of users and groups to be notified of an emergency call. ||
 | **NotificationMode** | Write | String | The type of conference experience for security desk notification. |NotificationOnly, ConferenceMuted, ConferenceUnMuted|
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin. ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin. ||
 
 
 # TeamsEmergencyCallingPolicy
@@ -43,7 +43,7 @@ Configuration Example
             NotificationGroup         = 'john.smith@contoso.com';
             NotificationMode          = "NotificationOnly";
             Ensure                    = 'Present'
-            GlobalAdminAccount        = $credsGlobalAdmin
+            Credential                = $credsGlobalAdmin
         }
     }
 }

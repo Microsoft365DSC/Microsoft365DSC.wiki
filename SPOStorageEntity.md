@@ -11,7 +11,7 @@
 | **Comment** | Write | String | Comment for the storage entity. ||
 | **Ensure** | Write | String | Used to add or remove storage entity. |Present, Absent|
 | **SiteUrl** | Required | String | The url of site collection or tenant. ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
+| **Credential** | Write | PSCredential | Credentials of the Office365 Tenant Admin. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -66,7 +66,7 @@ Configuration Example
             Comment            = "Comment from DSC"
             Ensure             = "Present"
             SiteUrl            = "https://o365dsc1-admin.sharepoint.com"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

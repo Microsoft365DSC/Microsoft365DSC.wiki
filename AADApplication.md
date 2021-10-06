@@ -17,15 +17,13 @@
 | **IdentifierUris** | Write | StringArray[] | User-defined URI(s) that uniquely identify a Web application within its Azure AD tenant, or within a verified custom domain. ||
 | **KnownClientApplications** | Write | StringArray[] | Client applications that are tied to this resource application. ||
 | **LogoutURL** | Write | String | The logout url for this application. ||
-| **Oauth2AllowImplicitFlow** | Write | Boolean | Specifies whether this web application can request OAuth2.0 implicit flow tokens. The default is false. ||
-| **Oauth2AllowUrlPathMatching** | Write | Boolean | Specifies whether, as part of OAuth 2.0 token requests, Azure AD will allow path matching of the redirect URI against the application's replyUrls. The default is false. ||
 | **Oauth2RequirePostResponse** | Write | Boolean | Set this to true if an Oauth2 psot response is required. ||
 | **PublicClient** | Write | Boolean | Specifies whether this application is a public client (such as an installed application running on a mobile device). Default is false. ||
 | **ReplyURLs** | Write | StringArray[] | Specifies the URLs that user tokens are sent to for sign in, or the redirect URIs that OAuth 2.0 authorization codes and access tokens are sent to. ||
-| **SamlMetadataUrl** | Write | String | The URL to the SAML metadata for the application. ||
 | **Ensure** | Write | String | Specify if the Azure AD App should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure AD Admin ||
+| **Credential** | Write | PSCredential | Credentials for the Microsoft Graph delegated permissions. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
 | **Permissions** | Write | InstanceArray[] | API permissions for the Azure Active Directory Application. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
@@ -75,12 +73,9 @@ Configuration Example
             IdentifierUris             = "https://app.contoso.com"
             KnownClientApplications    = ""
             LogoutURL                  = "https://app.contoso.com/logout"
-            Oauth2AllowImplicitFlow    = $false
-            Oauth2AllowUrlPathMatching = $false
             Oauth2RequirePostResponse  = $false
             PublicClient               = $false
             ReplyURLs                  = "https://app.contoso.com"
-            SamlMetadataUrl            = ""
             Permissions                = @(
                 MSFT_AADApplicationPermission
                 {
@@ -105,7 +100,7 @@ Configuration Example
                 }
             )
             Ensure                     = "Present"
-            GlobalAdminAccount         = $credsGlobalAdmin
+            Credential                 = $credsGlobalAdmin
         }
     }
 }

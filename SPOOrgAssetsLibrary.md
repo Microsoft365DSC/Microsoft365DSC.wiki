@@ -8,7 +8,7 @@
 | **CdnType** | Write | String | Specifies the CDN type. The valid values are public or private. |Public, Private|
 | **ThumbnailUrl** | Write | String | Indicates the absolute URL of the library to be designated as a central location for organization Indicates the URL of the background image used when the library is publicly displayed. If no thumbnail URL is indicated, the card will have a gray background. ||
 | **Ensure** | Write | String | Specify if the SPO Org Assets library should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Admin ||
+| **Credential** | Write | PSCredential | Credentials of the SharePoint Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -59,7 +59,7 @@ Configuration Example
             LibraryUrl         = "https://contoso.sharepoint.com/sites/org/Branding"
             ThumbnailUrl       = "https://contoso.sharepoint.com/sites/org/Branding/Logo/Owagroup.png"
             CdnType            = "Public"
-            GlobalAdminAccount = $credsGlobalAdmin;
+            Credential         = $credsGlobalAdmin;
             Ensure             = "Present"
         }
     }

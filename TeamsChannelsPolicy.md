@@ -10,7 +10,7 @@
 | **AllowPrivateTeamDiscovery** | Write | Boolean | Determines whether a user is allowed to discover private teams in suggestions and search results. Set this to TRUE to allow. Set this FALSE to prohibit. ||
 | **AllowPrivateChannelCreation** | Write | Boolean | Determines whether a user is allowed to create a private channel. Set this to TRUE to allow. Set this FALSE to prohibit. ||
 | **Ensure** | Write | String | Present ensures the policy exists, absent ensures it is removed. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin ||
 
 
 # TeamsChannelsPolicy
@@ -37,13 +37,13 @@ Configuration Example
     {
         TeamsChannelsPolicy ChannelsPolicy
         {
-            Identity                   = 'New Channels Policy'
+            Identity                    = 'New Channels Policy'
             AllowOrgWideTeamCreation    = $True;
             AllowPrivateChannelCreation = $True;
             AllowPrivateTeamDiscovery   = $True;
             Description                 = 'This is an example';
-            Ensure                     = 'Present'
-            GlobalAdminAccount         = $credsGlobalAdmin
+            Ensure                      = 'Present'
+            Credential                  = $credsGlobalAdmin
         }
     }
 }

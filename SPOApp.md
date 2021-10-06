@@ -9,7 +9,7 @@
 | **Publish** | Write | Boolean | This will deploy/trust an app into the app catalog. ||
 | **Overwrite** | Write | Boolean | Overwrites the existing app package if it already exists. ||
 | **Ensure** | Write | String | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -59,7 +59,7 @@ Configuration Example
             Identity           = "DemoApp"
             Path               = "C:\Demo\DemoApp.sppkg"
             Publish            = $true
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
             Ensure             = "Present"
         }
 
@@ -68,7 +68,7 @@ Configuration Example
             Identity           = "DemoApp2"
             Path               = "C:\Demo\DemoApp2.app"
             Publish            = $true
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
             Ensure             = "Present"
         }
     }

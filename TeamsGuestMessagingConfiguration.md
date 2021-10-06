@@ -13,7 +13,7 @@
 | **AllowStickers** | Write | Boolean | Determines if stickers are available for use. ||
 | **AllowGiphy** | Write | Boolean | Determines if Giphy are available for use. ||
 | **AllowImmersiveReader** | Write | Boolean | Determines if Immersive Reader is enabled. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Admin ||
 
 ## Description
 
@@ -47,7 +47,7 @@ Configuration Example
             AllowUserDeleteMessage = $False;
             AllowUserEditMessage   = $True;
             GiphyRatingType        = "Moderate";
-            GlobalAdminAccount     = $credsglobaladmin;
+            Credential             = $credsglobaladmin;
             Identity               = "Global";
         }
     }

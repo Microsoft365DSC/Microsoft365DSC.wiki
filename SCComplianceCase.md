@@ -8,7 +8,7 @@
 | **Description** | Write | String | The description of the case. ||
 | **Ensure** | Write | String | Specify if this case should exist or not. |Present, Absent|
 | **Status** | Write | String | Status for the case. Can either be 'Active' or 'Closed' |Active, Closed|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin Account ||
+| **Credential** | Required | PSCredential | Credentials of the Global Admin Account ||
 
 # SCComplianceCase
 
@@ -41,7 +41,7 @@ Configuration Example
             Description        = "MyPolicy"
             Status             = "Active"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

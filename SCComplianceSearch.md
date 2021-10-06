@@ -18,7 +18,7 @@
 | **SharePointLocation** | Write | StringArray[] | The SharePointLocation parameter specifies the SharePoint Online sites to include. You identify the site by its URL value, or you can use the value All to include all sites. ||
 | **SharePointLocationExclusion** | Write | StringArray[] | This parameter specifies the SharePoint Online sites to exclude when you use the value All for the SharePointLocation parameter. You identify the site by its URL value. ||
 | **Ensure** | Write | String | Specify if this search should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Global Admin Account ||
+| **Credential** | Required | PSCredential | Credentials of the Global Admin Account ||
 
 # SCComplianceSearch
 
@@ -52,7 +52,7 @@ Configuration Example
             Name                                  = "Demo Compliance Search";
             Ensure                                = "Present";
             Language                              = "iv";
-            GlobalAdminAccount                    = $credsGlobalAdmin;
+            Credential                            = $credsGlobalAdmin;
             AllowNotFoundExchangeLocationsEnabled = $False;
             SharePointLocation                    = @("All");
         }

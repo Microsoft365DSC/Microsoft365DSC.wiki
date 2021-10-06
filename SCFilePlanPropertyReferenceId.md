@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | The Name parameter specifies the unique name of the reference id. ||
 | **Ensure** | Write | String | Specify if this reference id should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCFilePlanPropertyReferenceId
 
@@ -38,7 +38,7 @@ Configuration Example
         {
             Name               = "My Reference ID"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

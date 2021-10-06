@@ -31,7 +31,7 @@
 | **SocialBarOnSitePagesDisabled** | Write | Boolean | Disables or enables the Social Bar for Site Collection. ||
 | **OverrideTenantAnonymousLinkExpirationPolicy** | Write | Boolean | False - Respect the organization-level policy for anonymous or anyone link expiration. True - Override the organization-level policy for anonymous or anyone link expiration (can be more or less restrictive) ||
 | **Ensure** | Write | String | Present ensures the site collection exists, absent ensures it is removed |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -81,7 +81,7 @@ Configuration Example
             StorageMaximumLevel                         = 26214400
             LocaleId                                    = 1033
             Template                                    = "STS#3"
-            GlobalAdminAccount                          = $credsGlobalAdmin
+            Credential                                  = $credsGlobalAdmin
             Owner                                       = "admin@contoso.onmicrosoft.com"
             Title                                       = "TestSite"
             TimeZoneId                                  = 13

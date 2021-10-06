@@ -18,7 +18,7 @@
 | **TeamsLocation** | Write | StringArray[] | Teams locations to include ||
 | **TeamsLocationException** | Write | StringArray[] | Teams locations to exclude. ||
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCDLPCompliancePolicy
 
@@ -53,7 +53,7 @@ Configuration Example
             Priority           = 1
             SharePointLocation = "https://contoso.sharepoint.com/sites/demo"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

@@ -12,7 +12,7 @@
 | **AllowedToJoin** | Write | StringArray[] | The users or mail-enabled security groups which are allowed to associate their site with a hub site ||
 | **SiteDesignId** | Write | String | The guid of the site design to link to the hub site ||
 | **Ensure** | Write | String | Present ensures the site collection is registered as hub site, absent ensures it is unregistered |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the SharePoint Global Admin ||
+| **Credential** | Write | PSCredential | Credentials of the account to authenticate with. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Name of the Azure Active Directory tenant used for authentication. Format contoso.onmicrosoft.com ||
@@ -74,7 +74,7 @@ Configuration Example
             AllowedToJoin        = @("admin@office365dsc.onmicrosoft.com", "superuser@office365dsc.onmicrosoft.com")
             SiteDesignId         = "f7eba920-9cca-4de8-b5aa-1da75a2a893c"
             Ensure               = "Present"
-            GlobalAdminAccount   = $credsGlobalAdmin
+            Credential           = $credsGlobalAdmin
         }
     }
 }

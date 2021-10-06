@@ -7,7 +7,7 @@
 | **Name** | Key | String | The Name parameter specifies the unique name of the sub-category. ||
 | **Category** | Required | String | The Category parameter specifies the name of the parent category associated with the sub-category. ||
 | **Ensure** | Write | String | Specify if this category should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Exchange Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Exchange Global Admin ||
 
 # SCFilePlanPropertySubCategory
 
@@ -39,7 +39,7 @@ Configuration Example
             Name               = "My Sub-Category"
             Category           = "My Category"
             Ensure             = "Present"
-            GlobalAdminAccount = $credsGlobalAdmin
+            Credential         = $credsGlobalAdmin
         }
     }
 }

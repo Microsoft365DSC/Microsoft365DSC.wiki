@@ -8,7 +8,7 @@
 | **Ensure** | Write | String | Specify if this policy should exist or not. |Present, Absent|
 | **Comment** | Write | String | The Comment parameter specifies an optional comment. ||
 | **Enabled** | Write | Boolean | The Enabled parameter specifies whether the policy is enabled. ||
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of Security and Compliance Center Admin ||
+| **Credential** | Required | PSCredential | Credentials of Security and Compliance Center Admin ||
 
 # SCDeviceConfigurationPolicy
 

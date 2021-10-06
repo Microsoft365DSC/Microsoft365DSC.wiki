@@ -13,9 +13,10 @@
 | **AllowToAddGuests** | Write | Boolean | A boolean indicating whether or not is allowed to add guests to this directory. ||
 | **UsageGuidelinesUrl** | Write | String | A link to the Group Usage Guidelines. ||
 | **Ensure** | Write | String | Specify if the Azure AD Groups Naming Policy should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **Credential** | Write | PSCredential | Credentials for the Microsoft Graph delegated permissions. ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AADGroupsNamingPolicy
@@ -61,7 +62,7 @@ Configuration Example
             AllowToAddGuests              = $True;
             EnableGroupCreation           = $True;
             Ensure                        = "Present";
-            GlobalAdminAccount            = $credsGlobalAdmin;
+            Credential                    = $credsGlobalAdmin;
             GroupCreationAllowedGroupName = "All Company";
             GuestUsageGuidelinesUrl       = "https://contoso.com/guestusage";
             IsSingleInstance              = "Yes";

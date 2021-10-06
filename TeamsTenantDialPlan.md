@@ -17,7 +17,7 @@
 | **OptimizeDeviceDialing** | Write | Boolean | Specifies if the dial plan should optimize device dialing or not. ||
 | **SimpleName** | Write | String | The SimpleName parameter is a display name for the tenant dial plan. This name must be unique among all tenant dial plans within the Skype for Business Server deployment.This string can be up to 49 characters long. Valid characters are alphabetic or numeric characters, hyphen (-), dot (.) and parentheses (()). ||
 | **Ensure** | Write | String | Specify if this dial plan should exist or not. |Present, Absent|
-| **GlobalAdminAccount** | Required | PSCredential | Credentials of the Teams Global Admin ||
+| **Credential** | Required | PSCredential | Credentials of the Teams Global Admin ||
 
 ## Description
 
@@ -45,7 +45,7 @@ Configuration Example
         {
             Description           = 'This is a demo dial plan';
             Ensure                = "Present";
-            GlobalAdminAccount    = $Credsglobaladmin;
+            Credential            = $Credsglobaladmin;
             Identity              = "DemoPlan";
             NormalizationRules    = MSFT_TeamsVoiceNormalizationRule{
                 Pattern = '^00(\d+)$'

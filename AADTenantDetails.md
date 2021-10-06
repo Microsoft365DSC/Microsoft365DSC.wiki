@@ -9,9 +9,10 @@
 | **SecurityComplianceNotificationMails** | Write | StringArray[] | Email-addresses from the people who should receive Security Compliance Notifications ||
 | **SecurityComplianceNotificationPhones** | Write | StringArray[] | Phone Numbers from the people who should receive Security Notifications ||
 | **TechnicalNotificationMails** | Write | StringArray[] | Email-addresses from the people who should receive Technical Notifications ||
-| **GlobalAdminAccount** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
+| **Credential** | Write | PSCredential | Credentials of the Azure Active Directory Admin ||
 | **ApplicationId** | Write | String | Id of the Azure Active Directory application to authenticate with. ||
 | **TenantId** | Write | String | Id of the Azure Active Directory tenant used for authentication. ||
+| **ApplicationSecret** | Write | String | Secret of the Azure Active Directory application to authenticate with. ||
 | **CertificateThumbprint** | Write | String | Thumbprint of the Azure Active Directory application's authentication certificate to use for authentication. ||
 
 # AAD Tenant Details
@@ -55,7 +56,7 @@ Configuration Example {
             SecurityComplianceNotificationPhones   = "+1123456789"
             SecurityComplianceNotificationMails    = "exapmle@contoso.com"
             MarketingNotificationEmails            = "exapmle@contoso.com"
-            GlobalAdminAccount                     = $GlobalAdmin
+            Credential                             = $GlobalAdmin
             IsSingleInstance                       = 'Yes'
         }
     }
