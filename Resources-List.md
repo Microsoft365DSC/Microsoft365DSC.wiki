@@ -70,6 +70,7 @@
 - [IntuneDeviceCompliancePolicyiOS](IntuneDeviceCompliancePolicyiOS)
 - [IntuneDeviceCompliancePolicyMacOS](IntuneDeviceCompliancePolicyMacOS)
 - [IntuneDeviceCompliancePolicyWindows10](IntuneDeviceCompliancePolicyWindows10)
+- [IntuneDeviceConfigurationPolicyAndroidWorkProfile](IntuneDeviceConfigurationPolicyAndroidWorkProfile)
 - [IntuneDeviceConfigurationPolicyiOS](IntuneDeviceConfigurationPolicyiOS)
 - [IntuneDeviceConfigurationPolicyWindows](IntuneDeviceConfigurationPolicyWindows)
 - [IntuneDeviceEnrollmentLimitRestriction](IntuneDeviceEnrollmentLimitRestriction)
