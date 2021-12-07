@@ -12,7 +12,7 @@ The Graph API has two different authentication implementations:
     For example: If your account only has permissions on three SharePoint sites, only these sites can be retrieved. Even when the AzureAD app has Sites.FullControll.All permissions granted.
 
     <p align="center">
-    <img align="center" width="500" src="media/PermissionsGraphDelegatedApp.png" alt="Microsoft Graph Delegated App">
+    <img align="center" width="800" src="media/PermissionsGraphDelegatedApp.png" alt="Microsoft Graph Delegated App">
     </p>
 
     To update the delegated permissions on the Graph app, you can use the "***Update-M365DSCAllowedGraphScopes***" cmdlet and specify the resources you are using. This will read the required permissions for those resources and update those on the Graph app.
@@ -26,7 +26,7 @@ The Graph API has two different authentication implementations:
     **NOTE:** This is the recommended method to be used.
 
  <p align="center">
-<img align="center" width="500" src="media/PermissionsM365DSCApp.png" alt="Microsoft365DSC App">
+<img align="center" width="800" src="media/PermissionsM365DSCApp.png" alt="Microsoft365DSC App">
 </p>
 
 For more information, check these articles:
