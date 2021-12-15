@@ -23,11 +23,13 @@ The Graph API has two different authentication implementations:
 
     This option requires [your own app to be registered in Azure AD](https://docs.microsoft.com/en-us/graph/auth-register-app-v2). You can specify what permissions you want your app to have or even create an app for each workloads if necessary. Effective permissions will always be the granted permissions (an user context does not exist). Only [admins can grant these permissions](https://docs.microsoft.com/en-us/graph/auth-v2-service).
 
-    **NOTE:** This is the recommended method to be used.
+    **NOTE:** This is the easiest option to use.
 
  <p align="center">
 <img align="center" width="800" src="media/PermissionsM365DSCApp.png" alt="Microsoft365DSC App">
 </p>
+
+**IMPORTANT**: Applications with high privileges should be monitored closely. In practice there are advantages to use conditional access policies for these applications to limit access to specific sources or user accounts.
 
 For more information, check these articles:
 - [Authentication and authorization basics for Microsoft Graph](https://docs.microsoft.com/en-us/graph/auth/auth-concepts)
