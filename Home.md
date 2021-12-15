@@ -15,7 +15,7 @@ The following wiki acts as the official support document for the Microsoft365DSC
 
 **Permissions**
 
-- [Graph Permissions](Permissions)
+- [Managing Graph Permissions](Permissions)
 - [OneDrive for Business & SharePoint Online](ODSP-Permissions)
 
 **Links**
