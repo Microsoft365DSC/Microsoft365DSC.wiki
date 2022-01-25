@@ -38,7 +38,8 @@ You can test your changes locally by running a temporary web server that serves 
 
 ## Create and submit your changes as a Pull Request
 
+When you are done with implementing and testing your changes, create a new commit and push this to your fork. Then create a new Pull Request (PR) to the main Microsoft365DSC repository.
 
-Create PR
-Review
-After merge, the changes are automatically deployed to the website
+Once submitted, the PR is then reviewed by the Microsoft365DSC team. When changes are required, they will let you know. You can simply implement these changes and push the new commit to your fork, after which this is automatically added to the PR.
+
+When your PR is accepted, it will be merged after which the changes are automatically pushed to the website.
